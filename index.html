@@ -1305,11 +1305,11 @@ footer{padding:36px 0 92px}
       </div>
 
       <div class="form-wrap reveal">
-      <form class="form-card" id="inquiryForm" action="https://formsubmit.co/umarhayatcreative@gmail.com" method="POST" target="inquirySink" novalidate>
+      <form class="form-card" id="inquiryForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
         <div class="form-grid">
           <div class="field">
             <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-name" name="Full name" type="text" autocomplete="name" placeholder="Your full name" required aria-describedby="err-name">
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required aria-describedby="err-name">
             <p class="field-error" id="err-name" hidden></p>
           </div>
           <div class="field">
@@ -1319,7 +1319,7 @@ footer{padding:36px 0 92px}
           </div>
           <div class="field full">
             <label for="f-type">Project type <span class="req" aria-hidden="true">*</span></label>
-            <select id="f-type" name="Project type" required aria-describedby="err-type">
+            <select id="f-type" name="project_type" required aria-describedby="err-type">
               <option value="">Select a project type</option>
               <option>Website UI/UX Design</option>
               <option>Mobile App Design</option>
@@ -1335,7 +1335,7 @@ footer{padding:36px 0 92px}
           </div>
           <div class="field">
             <label for="f-budget">Project budget <span class="opt">(optional)</span></label>
-            <select id="f-budget" name="Budget">
+            <select id="f-budget" name="budget">
               <option selected>Not sure yet</option>
               <option data-budget-under="100">Under $100</option>
               <option data-budget-range="100-250">$100–$250</option>
@@ -1345,7 +1345,7 @@ footer{padding:36px 0 92px}
           </div>
           <div class="field">
             <label for="f-timeline">Timeline <span class="opt">(optional)</span></label>
-            <select id="f-timeline" name="Timeline">
+            <select id="f-timeline" name="timeline">
               <option selected>Flexible</option>
               <option>As soon as possible</option>
               <option>Within 2 weeks</option>
@@ -1354,17 +1354,17 @@ footer{padding:36px 0 92px}
           </div>
           <div class="field full">
             <label for="f-details">Project details <span class="req" aria-hidden="true">*</span></label>
-            <textarea id="f-details" name="Project details" rows="5" maxlength="2000" placeholder="What are you building? Who is it for? How many screens or pages do you need? Links to references you like help too." required aria-describedby="err-details"></textarea>
+            <textarea id="f-details" name="message" rows="5" maxlength="2000" placeholder="What are you building? Who is it for? How many screens or pages do you need? Links to references you like help too." required aria-describedby="err-details"></textarea>
             <p class="field-error" id="err-details" hidden></p>
             <p class="char-count" id="charCount">0 / 2000</p>
           </div>
         </div>
 
-        <input type="text" id="f-honey" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="_subject" id="f-subject" value="New Project Inquiry — Umar Tech">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_replyto" id="f-replyto" value="">
+        <input type="hidden" name="access_key" value="930cfeec-860c-4072-b2ac-87bdf9134180">
+        <input type="hidden" name="subject" id="f-subject" value="New Project Inquiry — Umar Tech">
+        <input type="hidden" name="from_name" value="Umar Tech Website">
+        <input type="hidden" name="replyto" id="f-replyto" value="">
+        <input type="checkbox" name="botcheck" id="f-botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="form-actions">
           <button class="btn btn-lime" type="submit" id="sendInquiry">
             <span id="sendLabel">Send Inquiry</span>
@@ -1373,7 +1373,6 @@ footer{padding:36px 0 92px}
         <p class="form-note">Your inquiry goes straight to my inbox, and I’ll reply to the email address you enter above. No reply within 24 hours? Email me at <a href="mailto:umarhayatcreative@gmail.com">umarhayatcreative@gmail.com</a> or message me on <a href="https://wa.me/923027692296" target="_blank" rel="noopener">WhatsApp: +92 302 7692296</a>.</p>
         <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
-      <iframe name="inquirySink" id="inquirySink" title="Inquiry submission" hidden></iframe>
       </div>
     </div>
   </section>
@@ -1623,9 +1622,9 @@ footer{padding:36px 0 92px}
   });
   setupAccordion("#faqChat", ".qa", ".q-bubble", ".a-bubble", null);
 
-  /* Project inquiry form — native POST to FormSubmit in a hidden iframe, so the
-     visitor sees success as soon as it lands (or after 2.5s at the latest)
-     instead of waiting on a slow AJAX response. */
+  /* Project inquiry form — JSON POST to Web3Forms, which emails the inquiry
+     to Umar. An 8s timeout guarantees the visitor never hangs on "Sending…":
+     on timeout or failure they get a direct email/WhatsApp fallback instead. */
   var inquiryForm = document.getElementById("inquiryForm");
   if (inquiryForm) {
     var fName = document.getElementById("f-name"),
@@ -1695,11 +1694,8 @@ footer{padding:36px 0 92px}
       formStatus.textContent = msg;
       formStatus.className = "form-status" + (kind ? " " + kind : "");
     }
-    var finishTimer = null;
     function finishSuccess(){
-      if (!sending) return;
       sending = false;
-      if (finishTimer) { clearTimeout(finishTimer); finishTimer = null; }
       setStatus("Thanks! Your inquiry has been sent. I’ll reply within 24 hours.", "success");
       inquiryForm.reset();
       updateCount();
@@ -1708,39 +1704,74 @@ footer{padding:36px 0 92px}
       sendLabel.textContent = "Inquiry sent ✓";
       setTimeout(function(){ sendLabel.textContent = "Send Inquiry"; }, 4000);
     }
-    /* The POST lands in this hidden iframe; its load event means FormSubmit
-       answered. The 2.5s timer caps the wait either way. */
-    var sink = document.getElementById("inquirySink");
-    if (sink) sink.addEventListener("load", finishSuccess);
+    function finishError(){
+      sending = false;
+      formStatus.className = "form-status error";
+      formStatus.innerHTML = "Sorry, that didn’t send. Please email me at " +
+        "<a href=\"mailto:umarhayatcreative@gmail.com\">umarhayatcreative@gmail.com</a> " +
+        "or message me on <a href=\"https://wa.me/923027692296\" target=\"_blank\" " +
+        "rel=\"noopener\">WhatsApp: +92 302 7692296</a> — or try sending again.";
+      sendBtn.disabled = false;
+      sendBtn.removeAttribute("aria-busy");
+      sendLabel.textContent = "Send Inquiry";
+    }
 
     inquiryForm.addEventListener("submit", function(e){
-      if (sending) { e.preventDefault(); return; }
+      e.preventDefault();
+      if (sending) return;
       var bad = validate();
       if (bad) {
-        e.preventDefault();
         setStatus("A few fields need attention before sending.", "error");
         bad.focus();
         return;
       }
-      var honey = document.getElementById("f-honey");
-      if (honey && honey.value) {
-        e.preventDefault();
+      var botcheck = document.getElementById("f-botcheck");
+      if (botcheck && botcheck.checked) {
+        /* Honeypot tripped: pretend success, send nothing. */
         setStatus("Thanks! Your inquiry has been sent. I’ll reply within 24 hours.", "success");
         inquiryForm.reset();
         updateCount();
         return;
       }
-      document.getElementById("f-subject").value =
-        "New Project Inquiry — " + fType.value + " — Umar Tech";
-      document.getElementById("f-replyto").value = fEmail.value.trim();
+      var email = fEmail.value.trim();
+      var subject = "New Project Inquiry — " + fType.value + " — Umar Tech";
+      document.getElementById("f-subject").value = subject;
+      document.getElementById("f-replyto").value = email;
+      var payload = {
+        access_key: "930cfeec-860c-4072-b2ac-87bdf9134180",
+        subject: subject,
+        from_name: "Umar Tech Website",
+        replyto: email,
+        name: fName.value.trim(),
+        email: email,
+        project_type: fType.value,
+        budget: fBudget.value,
+        timeline: fTimeline.value,
+        message: fDetails.value.trim(),
+        botcheck: false
+      };
       sending = true;
       sendBtn.disabled = true;
       sendBtn.setAttribute("aria-busy", "true");
       sendLabel.textContent = "Sending…";
       setStatus("", "");
-      finishTimer = setTimeout(finishSuccess, 2500);
-      /* No preventDefault: the browser POSTs the form to FormSubmit,
-         targeted at the hidden iframe, so this page never navigates. */
+      var controller = ("AbortController" in window) ? new AbortController() : null;
+      var timeout = setTimeout(function(){ if (controller) controller.abort(); }, 8000);
+      fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload),
+        signal: controller ? controller.signal : undefined
+      }).then(function(res){
+        return res.json().catch(function(){ return null; }).then(function(data){
+          clearTimeout(timeout);
+          if (res.ok && data && data.success) finishSuccess();
+          else finishError();
+        });
+      }).catch(function(){
+        clearTimeout(timeout);
+        finishError();
+      });
     });
 
 
