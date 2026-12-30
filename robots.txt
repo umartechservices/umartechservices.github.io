@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umartechservices.github.io/sitemap.xml
