@@ -487,12 +487,12 @@ html[data-theme="dark"] .q-bubble{background:var(--lime);color:#fff}
 .final p{color:#d8c9b8;font-weight:600;font-size:1.12rem;max-width:600px;margin:22px auto 0}
 .final .hero-ctas{margin-top:38px}
 .final .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
-footer{padding:44px 0 56px}
+footer{padding:36px 0 92px}
 .foot{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.foot nav{display:flex;gap:4px;margin-inline:auto;flex-wrap:wrap}
+.foot nav{display:flex;gap:4px;margin-inline:auto;flex-wrap:wrap;justify-content:center}
 .foot nav a{text-decoration:none;font-weight:700;color:var(--ink2);padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px}
 .foot nav a:hover{background:var(--lime-soft);color:var(--ink)}
-.foot .copy{color:var(--muted);font-weight:700;font-size:.92rem;width:100%;text-align:center;margin-top:22px}
+.foot .copy{color:var(--muted);font-weight:700;font-size:.92rem;line-height:1.6;width:100%;text-align:center;margin-top:26px;padding-top:22px;border-top:1px solid var(--line2)}
 
 /* Contact / social links */
 .social-row{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:28px;flex-wrap:wrap;position:relative;z-index:3}
@@ -511,12 +511,9 @@ footer{padding:44px 0 56px}
 .final-email:hover{color:var(--lime)}
 .btn-wa{background:#0e7c4a;color:#fff;box-shadow:0 12px 28px rgba(14,124,74,.35)}
 .btn-wa:hover{transform:translateY(-2px);background:#0a6a3f;box-shadow:0 16px 34px rgba(14,124,74,.45)}
-.foot-contact{width:100%;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center;margin-top:28px;padding-top:26px;border-top:1px solid var(--line2)}
-.foot-contact .social-row{margin-top:0}
 .foot-link{font-weight:800;color:var(--ink2);text-decoration:none;display:inline-flex;gap:9px;align-items:center;min-height:44px}
 .foot-link svg{width:19px;height:19px;flex:none}
 .foot-link:hover{color:var(--lime-deep)}
-footer{padding-bottom:118px}
 
 /* Floating WhatsApp button */
 .wa-float{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:55;display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;min-height:56px;box-shadow:0 16px 36px rgba(18,140,75,.42);transition:transform .2s,box-shadow .2s}
@@ -603,6 +600,11 @@ footer{padding-bottom:118px}
   .about .wrap,.svc-layout,.faq-layout{grid-template-columns:1fr;gap:44px}
   .svc-visual{position:static;min-height:0}
   .faq-intro h2{text-align:left}
+  /* Footer stacks once the single row no longer fits */
+  .foot{flex-direction:column;align-items:center;text-align:center;gap:0}
+  footer .brand{justify-content:center;padding:0}
+  .foot nav{margin:18px 0 0;justify-content:center}
+  footer .nav-cta{display:inline-flex;margin-top:18px}
 }
 @media (max-width:620px){
   .hero{padding:126px 0 56px}
@@ -634,16 +636,14 @@ footer{padding-bottom:118px}
   .filters button[aria-pressed="true"]{background:var(--navy);color:var(--lime);border-color:color-mix(in srgb,var(--lime) 55%,transparent)}
   .work-grid{margin-top:32px}
   /* Footer: centered stack with one consistent rhythm */
-  footer{padding:32px 0 calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  footer{padding:30px 0 calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .foot{flex-direction:column;align-items:center;text-align:center;gap:0}
   footer .brand{justify-content:center;padding:0}
   footer .brand small{display:block;margin-top:3px}
-  .foot nav{margin:20px 0 0;justify-content:center;gap:2px 4px;max-width:344px}
+  .foot nav{margin:18px 0 0;justify-content:center;gap:2px 4px;max-width:344px}
   .foot nav a{padding:8px 10px;min-height:40px;font-size:.95rem}
-  .foot-contact{flex-direction:column;gap:14px;margin-top:20px;padding-top:20px}
-  .foot-contact .social-btn{width:44px;height:44px}
-  .foot-link{min-height:40px;font-size:.95rem;justify-content:center}
-  .foot .copy{margin-top:20px;font-size:.85rem;line-height:1.65;max-width:332px}
+  footer .nav-cta{display:inline-flex;margin-top:18px}
+  .foot .copy{margin-top:22px;padding-top:18px;font-size:.85rem;line-height:1.65;max-width:332px}
   .mock-stage{height:290px;padding:20px}
   .hero-photo{margin-top:48px}
   .hero-photo .photo-chip{left:-8px}
@@ -1275,16 +1275,6 @@ footer{padding-bottom:118px}
         <a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#start-project">Contact</a>
       </nav>
       <a class="btn btn-navy nav-cta" href="https://www.fiverr.com/umarhayat427" target="_blank" rel="noopener">Hire me on Fiverr →</a>
-      <div class="foot-contact">
-        <div class="social-row" aria-label="Contact and social links">
-          <a class="social-btn wa" href="https://wa.me/923027692296?text=Hi%20Umar%2C%20I%20need%20a%20UI%2FUX%20design%20for%20my%20project.%20Can%20we%20discuss%3F" target="_blank" rel="noopener" aria-label="Chat with Umar on WhatsApp" title="WhatsApp"><svg aria-hidden="true"><use href="#icon-whatsapp"/></svg></a>
-          <a class="social-btn li" href="https://www.linkedin.com/in/umar-hayat-633649206" target="_blank" rel="noopener" aria-label="Umar Hayat on LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#icon-linkedin"/></svg></a>
-          <a class="social-btn be" href="https://www.behance.net/umarhayat33" target="_blank" rel="noopener" aria-label="Umar Hayat on Behance" title="Behance"><svg aria-hidden="true"><use href="#icon-behance"/></svg></a>
-          <a class="social-btn mail" href="mailto:umarhayatcreative@gmail.com?subject=UI%2FUX%20design%20project%20enquiry" aria-label="Email Umar Hayat at umarhayatcreative@gmail.com" title="Email"><svg aria-hidden="true"><use href="#icon-mail"/></svg></a>
-        </div>
-        <a class="foot-link" href="mailto:umarhayatcreative@gmail.com?subject=UI%2FUX%20design%20project%20enquiry"><svg aria-hidden="true"><use href="#icon-mail"/></svg>umarhayatcreative@gmail.com</a>
-        <a class="foot-link" href="https://wa.me/923027692296?text=Hi%20Umar%2C%20I%20need%20a%20UI%2FUX%20design%20for%20my%20project.%20Can%20we%20discuss%3F" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>WhatsApp: +92 302 7692296</a>
-      </div>
       <p class="copy">© <span id="year">2026</span> Umar Tech · Umar Hayat · UI/UX Designer &amp; Front-End Developer · Based in Lahore, Pakistan — working with clients worldwide</p>
     </div>
   </div>
