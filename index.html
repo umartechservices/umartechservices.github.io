@@ -628,7 +628,22 @@ footer{padding-bottom:118px}
   .svc-head .price{display:none}
   .a-bubble p{margin-left:12px}
   .brand small{display:none}
-  .filters{border-radius:26px}
+  /* Work filters: compact chips in a neat 2 x 3 grid, no heavy container */
+  .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:transparent;border:0;border-radius:0;padding:0;width:100%;max-width:350px;margin-top:30px}
+  .filters button{min-height:40px;padding:8px 10px;font-size:.875rem;line-height:1.2;white-space:nowrap;background:var(--surface);border:1px solid var(--line);color:var(--ink2)}
+  .filters button[aria-pressed="true"]{background:var(--navy);color:var(--lime);border-color:color-mix(in srgb,var(--lime) 55%,transparent)}
+  .work-grid{margin-top:32px}
+  /* Footer: centered stack with one consistent rhythm */
+  footer{padding:32px 0 calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .foot{flex-direction:column;align-items:center;text-align:center;gap:0}
+  footer .brand{justify-content:center;padding:0}
+  footer .brand small{display:block;margin-top:3px}
+  .foot nav{margin:20px 0 0;justify-content:center;gap:2px 4px;max-width:344px}
+  .foot nav a{padding:8px 10px;min-height:40px;font-size:.95rem}
+  .foot-contact{flex-direction:column;gap:14px;margin-top:20px;padding-top:20px}
+  .foot-contact .social-btn{width:44px;height:44px}
+  .foot-link{min-height:40px;font-size:.95rem;justify-content:center}
+  .foot .copy{margin-top:20px;font-size:.85rem;line-height:1.65;max-width:332px}
   .mock-stage{height:290px;padding:20px}
   .hero-photo{margin-top:48px}
   .hero-photo .photo-chip{left:-8px}
