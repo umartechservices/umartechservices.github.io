@@ -605,7 +605,17 @@ footer{padding-bottom:118px}
   .faq-intro h2{text-align:left}
 }
 @media (max-width:620px){
-  .hero{padding:138px 0 64px}
+  .hero{padding:126px 0 56px}
+  .status{gap:8px;padding:6px 14px 6px 7px;font-size:.82rem;white-space:nowrap;max-width:100%}
+  .status .dot{width:20px;height:20px}
+  .status .dot::after{width:7px;height:7px}
+  .status-extra{display:none}
+  .hero h1{font-size:clamp(2.05rem,9.2vw,2.35rem);line-height:1.1;margin-top:22px}
+  .hero h1 .highlight{border-radius:16px;padding:0 16px 5px;margin-top:8px}
+  .hero-keyline{gap:12px;margin-top:22px;font-size:.95rem;line-height:1.55}
+  .hero-keyline + .hero-sub{margin-top:14px}
+  .hero-sub{font-size:1rem;line-height:1.65}
+  .hero-ctas{margin-top:28px}
   .section{padding:72px 0}
   .work-grid,.price-grid,.steps{grid-template-columns:1fr}
   .price-card h3{min-height:0}
@@ -711,7 +721,7 @@ footer{padding-bottom:118px}
     <span class="sticker s3" aria-hidden="true">Dashboards</span>
     <span class="sticker s4" aria-hidden="true">Figma → Code</span>
     <div class="wrap">
-      <p class="status"><span class="dot" aria-hidden="true"></span> Available for new projects · Lahore, Pakistan — working remotely</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span> Available for new projects<span class="status-extra"> · Lahore, Pakistan — working remotely</span></p>
       <h1>From “it looks okay” to an interface <span class="highlight">people enjoy using.</span></h1>
       <p class="hero-keyline">UI/UX Designer &amp; Front-End Developer in Lahore, Pakistan — designing websites, mobile apps and dashboards for clients worldwide.</p>
       <p class="hero-sub">I’m <strong>Umar Hayat</strong>, the designer and front-end developer behind <strong>Umar Tech</strong>. I design clean, modern screens in Figma — then build them into fast, responsive websites, so your product looks right <em>and</em> works right.</p>
