@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Email Writer AI — AI Email Writer App UI/UX Case Study | Umar Tech</title>
+<meta name="description" content="Email Writer AI UI/UX design case study: an AI email writer app for professionals, students and job seekers — write, reply and fix grammar in one workspace, with rephrase, tone, templates, summarize, translate, expand and shorten tools across 35 screens in light and dark themes, designed in Figma by Umar Hayat, UI/UX designer in Lahore, Pakistan.">
+<meta name="author" content="Umar Hayat">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="canonical" href="https://umartechservices.github.io/work/email-writer-ai.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Umar Tech">
+<meta property="og:title" content="Email Writer AI — AI Email Writer App UI/UX Case Study | Umar Tech">
+<meta property="og:description" content="Write, reply and fix grammar in one workspace: an AI email writer app with tone control and a full writing toolbox — 35 screens in light and dark themes, designed in Figma by Umar Hayat.">
+<meta property="og:url" content="https://umartechservices.github.io/work/email-writer-ai.html">
+<meta property="og:image" content="https://umartechservices.github.io/og-image.png">
+<meta property="og:image:alt" content="Umar Hayat — UI/UX Designer and Front-End Developer, Umar Tech, Lahore, Pakistan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Email Writer AI — AI Email Writer App UI/UX Case Study | Umar Tech">
+<meta name="twitter:description" content="AI email writer app UI/UX design: write, reply and grammar tools, tone control, templates, history and saved drafts across 35 screens in light and dark — designed in Figma by Umar Hayat.">
+<meta name="twitter:image" content="https://umartechservices.github.io/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23171210'/%3E%3Cpath d='M14 12v24a10 10 0 0 0 20 0V12' fill='none' stroke='%23FAF3E8' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M33 19h19M42.5 19v31' fill='none' stroke='%23FF6B4A' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='42.5' cy='19' r='4.6' fill='%23FAF3E8' stroke='%23171210' stroke-width='2.2'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://umartechservices.github.io/work/email-writer-ai.html#email-writer-ai",
+      "name": "Email Writer AI",
+      "headline": "Email Writer AI — AI Email Writer App UI/UX Case Study",
+      "description": "AI email writer app for professionals, students and job seekers: write, reply and grammar tools with tone control, templates, history and saved drafts. 35 screens in light and dark themes, designed in Figma.",
+      "url": "https://umartechservices.github.io/work/email-writer-ai.html",
+      "creator": {
+        "@type": "Person",
+        "name": "Umar Hayat",
+        "jobTitle": "UI/UX Designer & Front-End Developer",
+        "url": "https://umartechservices.github.io/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Umar Tech", "item": "https://umartechservices.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Email Writer AI Case Study", "item": "https://umartechservices.github.io/work/email-writer-ai.html" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf3e8; --bg2:#f4e9d8; --surface:#fffaf1; --surface2:#fdf6ea;
+  --ink:#1a1512; --ink2:#4d423a; --muted:#7d6f63;
+  --coral:#ff6b4a; --coral-deep:#d14a26; --coral-soft:#ffe4d7;
+  --charcoal:#171210; --charcoal2:#241c18; --line:#e6d5bf; --line2:#ecdfcb;
+  --yellow:#ffc94d; --shadow:0 24px 60px rgba(26,21,18,.16);
+  --shadow-sm:0 10px 30px rgba(26,21,18,.11); --radius:28px;
+  /* Email Writer AI product palette */
+  --app-dark:#0B0B0F; --app-surface:#17171D; --app-primary:#FFC531;
+  --app-light-bg:#FFF9EC; --app-light-card:#FFF3D6;
+  --container:1120px; --gutter:24px;
+  --band-x:clamp(24px,5vw,56px); --band-y:56px;
+  --section-space:72px;
+}
+@media (max-width:640px){
+  :root{--gutter:18px;--band-x:20px;--band-y:38px;--section-space:52px}
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141010; --bg2:#171210; --surface:#221b17; --surface2:#1d1713;
+    --ink:#faf3e8; --ink2:#d8c9b8; --muted:#a08d7c;
+    --coral-soft:#3d241b; --line:#3d2f27; --line2:#332720;
+    --shadow:0 24px 60px rgba(0,0,0,.45); --shadow-sm:0 10px 30px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(var(--container),100%);margin-inline:auto;padding-inline:var(--gutter)}
+h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.12;letter-spacing:-.02em}
+section{padding:0 0 var(--section-space)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--coral-soft);color:var(--coral-deep);font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+@media (prefers-color-scheme:dark){.eyebrow{color:var(--coral)}}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--coral);flex:none}
+.sec-head{max-width:740px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.sec-head p{color:var(--ink2);font-size:1.05rem}
+figcaption{color:var(--muted);font-size:.9rem;font-weight:600;margin-top:14px;text-align:center}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Sora",sans-serif;font-weight:800;font-size:1.05rem;padding:8px 0}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--charcoal);display:grid;place-items:center;flex:none}
+.brand small{display:block;font-family:"Manrope",sans-serif;font-weight:700;font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:.98rem;text-decoration:none;border-radius:999px;padding:14px 26px;min-height:50px;border:2px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-coral:hover{background:var(--coral-deep)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--coral);color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.btn-ghost:hover{color:var(--coral)}}
+.btn-sm{padding:10px 20px;min-height:44px;font-size:.92rem}
+.backlink{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--ink2);padding:10px 0;min-height:44px}
+.backlink:hover{color:var(--coral-deep)}
+.hero{padding-top:56px;padding-bottom:var(--section-space)}
+.hero h1{font-size:clamp(2.5rem,6.6vw,4.4rem);font-weight:800;margin:20px 0 14px;max-width:900px}
+.hero h1 .accent{color:var(--coral)}
+.hero .sub{font-size:clamp(1.08rem,2.4vw,1.3rem);color:var(--ink2);max-width:800px;font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:30px 0 38px}
+.play-note{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.95rem;color:var(--ink2);border:2px dashed var(--line);border-radius:999px;padding:12px 22px;min-height:50px}
+.play-note svg{width:18px;height:18px;fill:var(--coral-deep);flex:none}
+@media (prefers-color-scheme:dark){.play-note svg{fill:var(--coral)}}
+.meta-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.meta-card{background:var(--surface);border:1px solid var(--line2);border-radius:20px;padding:18px 20px}
+.meta-card dt{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.meta-card dd{font-family:"Sora",sans-serif;font-weight:700;font-size:1rem;line-height:1.35}
+
+/* ---- App band: the product, light + dark ---- */
+.app-band{background:linear-gradient(160deg,#17171D 0%,var(--app-dark) 55%,#1d1807 130%);color:#f5efdd;border-radius:calc(var(--radius) + 8px);padding:var(--band-y) var(--band-x);box-shadow:var(--shadow)}
+.app-band .eyebrow{background:rgba(255,197,49,.14);color:var(--app-primary)}
+.app-band .eyebrow i{background:var(--app-primary)}
+.app-band h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px;color:#fff}
+.app-band .intro{color:#cfc7ae;max-width:740px;font-size:1.05rem}
+.demo-status{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:26px;font-weight:700;color:#e8dfc4;font-size:.98rem}
+.demo-status b{color:var(--app-primary)}
+.demo-status .hint{color:#a99f83;font-weight:600}
+.phones{display:flex;flex-wrap:wrap;gap:26px;justify-content:center;align-items:flex-start;margin:42px calc(6px - var(--band-x)) 8px}
+.phone-wrap{flex:1 1 330px;max-width:378px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.phone{position:relative;width:100%;aspect-ratio:9/19.5;container-type:inline-size;background:#000;border:1px solid #34343f;border-radius:50px;padding:11px;box-shadow:0 34px 70px rgba(0,0,0,.6)}
+.phone::after{content:"";position:absolute;top:21px;left:50%;transform:translateX(-50%);width:96px;max-width:34%;height:24px;background:#000;border-radius:999px;z-index:2}
+.phone-tag{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.82rem;letter-spacing:.07em;text-transform:uppercase;color:#cfc7ae}
+.phone-tag i{width:11px;height:11px;border-radius:50%;flex:none}
+.phone-tag .dot-light{background:var(--app-light-bg);border:1px solid #6b6350}
+.phone-tag .dot-dark{background:var(--app-dark);border:1px solid #6b6350}
+.phone-screen{border-radius:40px;overflow:hidden;height:100%;font-family:"Inter",system-ui,sans-serif;line-height:1.42;font-size:16px;font-size:5.05cqw;display:flex;flex-direction:column}
+.scr-light{background:var(--app-light-bg);color:#17171D}
+.scr-dark{background:var(--app-dark);color:#f7f2e2}
+.ph-status{flex:none;display:flex;align-items:center;justify-content:space-between;font-size:.82em;font-weight:600;padding:1.05em 1.5em .2em}
+.ph-status svg{width:3.6em;height:.95em;fill:currentColor}
+.ph-body{flex:1;min-height:0;overflow:hidden;padding:.8em 1.1em .9em;display:flex;flex-direction:column;gap:.6em}
+.ph-body>*{flex:none}
+.ph-head{display:flex;align-items:center;gap:.65em}
+.ph-logo{width:2.35em;height:2.35em;border-radius:.72em;background:var(--app-primary);display:grid;place-items:center;flex:none}
+.ph-logo svg{width:1.35em;height:1.35em;stroke:#17171D;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ph-head .name{font-size:1.08em;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.ph-head .sub{font-size:.8em;font-weight:600;opacity:.62}
+.ph-label{font-size:.76em;font-weight:800;letter-spacing:.09em;text-transform:uppercase;opacity:.55}
+.task-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.5em}
+.task-btn{appearance:none;font-family:inherit;font-size:.86em;font-weight:700;border-radius:.95em;padding:.78em .3em;min-height:3.15em;cursor:pointer;border:1.5px solid transparent;display:flex;flex-direction:column;align-items:center;gap:.32em;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.task-btn svg{width:1.3em;height:1.3em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.scr-light .task-btn{background:#fff;color:#4a4638;border-color:#f0e2bd}
+.scr-dark .task-btn{background:var(--app-surface);color:#cfc7ae;border-color:#26262f}
+.task-btn[aria-pressed="true"]{background:var(--app-primary);color:#17171D;border-color:var(--app-primary)}
+.ph-card{border-radius:1.1em;padding:.95em 1em}
+.scr-light .ph-card{background:#fff;border:1px solid #f0e2bd;box-shadow:0 8px 20px rgba(180,140,20,.1)}
+.scr-dark .ph-card{background:var(--app-surface);border:1px solid #26262f}
+.ph-card .t{font-size:.74em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.55;margin-bottom:.4em}
+.ph-card p{font-size:.92em;font-weight:600;line-height:1.5}
+.tone-row{display:flex;flex-wrap:wrap;gap:.45em}
+.tone-btn{appearance:none;font-family:inherit;font-size:.8em;font-weight:700;border-radius:999px;padding:.62em 1em;min-height:3.3em;cursor:pointer;border:1.5px solid transparent;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.scr-light .tone-btn{background:var(--app-light-card);color:#5c532f;border-color:#f0e2bd}
+.scr-dark .tone-btn{background:var(--app-surface);color:#cfc7ae;border-color:#26262f}
+.tone-btn[aria-pressed="true"]{background:#17171D;color:var(--app-primary);border-color:#17171D}
+.scr-dark .tone-btn[aria-pressed="true"]{background:var(--app-primary);color:#17171D;border-color:var(--app-primary)}
+.result-card{border-radius:1.1em;padding:1em}
+.scr-light .result-card{background:var(--app-light-card);border:1.5px solid #f3dd9e}
+.scr-dark .result-card{background:#201c10;border:1.5px solid #4a3f16}
+.result-card .t{display:flex;align-items:center;justify-content:space-between;gap:.6em;font-size:.74em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.5em}
+.scr-light .result-card .t{color:#8a6d00}
+.scr-dark .result-card .t{color:var(--app-primary)}
+.result-card .t .tone-name{letter-spacing:.02em;text-transform:none;font-size:1.05em}
+.result-card p{font-size:.93em;font-weight:600;line-height:1.55;white-space:pre-line}
+.action-row{display:grid;grid-template-columns:1.25fr 1fr 1.15fr;gap:.5em}
+.action-btn{appearance:none;font-family:inherit;font-size:.84em;font-weight:800;border-radius:.95em;padding:.8em .3em;min-height:3.35em;cursor:pointer;border:1.5px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:.4em;transition:background .15s ease,color .15s ease}
+.action-btn svg{width:1.15em;height:1.15em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.action-btn.primary{background:var(--app-primary);color:#17171D}
+.scr-light .action-btn.ghost{background:#fff;color:#4a4638;border-color:#f0e2bd}
+.scr-dark .action-btn.ghost{background:var(--app-surface);color:#e8dfc4;border-color:#26262f}
+.action-btn.saved{background:#17171D;color:var(--app-primary);border-color:#17171D}
+.scr-dark .action-btn.saved{background:var(--app-primary);color:#17171D;border-color:var(--app-primary)}
+.ph-nav{flex:none;display:flex;justify-content:space-around;padding:.75em .4em 1.05em}
+.scr-light .ph-nav{border-top:1px solid #f0e2bd;background:rgba(255,255,255,.65)}
+.scr-dark .ph-nav{border-top:1px solid #26262f}
+.ph-nav svg{width:1.45em;height:1.45em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;opacity:.42}
+.ph-nav svg.on{opacity:1}
+.scr-light .ph-nav svg.on{color:#8a6d00}
+.scr-dark .ph-nav svg.on{color:var(--app-primary)}
+.app-band figcaption{color:#a99f83}
+.app-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.app-feat{background:rgba(255,249,236,.05);border:1px solid rgba(255,249,236,.13);border-radius:20px;padding:20px 22px}
+.app-feat h3{font-size:1rem;margin-bottom:6px;color:#fff}
+.app-feat p{color:#cfc7ae;font-size:.92rem}
+
+.stat-band{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat-card{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:24px 22px}
+.stat-card .n{font-family:"Sora",sans-serif;font-size:2.3rem;font-weight:800;line-height:1;color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.stat-card .n{color:var(--coral)}}
+.stat-card:nth-child(2) .n{color:#b8860b}
+@media (prefers-color-scheme:dark){.stat-card:nth-child(2) .n{color:var(--app-primary)}}
+.stat-card p{color:var(--ink2);font-size:.94rem;font-weight:600;margin-top:8px;line-height:1.5}
+.ps-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ps-card{background:var(--surface);border:1px solid var(--line2);border-radius:24px;padding:30px 28px}
+.ps-card.solution{background:var(--app-dark);border-color:var(--app-dark);color:#f5efdd}
+.ps-card .tagline{font-weight:800;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.ps-card .tagline{color:var(--coral)}}
+.ps-card.solution .tagline{color:var(--app-primary)}
+.ps-card h3{font-size:1.35rem;margin:10px 0 12px}
+.ps-card p{color:var(--ink2);font-size:1rem}
+.ps-card.solution p{color:#cfc7ae}
+.ps-card ul{list-style:none;display:grid;gap:10px;margin-top:18px}
+.ps-card li{padding-left:26px;position:relative;font-weight:600;font-size:.97rem;color:var(--ink2)}
+.ps-card.solution li{color:#e8dfc4}
+.ps-card li::before{content:"";position:absolute;left:2px;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--coral)}
+.ps-card.solution li::before{background:var(--app-primary)}
+.assumption-note{margin-top:14px;background:var(--surface2);border:1px dashed var(--line);border-radius:20px;padding:20px 24px;color:var(--ink2);font-weight:600;font-size:.97rem}
+.assumption-note b{color:var(--ink)}
+.audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.audience{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:26px 24px}
+.audience .ic{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;margin-bottom:16px;background:var(--app-light-card);border:1px solid #f0e2bd}
+.audience .ic svg{width:25px;height:25px;stroke:#8a6d00;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.audience h3{font-size:1.08rem;margin-bottom:7px}
+.audience p{color:var(--ink2);font-size:.94rem;line-height:1.6}
+.audience .needs{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.audience .needs li{font-size:.76rem;font-weight:700;color:#6b5800;background:var(--app-light-card);padding:4px 10px;border-radius:999px}
+@media (prefers-color-scheme:dark){.audience .needs li{background:#2a2410;color:var(--app-primary)}}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feat{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:26px 24px;transition:transform .18s ease,border-color .18s ease}
+.feat:hover{transform:translateY(-4px);border-color:var(--app-primary)}
+.feat .ic{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;margin-bottom:16px;background:var(--app-primary)}
+.feat .ic svg{width:25px;height:25px;stroke:#17171D;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.feat .primary-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--coral-deep);margin-bottom:8px}
+@media (prefers-color-scheme:dark){.feat .primary-tag{color:var(--coral)}}
+.feat h3{font-size:1.08rem;margin-bottom:7px}
+.feat p{color:var(--ink2);font-size:.94rem;line-height:1.6}
+.toolbox{background:var(--surface);border:1px solid var(--line2);border-radius:24px;padding:30px 28px;margin-top:14px}
+.toolbox h3{font-size:1.2rem;margin-bottom:8px}
+.toolbox>p{color:var(--ink2);font-size:.98rem;max-width:680px}
+.tool-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.tool-chip{appearance:none;font-family:"Manrope",sans-serif;font-weight:800;font-size:.95rem;padding:11px 19px;min-height:46px;border-radius:999px;background:var(--surface2);border:1.5px solid var(--line2);color:var(--ink2);cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.tool-chip:hover{border-color:var(--app-primary);color:var(--ink)}
+.tool-chip[aria-pressed="true"]{background:var(--app-primary);border-color:var(--app-primary);color:#17171D}
+.tool-detail{margin-top:20px;background:var(--app-light-bg);border:1px solid #f0e2bd;border-radius:18px;padding:20px 22px;color:#3d3826}
+@media (prefers-color-scheme:dark){.tool-detail{background:#201c10;border-color:#4a3f16;color:#e8dfc4}}
+.tool-detail h4{font-family:"Sora",sans-serif;font-size:1.02rem;margin-bottom:5px;color:#17171D}
+@media (prefers-color-scheme:dark){.tool-detail h4{color:var(--app-primary)}}
+.tool-detail p{font-size:.95rem;font-weight:600;line-height:1.6}
+.flow-card{background:var(--surface);border:1px solid var(--line2);border-radius:24px;padding:30px 28px}
+.flow-steps{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:22px 26px}
+.flow-steps li{display:flex;gap:14px;align-items:flex-start}
+.flow-steps .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--app-light-card);color:#8a6d00;font-family:"Sora",sans-serif;font-weight:800;font-size:.9rem;display:grid;place-items:center}
+@media (prefers-color-scheme:dark){.flow-steps .n{background:#2a2410;color:var(--app-primary)}}
+.flow-steps h3{font-size:1rem;margin-bottom:4px}
+.flow-steps p{color:var(--ink2);font-size:.92rem;line-height:1.55}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.principle{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:24px 22px}
+.principle h3{font-size:1.02rem;margin-bottom:7px}
+.principle p{color:var(--ink2);font-size:.93rem;line-height:1.6}
+.principle .pn{font-family:"Sora",sans-serif;font-weight:800;font-size:.82rem;color:#b8860b;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:10px}
+@media (prefers-color-scheme:dark){.principle .pn{color:var(--app-primary)}}
+.swatch-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.swatch{border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:var(--surface)}
+.swatch .chip{height:88px;border-bottom:1px solid var(--line2)}
+.swatch .info{padding:14px 18px 16px}
+.swatch h3{font-size:.98rem}
+.swatch .hex{font-family:"Sora",sans-serif;font-weight:700;color:var(--coral-deep);font-size:.9rem;margin-top:2px}
+@media (prefers-color-scheme:dark){.swatch .hex{color:var(--coral)}}
+.swatch .use{color:var(--muted);font-size:.86rem;font-weight:600;margin-top:3px}
+.type-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;align-items:stretch;margin-top:14px}
+.type-specimen{background:var(--app-dark);color:#fff;border-radius:22px;padding:32px 30px}
+.type-specimen .aa{font-family:"Inter",sans-serif;font-size:5rem;font-weight:800;line-height:1}
+.type-specimen .aa .dot{color:var(--app-primary)}
+.type-specimen .fname{font-family:"Sora",sans-serif;font-size:1.5rem;font-weight:700;margin-top:14px}
+.type-specimen p{color:#cfc7ae;margin-top:8px;font-size:1rem}
+.type-rows{display:grid;gap:14px}
+.type-row{background:var(--surface);border:1px solid var(--line2);border-radius:20px;padding:18px 22px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 18px}
+.type-row .spec{font-weight:800;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.type-row .s-h{font-family:"Inter",sans-serif;font-size:1.3rem;font-weight:800}
+.type-row .s-ui{font-family:"Inter",sans-serif;font-size:1.02rem;font-weight:700}
+.type-row .s-body{font-size:.98rem;color:var(--ink2);font-weight:600}
+.process{background:var(--charcoal);color:#faf3e8;border-radius:calc(var(--radius) + 8px);padding:var(--band-y) var(--band-x)}
+.process .eyebrow{background:#3d241b;color:var(--coral)}
+.process h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.process .intro{color:#d8c9b8;max-width:740px;font-size:1.05rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.step{background:var(--charcoal2);border:1px solid #3d2f27;border-radius:20px;padding:22px 20px}
+.step .n{font-family:"Sora",sans-serif;font-weight:800;font-size:.85rem;color:var(--charcoal);background:var(--yellow);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:1.02rem;margin-bottom:8px}
+.step ul{list-style:none;display:grid;gap:6px}
+.step li{color:#e8dcc9;font-size:.92rem;font-weight:600;padding-left:18px;position:relative}
+.step li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--yellow)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px;padding-top:32px;border-top:1px solid #3d2f27}
+.tools span.lbl{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem;color:#a08d7c;margin-right:4px}
+.tool{font-family:"Sora",sans-serif;font-weight:700;background:#faf3e8;color:var(--charcoal);padding:10px 20px;border-radius:999px;font-size:.95rem}
+.cta{background:linear-gradient(135deg,var(--coral) 0%,var(--coral-deep) 100%);color:#fff;border-radius:calc(var(--radius) + 8px);padding:var(--band-y) var(--band-x);text-align:center;box-shadow:var(--shadow)}
+.cta .avatar{width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 auto 20px;border:3px solid rgba(255,255,255,.55)}
+.cta h2{font-size:clamp(1.8rem,4.5vw,2.7rem);max-width:660px;margin:0 auto 14px}
+.cta p{color:#ffe9e1;max-width:620px;margin:0 auto 30px;font-size:1.05rem;font-weight:600}
+.cta .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn-white{background:#fff;color:var(--coral-deep)}
+.btn-white:hover{background:#faf3e8}
+.btn-outline-w{background:transparent;border-color:rgba(255,255,255,.65);color:#fff}
+.btn-outline-w:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+footer{border-top:1px solid var(--line2);padding:34px 0 calc(34px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;color:var(--muted);font-size:.92rem;font-weight:600}
+.foot a{font-weight:800;text-decoration:none;color:var(--ink2);padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
+.foot a:hover{color:var(--coral-deep)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn:hover,.feat:hover{transform:none}
+}
+@media (max-width:900px){
+  .meta-row{grid-template-columns:1fr 1fr}
+  .steps,.app-feats,.audience-grid,.principles{grid-template-columns:1fr}
+  .ps-grid,.type-grid{grid-template-columns:1fr}
+  .swatch-grid{grid-template-columns:1fr 1fr}
+  .stat-band{grid-template-columns:1fr 1fr}
+  .feat-grid{grid-template-columns:1fr}
+}
+@media (max-width:540px){
+  .btn{white-space:nowrap}
+  .brand small{display:none}
+  .flow-steps{grid-template-columns:1fr}
+  .hero{padding-top:38px}
+  .hero-cta .btn,.hero-cta .play-note{flex:1 1 100%;justify-content:center}
+  .cta .row .btn{flex:1 1 100%}
+  .phone-wrap{flex-basis:100%;max-width:400px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="https://umartechservices.github.io/">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 64 64"><path d="M14 12v24a10 10 0 0 0 20 0V12" fill="none" stroke="#FAF3E8" stroke-width="7" stroke-linecap="round"/><path d="M33 19h19M42.5 19v31" fill="none" stroke="#FF6B4A" stroke-width="7" stroke-linecap="round"/><circle cx="42.5" cy="19" r="4.6" fill="#FAF3E8" stroke="#171210" stroke-width="2.2"/></svg></span>
+      <span>Umar Tech<small>UI/UX Design &amp; Development</small></span>
+    </a>
+    <a class="btn btn-coral btn-sm" href="https://umartechservices.github.io/#contact">Start a Project</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <a class="backlink" href="https://umartechservices.github.io/#work">&larr; All work</a>
+  </div>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow"><i></i>Mobile App UI/UX Case Study</span>
+      <h1>Email Writer AI — <span class="accent">the right words, in your tone.</span></h1>
+      <p class="sub">An AI email writer app that puts writing, replying and grammar fixing in one calm workspace — so professionals, students and job seekers can say what they mean without staring at a blank page.</p>
+      <div class="hero-cta">
+        <a class="btn btn-coral" href="https://umartechservices.github.io/#contact">Start a Project</a>
+        <a class="btn btn-ghost" href="#app">See the app screens</a>
+        <span class="play-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17c0 .8.9 1.3 1.6.9l14-8.5c.6-.4.6-1.4 0-1.8l-14-8.5C4.9 2.2 4 2.7 4 3.5z"/></svg>Live on Google Play</span>
+      </div>
+      <dl class="meta-row">
+        <div class="meta-card"><dt>Role</dt><dd>UI/UX Designer</dd></div>
+        <div class="meta-card"><dt>Platform</dt><dd>Android · Google Play</dd></div>
+        <div class="meta-card"><dt>Screens</dt><dd>35 — light &amp; dark</dd></div>
+        <div class="meta-card"><dt>Design tool</dt><dd>Figma</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="app">
+    <div class="wrap">
+      <figure class="app-band">
+        <span class="eyebrow"><i></i>The App</span>
+        <h2>One workspace, two themes — same email</h2>
+        <p class="intro">Every one of the 35 screens was designed in both light and dark, with identical layout, hierarchy and actions. Try it below: pick a task and a tone on either phone, and both themes update together — that parity is the design.</p>
+        <p class="demo-status" aria-live="polite"><span>Now showing: <b id="demoTask">Write</b> · <b id="demoTone">Professional</b> tone</span><span class="hint" id="demoHint">Tap Copy, Save or Regenerate on a phone to see the states.</span></p>
+
+        <div class="phones">
+          <div class="phone-wrap">
+            <div class="phone" role="group" aria-label="Email Writer AI light theme screen">
+              <div class="phone-screen scr-light">
+                <div class="ph-status"><span>9:41</span><svg viewBox="0 0 60 16" aria-hidden="true"><rect x="0" y="9" width="4" height="6" rx="1"/><rect x="7" y="6" width="4" height="9" rx="1"/><rect x="14" y="3" width="4" height="12" rx="1"/><rect x="26" y="2" width="30" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="28.5" y="4.5" width="20" height="7" rx="2"/></svg></div>
+                <div class="ph-body">
+                  <div class="ph-head">
+                    <span class="ph-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+                    <span><span class="name">Email Writer AI</span><br><span class="sub">Light theme</span></span>
+                  </div>
+                  <div>
+                    <p class="ph-label" style="margin-bottom:.55em">What do you need?</p>
+                    <div class="task-row">
+                      <button type="button" class="task-btn" data-task="write" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Write</button>
+                      <button type="button" class="task-btn" data-task="reply" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17l-5-5 5-5"/><path d="M4 12h9a7 7 0 0 1 7 7v1"/></svg>Reply</button>
+                      <button type="button" class="task-btn" data-task="grammar" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg>Grammar</button>
+                    </div>
+                  </div>
+                  <div class="ph-card">
+                    <p class="t" data-prompt-label>Your idea</p>
+                    <p data-prompt>Ask my manager for Friday off for a family commitment.</p>
+                  </div>
+                  <div>
+                    <p class="ph-label" style="margin-bottom:.55em">Tone</p>
+                    <div class="tone-row">
+                      <button type="button" class="tone-btn" data-tone="professional" aria-pressed="true">Professional</button>
+                      <button type="button" class="tone-btn" data-tone="friendly" aria-pressed="false">Friendly</button>
+                      <button type="button" class="tone-btn" data-tone="confident" aria-pressed="false">Confident</button>
+                      <button type="button" class="tone-btn" data-tone="concise" aria-pressed="false">Concise</button>
+                    </div>
+                  </div>
+                  <div class="result-card">
+                    <p class="t"><span data-result-label>Your email</span><span class="tone-name" data-tone-name>Professional</span></p>
+                    <p data-result>Subject: Request for leave on Friday
+
+Dear Manager,
+I would like to request Friday off due to a family commitment. I will complete my pending tasks beforehand and remain reachable for anything urgent.
+Thank you for your understanding.</p>
+                  </div>
+                  <div class="action-row">
+                    <button type="button" class="action-btn primary" data-action="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span data-copy-label>Copy</span></button>
+                    <button type="button" class="action-btn ghost" data-action="save" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg><span data-save-label>Save</span></button>
+                    <button type="button" class="action-btn ghost" data-action="regen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg>Regenerate</button>
+                  </div>
+                </div>
+                <div class="ph-nav" aria-hidden="true">
+                  <svg class="on" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg>
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>
+                </div>
+              </div>
+            </div>
+            <span class="phone-tag"><i class="dot-light" aria-hidden="true"></i>Light · #FFF9EC</span>
+          </div>
+
+          <div class="phone-wrap">
+            <div class="phone" role="group" aria-label="Email Writer AI dark theme screen">
+              <div class="phone-screen scr-dark">
+                <div class="ph-status"><span>9:41</span><svg viewBox="0 0 60 16" aria-hidden="true"><rect x="0" y="9" width="4" height="6" rx="1"/><rect x="7" y="6" width="4" height="9" rx="1"/><rect x="14" y="3" width="4" height="12" rx="1"/><rect x="26" y="2" width="30" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="28.5" y="4.5" width="20" height="7" rx="2"/></svg></div>
+                <div class="ph-body">
+                  <div class="ph-head">
+                    <span class="ph-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+                    <span><span class="name">Email Writer AI</span><br><span class="sub">Dark theme</span></span>
+                  </div>
+                  <div>
+                    <p class="ph-label" style="margin-bottom:.55em">What do you need?</p>
+                    <div class="task-row">
+                      <button type="button" class="task-btn" data-task="write" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Write</button>
+                      <button type="button" class="task-btn" data-task="reply" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17l-5-5 5-5"/><path d="M4 12h9a7 7 0 0 1 7 7v1"/></svg>Reply</button>
+                      <button type="button" class="task-btn" data-task="grammar" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg>Grammar</button>
+                    </div>
+                  </div>
+                  <div class="ph-card">
+                    <p class="t" data-prompt-label>Your idea</p>
+                    <p data-prompt>Ask my manager for Friday off for a family commitment.</p>
+                  </div>
+                  <div>
+                    <p class="ph-label" style="margin-bottom:.55em">Tone</p>
+                    <div class="tone-row">
+                      <button type="button" class="tone-btn" data-tone="professional" aria-pressed="true">Professional</button>
+                      <button type="button" class="tone-btn" data-tone="friendly" aria-pressed="false">Friendly</button>
+                      <button type="button" class="tone-btn" data-tone="confident" aria-pressed="false">Confident</button>
+                      <button type="button" class="tone-btn" data-tone="concise" aria-pressed="false">Concise</button>
+                    </div>
+                  </div>
+                  <div class="result-card">
+                    <p class="t"><span data-result-label>Your email</span><span class="tone-name" data-tone-name>Professional</span></p>
+                    <p data-result>Subject: Request for leave on Friday
+
+Dear Manager,
+I would like to request Friday off due to a family commitment. I will complete my pending tasks beforehand and remain reachable for anything urgent.
+Thank you for your understanding.</p>
+                  </div>
+                  <div class="action-row">
+                    <button type="button" class="action-btn primary" data-action="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span data-copy-label>Copy</span></button>
+                    <button type="button" class="action-btn ghost" data-action="save" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg><span data-save-label>Save</span></button>
+                    <button type="button" class="action-btn ghost" data-action="regen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg>Regenerate</button>
+                  </div>
+                </div>
+                <div class="ph-nav" aria-hidden="true">
+                  <svg class="on" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg>
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>
+                </div>
+              </div>
+            </div>
+            <span class="phone-tag"><i class="dot-dark" aria-hidden="true"></i>Dark · #0B0B0F</span>
+          </div>
+        </div>
+        <figcaption>Interactive recreation of the Email Writer AI workspace — the same screen in light and dark, at equal size. Example text is illustrative.</figcaption>
+
+        <div class="app-feats">
+          <div class="app-feat"><h3>Three primary actions</h3><p>Write, Reply and Grammar sit at the top as large, equal targets — the three jobs people open the app for, with nothing competing for attention.</p></div>
+          <div class="app-feat"><h3>Tone before generation</h3><p>Professional, Friendly, Confident or Concise is chosen before the result appears, so the first draft already sounds like the sender intended.</p></div>
+          <div class="app-feat"><h3>Every result has a next step</h3><p>Copy, Save and Regenerate are always present under the result. No dead ends, no hunting through menus to use what was just written.</p></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-label="Project at a glance">
+    <div class="wrap">
+      <div class="stat-band">
+        <div class="stat-card"><p class="n">35</p><p>Screens designed, each in a light and a dark version</p></div>
+        <div class="stat-card"><p class="n">3</p><p>Primary tools up front — Write, Reply and Grammar</p></div>
+        <div class="stat-card"><p class="n">8</p><p>Supporting tools in the toolbox, from rephrase to translate</p></div>
+        <div class="stat-card"><p class="n">2</p><p>Themes with full parity — same layout, same actions</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Problem &amp; Solution</span>
+        <h2>A short email can still be hard to send</h2>
+        <p>The design started from three everyday frustrations that make people delay, rewrite or avoid sending an email altogether.</p>
+      </div>
+      <div class="ps-grid">
+        <div class="ps-card">
+          <p class="tagline">The problem</p>
+          <h3>Blank page, wrong tone, shaky grammar</h3>
+          <p>Knowing what you want to say is not the same as knowing how to write it — especially when the reader is a manager, a teacher or a hiring team.</p>
+          <ul>
+            <li><b>The blank page:</b> starting from nothing, with no structure for subject, greeting or sign-off.</li>
+            <li><b>Tone anxiety:</b> too casual sounds careless, too formal sounds stiff — and the difference is a few words.</li>
+            <li><b>Grammar doubt:</b> small errors undermine an otherwise good message, so people check and re-check.</li>
+            <li><b>App switching:</b> drafting in one place, checking grammar in another, translating in a third.</li>
+          </ul>
+        </div>
+        <div class="ps-card solution">
+          <p class="tagline">The solution</p>
+          <h3>One workspace for the whole job</h3>
+          <p>Email Writer AI keeps the full writing task in a single flow: choose what you need, add your idea or the email you received, pick a tone, and work with the result — without leaving the screen.</p>
+          <ul>
+            <li>Write, Reply and Grammar as three clear starting points.</li>
+            <li>Tone control before generation, not as an afterthought.</li>
+            <li>A toolbox for rephrasing, templates, summarizing, translating, expanding and shortening.</li>
+            <li>History and Saved so a good draft is never lost.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="assumption-note"><b>A note on evidence:</b> the problem framing above is labelled as <b>design assumptions</b> — the working hypotheses the interface was designed around — rather than measured research findings or user statistics.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Who It Is For</span>
+        <h2>Three audiences, one writing desk</h2>
+        <p>The same workspace serves three groups whose emails carry different stakes — the tools stay constant, the tone and templates flex.</p>
+      </div>
+      <div class="audience-grid">
+        <div class="audience">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2"/><path d="M3 13h18"/></svg></span>
+          <h3>Professionals</h3>
+          <p>Leave requests, follow-ups, status updates and client replies — written clearly, in a tone that fits the relationship.</p>
+          <ul class="needs"><li>Leave requests</li><li>Follow-ups</li><li>Client replies</li></ul>
+        </div>
+        <div class="audience">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5Z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg></span>
+          <h3>Students</h3>
+          <p>Emails to teachers and institutions: extension requests, questions about coursework, and applications that read respectfully.</p>
+          <ul class="needs"><li>Extension requests</li><li>Teacher emails</li><li>Applications</li></ul>
+        </div>
+        <div class="audience">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M8.5 11h5M11 8.5v5"/></svg></span>
+          <h3>Job seekers</h3>
+          <p>Cover emails, interview follow-ups and thank-you notes — confident, concise, and free of the small errors that cost attention.</p>
+          <ul class="needs"><li>Cover emails</li><li>Interview follow-ups</li><li>Thank-you notes</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Features</span>
+        <h2>Three primary tools, one toolbox</h2>
+        <p>The home screen leads with the three jobs that matter most. Everything else lives one tap away in the toolbox, grouped by what it does to your text.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+          <span class="primary-tag">Primary tool</span>
+          <h3>Write</h3>
+          <p>Start from a rough idea — “ask for Friday off” — and get a complete email with subject, greeting, body and sign-off in the tone you chose.</p>
+        </div>
+        <div class="feat">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 17l-5-5 5-5"/><path d="M4 12h9a7 7 0 0 1 7 7v1"/></svg></span>
+          <span class="primary-tag">Primary tool</span>
+          <h3>Reply</h3>
+          <p>Paste the email you received and say what your answer should be. The reply keeps the thread's context and matches your chosen tone.</p>
+        </div>
+        <div class="feat">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg></span>
+          <span class="primary-tag">Primary tool</span>
+          <h3>Grammar</h3>
+          <p>Paste your own draft and get it back corrected — spelling, grammar and punctuation fixed while your meaning and voice stay intact.</p>
+        </div>
+      </div>
+
+      <div class="toolbox">
+        <h3>The toolbox</h3>
+        <p>Eight supporting tools handle the edits around the main job. Select one to see what it does and where it sits in the flow.</p>
+        <div class="tool-chips" role="group" aria-label="Toolbox tools">
+          <button type="button" class="tool-chip" data-tool="rephrase" aria-pressed="true">Rephrase</button>
+          <button type="button" class="tool-chip" data-tool="tone" aria-pressed="false">Tone</button>
+          <button type="button" class="tool-chip" data-tool="templates" aria-pressed="false">Templates</button>
+          <button type="button" class="tool-chip" data-tool="summarize" aria-pressed="false">Summarize</button>
+          <button type="button" class="tool-chip" data-tool="translate" aria-pressed="false">Translate</button>
+          <button type="button" class="tool-chip" data-tool="expand" aria-pressed="false">Expand</button>
+          <button type="button" class="tool-chip" data-tool="shorten" aria-pressed="false">Shorten</button>
+          <button type="button" class="tool-chip" data-tool="history" aria-pressed="false">History &amp; Saved</button>
+        </div>
+        <div class="tool-detail" aria-live="polite">
+          <h4 id="toolTitle">Rephrase</h4>
+          <p id="toolText">Say the same thing a better way. Rephrase rewrites a sentence or a whole draft while keeping its meaning — useful when a line reads awkwardly but the point is right.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>User Flow</span>
+        <h2>From idea to sent-ready in one path</h2>
+        <p>Every tool follows the same seven-step flow, so learning one tool teaches the whole app.</p>
+      </div>
+      <div class="flow-card">
+        <ol class="flow-steps">
+          <li><span class="n">1</span><div><h3>Choose</h3><p>Pick Write, Reply or Grammar — or a toolbox tool — from large, labelled targets.</p></div></li>
+          <li><span class="n">2</span><div><h3>Enter</h3><p>Add your idea, paste the email you are replying to, or drop in your own draft.</p></div></li>
+          <li><span class="n">3</span><div><h3>Set the tone</h3><p>Professional, Friendly, Confident or Concise — chosen before anything is generated.</p></div></li>
+          <li><span class="n">4</span><div><h3>Generate</h3><p>The result appears in a clearly marked card, separate from your input, with the tone named.</p></div></li>
+          <li><span class="n">5</span><div><h3>Copy</h3><p>One tap copies the finished email, ready to paste into any mail app. The button confirms the copy.</p></div></li>
+          <li><span class="n">6</span><div><h3>Save</h3><p>Keep the draft in Saved, and find every past result again in History.</p></div></li>
+          <li><span class="n">7</span><div><h3>Regenerate</h3><p>Not quite right? Generate another version in the same tone without re-entering anything.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Design Principles</span>
+        <h2>Rules the interface follows on every screen</h2>
+        <p>Six principles kept 35 screens in two themes feeling like one product.</p>
+      </div>
+      <div class="principles">
+        <div class="principle"><span class="pn">Principle 01</span><h3>One primary action</h3><p>Each screen has a single obvious next step, highlighted in the primary yellow. Secondary actions stay quiet beside it.</p></div>
+        <div class="principle"><span class="pn">Principle 02</span><h3>Large targets</h3><p>Interactive elements are built on 48px touch targets, so task cards, tone chips and actions are easy to hit one-handed.</p></div>
+        <div class="principle"><span class="pn">Principle 03</span><h3>Visible feedback</h3><p>Copy confirms, Save changes state, the selected tone is always named on the result. The app answers every tap.</p></div>
+        <div class="principle"><span class="pn">Principle 04</span><h3>Tone in the user's control</h3><p>The writer decides how they sound before generation — and can change tone and regenerate without starting over.</p></div>
+        <div class="principle"><span class="pn">Principle 05</span><h3>Designed states</h3><p>Empty, input, generating, result, saved and history states are all designed screens, not afterthoughts — in both themes.</p></div>
+        <div class="principle"><span class="pn">Principle 06</span><h3>No dead ends</h3><p>Every result offers Copy, Save and Regenerate. Every list leads back into the workspace. There is always a next step.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Design System</span>
+        <h2>Warm light, true dark, one signal colour</h2>
+        <p>A single yellow carries every primary action in both themes. Light mode is a warm paper tone; dark mode is near-black with a lifted surface — the layout never changes between them.</p>
+      </div>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="chip" style="background:#0B0B0F"></div><div class="info"><h3>Dark background</h3><p class="hex">#0B0B0F</p><p class="use">Dark theme canvas</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#17171D"></div><div class="info"><h3>Dark surface</h3><p class="hex">#17171D</p><p class="use">Cards on dark</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#FFC531"></div><div class="info"><h3>Primary</h3><p class="hex">#FFC531</p><p class="use">Actions &amp; selection</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#FFF9EC"></div><div class="info"><h3>Light background</h3><p class="hex">#FFF9EC</p><p class="use">Light theme canvas</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#FFF3D6"></div><div class="info"><h3>Light card</h3><p class="hex">#FFF3D6</p><p class="use">Result &amp; highlight cards</p></div></div>
+      </div>
+      <div class="type-grid">
+        <div class="type-specimen">
+          <p class="aa">Aa<span class="dot">.</span></p>
+          <p class="fname">Inter</p>
+          <p>One typeface across the whole app — clear at small sizes for email body text, confident in headings and buttons, and identical in light and dark.</p>
+        </div>
+        <div class="type-rows">
+          <div class="type-row"><span class="s-h">Write your email</span><span class="spec">Headings · Inter Bold</span></div>
+          <div class="type-row"><span class="s-ui">Professional · Friendly · Confident</span><span class="spec">UI &amp; chips · Inter Semibold</span></div>
+          <div class="type-row"><span class="s-body">Dear Manager, I would like to request Friday off…</span><span class="spec">Email body · Inter Regular</span></div>
+          <div class="type-row"><span class="s-ui">8pt spacing · 48px targets</span><span class="spec">Layout system</span></div>
+        </div>
+      </div>
+      <p class="assumption-note"><b>System rules:</b> spacing follows an <b>8pt grid</b>, touch targets are at least <b>48px</b>, and every colour above is a named token — so the light and dark versions of all 35 screens stay in sync by construction, not by manual matching.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="process">
+        <span class="eyebrow"><i></i>Process</span>
+        <h2>How the design came together</h2>
+        <p class="intro">From the writing problem to a two-theme system of 35 screens, ready for Android development.</p>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><h3>Frame the problem</h3><ul><li>Blank page, tone and grammar as design assumptions</li><li>Professionals, students and job seekers as audiences</li><li>Three primary jobs: write, reply, fix</li></ul></div>
+          <div class="step"><span class="n">2</span><h3>Map the flow</h3><ul><li>One seven-step flow for every tool</li><li>Tone chosen before generation</li><li>Copy, Save and Regenerate on every result</li></ul></div>
+          <div class="step"><span class="n">3</span><h3>Design the workspace</h3><ul><li>Home with three large primary actions</li><li>Toolbox grouped by edit type</li><li>History and Saved as first-class destinations</li></ul></div>
+          <div class="step"><span class="n">4</span><h3>Build both themes</h3><ul><li>Warm light theme on #FFF9EC</li><li>Near-black dark theme on #0B0B0F</li><li>One primary yellow across both</li></ul></div>
+          <div class="step"><span class="n">5</span><h3>Cover every state</h3><ul><li>Empty, input and generating states</li><li>Result, copied and saved feedback</li><li>35 screens, each in light and dark</li></ul></div>
+          <div class="step"><span class="n">6</span><h3>System &amp; handoff</h3><ul><li>Inter type scale and colour tokens</li><li>8pt spacing, 48px touch targets</li><li>Figma file organised for development</li></ul></div>
+        </div>
+        <div class="tools"><span class="lbl">Tools</span><span class="tool">Figma</span><span class="tool">Inter</span><span class="tool">Android</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <img class="avatar" src="data:image/webp;base64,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" alt="Umar Hayat, UI/UX designer and front-end developer" width="74" height="74" loading="lazy" decoding="async">
+        <h2>Have an app idea that needs this kind of care?</h2>
+        <p>I'm Umar Hayat, a UI/UX designer and front-end developer in Lahore, Pakistan. I design mobile apps, websites and dashboards in Figma — light and dark, every state covered.</p>
+        <div class="row">
+          <a class="btn btn-white" href="https://umartechservices.github.io/#contact">Start a Project</a>
+          <a class="btn btn-outline-w" href="https://umartechservices.github.io/#work">See more work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© Umar Tech — Umar Hayat, UI/UX Designer &amp; Front-End Developer, Lahore, Pakistan</span>
+    <span><a href="https://umartechservices.github.io/#work">All work</a> · <a href="https://umartechservices.github.io/#contact">Start a Project</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var TASKS = {
+    write: {
+      name: "Write",
+      promptLabel: "Your idea",
+      prompt: "Ask my manager for Friday off for a family commitment.",
+      resultLabel: "Your email",
+      tones: {
+        professional: [
+          "Subject: Request for leave on Friday\n\nDear Manager,\nI would like to request Friday off due to a family commitment. I will complete my pending tasks beforehand and remain reachable for anything urgent.\nThank you for your understanding.",
+          "Subject: Leave request — this Friday\n\nDear Manager,\nPlease consider this a request for leave this Friday for a family commitment. My current work will be handed over in advance so nothing is delayed.\nKind regards."
+        ],
+        friendly: [
+          "Subject: A day off this Friday?\n\nHi,\nHope you're doing well. I need to take this Friday off for a family commitment — I'll wrap everything up before then so the team isn't affected.\nThanks a lot!",
+          "Subject: Friday leave\n\nHi team,\nJust a heads-up that I'll be off this Friday for a family commitment. I'll finish my tasks early and catch up on anything waiting when I'm back.\nThank you!"
+        ],
+        confident: [
+          "Subject: Leave on Friday\n\nDear Manager,\nI will be taking Friday off for a family commitment. My deliverables will be completed ahead of schedule, and I will brief the team before I leave.\nRegards.",
+          "Subject: Friday — planned leave\n\nDear Manager,\nConfirming my leave this Friday. All open items will be closed or handed over by Thursday evening, so coverage is in place.\nThank you."
+        ],
+        concise: [
+          "Subject: Leave request — Friday\n\nDear Manager,\nRequesting Friday off for a family commitment. Work will be completed in advance.\nThank you.",
+          "Subject: Friday off\n\nHi,\nI need Friday off for a family commitment. Tasks will be done beforehand.\nThanks."
+        ]
+      }
+    },
+    reply: {
+      name: "Reply",
+      promptLabel: "Email you received",
+      prompt: "“Can you share the updated report by tomorrow morning?”",
+      resultLabel: "Your reply",
+      tones: {
+        professional: [
+          "Dear Sir,\nThank you for your message. I will share the updated report by tomorrow morning. Please let me know if you need any specific section highlighted.\nKind regards.",
+          "Hello,\nNoted, thank you. The updated report will be with you tomorrow morning, with the latest figures included.\nBest regards."
+        ],
+        friendly: [
+          "Hi,\nThanks for checking in! I'll send the updated report over by tomorrow morning — just putting the final touches on it.\nBest wishes.",
+          "Hi there,\nSure thing — you'll have the updated report tomorrow morning. Shout if you need anything else in the meantime!"
+        ],
+        confident: [
+          "Hello,\nYes — the updated report will be in your inbox tomorrow morning, complete with the revised numbers.\nRegards.",
+          "Hi,\nConfirmed. Expect the updated report tomorrow morning; it will cover everything requested.\nThank you."
+        ],
+        concise: [
+          "Hi,\nYes, I'll share the updated report by tomorrow morning.\nThanks.",
+          "Hello,\nConfirmed — report coming tomorrow morning.\nRegards."
+        ]
+      }
+    },
+    grammar: {
+      name: "Grammar",
+      promptLabel: "Your draft",
+      prompt: "“I has send the file yesterday, please check it and let me know if any thing is missing.”",
+      resultLabel: "Corrected",
+      tones: {
+        professional: [
+          "I sent the file yesterday. Please review it and let me know if anything is missing.\n\nChanges: verb tense corrected, “anything” joined, sentence split for clarity.",
+          "I have sent the file yesterday — please check it and inform me if anything is missing.\n\nChanges: auxiliary verb fixed and wording made formal."
+        ],
+        friendly: [
+          "I sent the file yesterday — please have a look and let me know if anything's missing!\n\nChanges: tense corrected, friendly contraction kept.",
+          "Just sent the file yesterday. Could you check it and tell me if anything is missing?\n\nChanges: grammar fixed, tone kept warm."
+        ],
+        confident: [
+          "I sent the file yesterday. Please confirm whether anything is missing.\n\nChanges: direct phrasing, errors removed.",
+          "The file was sent yesterday. Let me know if anything is missing.\n\nChanges: passive form for a firm, clear tone."
+        ],
+        concise: [
+          "Sent the file yesterday. Please check if anything is missing.\n\nChanges: shortened, errors fixed.",
+          "File sent yesterday — please confirm it's complete.\n\nChanges: brief and correct."
+        ]
+      }
+    }
+  };
+  var TONE_NAMES = { professional:"Professional", friendly:"Friendly", confident:"Confident", concise:"Concise" };
+  var state = { task:"write", tone:"professional", variant:0, saved:false };
+
+  function all(sel){ return Array.prototype.slice.call(document.querySelectorAll(sel)); }
+  function currentText(){ return TASKS[state.task].tones[state.tone][state.variant]; }
+
+  function render(){
+    var t = TASKS[state.task];
+    all("[data-task]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-task")===state.task ? "true" : "false"); });
+    all("[data-tone]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tone")===state.tone ? "true" : "false"); });
+    all("[data-prompt-label]").forEach(function(el){ el.textContent = t.promptLabel; });
+    all("[data-prompt]").forEach(function(el){ el.textContent = t.prompt; });
+    all("[data-result-label]").forEach(function(el){ el.textContent = t.resultLabel; });
+    all("[data-tone-name]").forEach(function(el){ el.textContent = TONE_NAMES[state.tone]; });
+    all("[data-result]").forEach(function(el){ el.textContent = currentText(); });
+    all("[data-save-label]").forEach(function(el){ el.textContent = state.saved ? "Saved" : "Save"; });
+    all('[data-action="save"]').forEach(function(b){
+      b.setAttribute("aria-pressed", state.saved ? "true" : "false");
+      b.classList.toggle("saved", state.saved);
+      b.classList.toggle("ghost", !state.saved);
+    });
+    document.getElementById("demoTask").textContent = t.name;
+    document.getElementById("demoTone").textContent = TONE_NAMES[state.tone];
+  }
+  function hint(msg){ document.getElementById("demoHint").textContent = msg; }
+
+  all("[data-task]").forEach(function(b){
+    b.addEventListener("click", function(){
+      state.task = b.getAttribute("data-task"); state.variant = 0; state.saved = false;
+      render(); hint("Same " + TONE_NAMES[state.tone].toLowerCase() + " tone, new task — in both themes.");
+    });
+  });
+  all("[data-tone]").forEach(function(b){
+    b.addEventListener("click", function(){
+      state.tone = b.getAttribute("data-tone"); state.variant = 0; state.saved = false;
+      render(); hint("Tone changed before generation — the result is rewritten to match.");
+    });
+  });
+  all('[data-action="regen"]').forEach(function(b){
+    b.addEventListener("click", function(){
+      state.variant = (state.variant + 1) % TASKS[state.task].tones[state.tone].length;
+      state.saved = false; render();
+      hint("A fresh version in the same tone — no need to re-enter anything.");
+    });
+  });
+  all('[data-action="save"]').forEach(function(b){
+    b.addEventListener("click", function(){
+      state.saved = !state.saved; render();
+      hint(state.saved ? "Saved — find it later under Saved, in either theme." : "Removed from Saved. History still keeps the result.");
+    });
+  });
+  all('[data-action="copy"]').forEach(function(b){
+    b.addEventListener("click", function(){
+      var text = currentText();
+      function done(){
+        all("[data-copy-label]").forEach(function(el){ el.textContent = "Copied"; });
+        hint("Copied — ready to paste into any mail app.");
+        setTimeout(function(){ all("[data-copy-label]").forEach(function(el){ el.textContent = "Copy"; }); }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement("textarea");
+        ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); done(); }
+        catch(e){ hint("Copy was blocked here — in the app, one tap copies the email."); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  var TOOLS = {
+    rephrase: ["Rephrase", "Say the same thing a better way. Rephrase rewrites a sentence or a whole draft while keeping its meaning — useful when a line reads awkwardly but the point is right."],
+    tone: ["Tone", "Shift how a draft sounds without rewriting it yourself: more professional for a manager, friendlier for a colleague, more confident for a negotiation, more concise for a busy reader."],
+    templates: ["Templates", "Ready-made structures for common emails — leave requests, follow-ups, applications, thank-you notes — so nobody starts from a blank page."],
+    summarize: ["Summarize", "Turn a long email thread into the points that matter, so the reply can answer what was actually asked."],
+    translate: ["Translate", "Write in the language you think in, send in the language the reader expects — the draft and its translation stay side by side in one workspace."],
+    expand: ["Expand", "A two-line draft becomes a complete, polite email with greeting, context and sign-off filled in around your point."],
+    shorten: ["Shorten", "Trim a long draft down to its essential message while keeping the tone — respect for the reader's time, built in."],
+    history: ["History & Saved", "Every generated result is kept in History, and the ones worth reusing can be pinned in Saved — a good draft is never lost, in either theme."]
+  };
+  all("[data-tool]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var key = b.getAttribute("data-tool");
+      all("[data-tool]").forEach(function(x){ x.setAttribute("aria-pressed", x===b ? "true" : "false"); });
+      document.getElementById("toolTitle").textContent = TOOLS[key][0];
+      document.getElementById("toolText").textContent = TOOLS[key][1];
+    });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

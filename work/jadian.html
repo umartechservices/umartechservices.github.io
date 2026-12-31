@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Jadian — Compliance Inspection SaaS Website UI/UX Design Case Study | Umar Tech</title>
+<meta name="description" content="Jadian is a compliance inspection software website UI/UX design case study: 12 desktop pages covering online forms, data management, customer portal, task management, offline mobile and analytics — designed in Figma by Umar Hayat, UI/UX designer in Lahore, Pakistan.">
+<meta name="author" content="Umar Hayat">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#171210">
+<link rel="canonical" href="https://umartechservices.github.io/work/jadian.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Umar Tech">
+<meta property="og:title" content="Jadian — Compliance Inspection SaaS Website UI/UX Design Case Study | Umar Tech">
+<meta property="og:description" content="A large, feature-heavy B2B product made easy to navigate: grouped navigation, a Quick Tour, plain-language headings and a consistent title–detail–contact pattern across 12 desktop pages, designed in Figma by Umar Hayat.">
+<meta property="og:url" content="https://umartechservices.github.io/work/jadian.html">
+<meta property="og:image" content="https://umartechservices.github.io/og-image.png">
+<meta property="og:image:alt" content="Umar Hayat — UI/UX Designer and Front-End Developer, Umar Tech, Lahore, Pakistan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jadian — Compliance Inspection SaaS Website UI/UX Design Case Study | Umar Tech">
+<meta name="twitter:description" content="Compliance inspection SaaS website UI/UX design: 12 desktop pages, six product areas and six services in one clear system — designed in Figma by Umar Hayat.">
+<meta name="twitter:image" content="https://umartechservices.github.io/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23171210'/%3E%3Cpath d='M14 12v24a10 10 0 0 0 20 0V12' fill='none' stroke='%23FAF3E8' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M33 19h19M42.5 19v31' fill='none' stroke='%23FF6B4A' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='42.5' cy='19' r='4.6' fill='%23FAF3E8' stroke='%23171210' stroke-width='2.2'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://umartechservices.github.io/work/jadian.html#jadian",
+      "name": "Jadian — Compliance Inspection Software Website",
+      "headline": "Jadian — Compliance Inspection SaaS Website UI/UX Design Case Study",
+      "description": "Website UI/UX design for compliance inspection software: 12 desktop pages covering online forms, data management, a customer portal, task management, offline mobile, analytics and reporting, designed in Figma.",
+      "url": "https://umartechservices.github.io/work/jadian.html",
+      "creator": {
+        "@type": "Person",
+        "name": "Umar Hayat",
+        "jobTitle": "UI/UX Designer & Front-End Developer",
+        "url": "https://umartechservices.github.io/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Umar Tech", "item": "https://umartechservices.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Jadian Case Study", "item": "https://umartechservices.github.io/work/jadian.html" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf3e8; --bg2:#f4e9d8; --surface:#fffaf1; --surface2:#fdf6ea;
+  --ink:#1a1512; --ink2:#4d423a; --muted:#7d6f63;
+  --coral:#ff6b4a; --coral-deep:#d14a26; --coral-soft:#ffe4d7;
+  --charcoal:#171210; --charcoal2:#241c18; --line:#e6d5bf; --line2:#ecdfcb;
+  --shadow:0 24px 60px rgba(26,21,18,.16);
+  --shadow-sm:0 10px 30px rgba(26,21,18,.11); --radius:28px;
+  --jd-navy:#1A1A2C; --jd-blue:#279FDA; --jd-blue-deep:#1779ab; --jd-canvas:#F4F8FF;
+  --jd-body:#55617a; --jd-border:#dbe7f5;
+  /* One container system for every section, hero through CTA */
+  --container:1120px; --gutter:24px;
+  --band-x:clamp(24px,5vw,56px); --band-y:56px;
+  --section-space:72px;
+}
+@media (max-width:640px){
+  :root{--gutter:18px;--band-x:20px;--band-y:38px;--section-space:52px}
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141010; --bg2:#171210; --surface:#221b17; --surface2:#1d1713;
+    --ink:#faf3e8; --ink2:#d8c9b8; --muted:#a08d7c;
+    --coral-soft:#3d241b; --line:#3d2f27; --line2:#332720;
+    --shadow:0 24px 60px rgba(0,0,0,.45); --shadow-sm:0 10px 30px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(var(--container),100%);margin-inline:auto;padding-inline:var(--gutter)}
+h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.12;letter-spacing:-.02em}
+section{padding:0 0 var(--section-space)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--coral-soft);color:var(--coral-deep);font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+@media (prefers-color-scheme:dark){.eyebrow{color:var(--coral)}}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--coral);flex:none}
+.sec-head{max-width:740px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.sec-head p{color:var(--ink2);font-size:1.05rem}
+figcaption{color:var(--muted);font-size:.9rem;font-weight:600;margin-top:14px;text-align:center}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Sora",sans-serif;font-weight:800;font-size:1.05rem;padding:8px 0;min-height:44px}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--charcoal);display:grid;place-items:center;flex:none}
+.brand small{display:block;font-family:"Manrope",sans-serif;font-weight:700;font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:.98rem;text-decoration:none;border-radius:999px;padding:14px 26px;min-height:50px;border:2px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-coral:hover{background:var(--coral-deep)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--coral);color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.btn-ghost:hover{color:var(--coral)}}
+.btn-sm{padding:10px 20px;min-height:44px;font-size:.92rem}
+.hero{padding-top:56px;padding-bottom:var(--section-space)}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;margin:20px 0 14px}
+.hero h1 .accent{color:var(--coral)}
+.hero .sub{font-size:clamp(1.08rem,2.4vw,1.3rem);color:var(--ink2);max-width:800px;font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 38px}
+.meta-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px}
+.meta-card{background:var(--surface);border:1px solid var(--line2);border-radius:20px;padding:18px 20px}
+.meta-card dt{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.meta-card dd{font-family:"Sora",sans-serif;font-weight:700;font-size:1rem;line-height:1.35}
+
+/* Jadian UI mockups (CSS, built from the design system) */
+.mock{font-family:"Outfit",sans-serif;color:var(--jd-navy);background:var(--jd-canvas);border-radius:var(--radius);border:1px solid var(--jd-border);box-shadow:var(--shadow);overflow:hidden;text-align:left}
+.mock-bar{display:flex;align-items:center;gap:8px;padding:13px 18px;border-bottom:1px solid var(--jd-border);background:#fff}
+.mock-bar i{width:11px;height:11px;border-radius:50%;background:var(--jd-border);flex:none}
+.mock-bar i:first-child{background:#e0655a}
+.mock-bar i:nth-child(2){background:#e9b44c}
+.mock-bar i:nth-child(3){background:#3fae7a}
+.mock-bar .url{margin-left:10px;background:var(--jd-canvas);color:var(--jd-body);font-size:.8rem;font-weight:500;padding:5px 14px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jd-nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:16px 26px;background:#fff;border-bottom:1px solid var(--jd-border)}
+.jd-logo{font-weight:800;font-size:1.25rem;letter-spacing:-.02em;color:var(--jd-navy);display:flex;align-items:center;gap:8px}
+.jd-logo b{width:26px;height:26px;border-radius:8px;background:var(--jd-navy);display:grid;place-items:center;flex:none}
+.jd-links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.jd-links span{font-size:.88rem;font-weight:600;color:var(--jd-body);padding:8px 11px;border-radius:999px}
+.jd-links span.on{color:var(--jd-navy);background:var(--jd-canvas)}
+.jd-demo{background:var(--jd-blue);color:#fff;font-weight:700;font-size:.88rem;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.jd-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;padding:38px 40px 40px;align-items:center;background:linear-gradient(150deg,#fff 0%,var(--jd-canvas) 70%)}
+.jd-hero h3{font-family:"Outfit",sans-serif;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.12;letter-spacing:-.02em}
+.jd-hero h3 em{font-style:normal;color:var(--jd-blue-deep)}
+.jd-hero p{color:var(--jd-body);margin:14px 0 22px;font-size:1rem;max-width:440px}
+.jd-btns{display:flex;gap:12px;flex-wrap:wrap}
+.jd-btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.92rem;padding:12px 22px;border-radius:999px;border:2px solid transparent}
+.jd-btn.solid{background:var(--jd-navy);color:#fff}
+.jd-btn.line{border-color:var(--jd-border);color:var(--jd-navy);background:#fff}
+.jd-check{background:#fff;border:1px solid var(--jd-border);border-radius:20px;padding:20px;box-shadow:0 18px 40px rgba(26,26,44,.10)}
+.jd-check .jc-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.jd-check .jc-head b{font-size:.98rem}
+.jd-pill{font-size:.72rem;font-weight:700;padding:4px 11px;border-radius:999px;background:#e3f2fb;color:var(--jd-blue-deep);white-space:nowrap}
+.jd-row{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--jd-canvas);font-size:.92rem}
+.jd-row .tick{width:24px;height:24px;border-radius:8px;background:var(--jd-blue);display:grid;place-items:center;flex:none}
+.jd-row .tick.open{background:#fff;border:2px solid var(--jd-border)}
+.jd-row small{display:block;color:var(--jd-body);font-size:.78rem}
+.jd-row .st{margin-left:auto;font-size:.76rem;font-weight:700;color:var(--jd-blue-deep);white-space:nowrap}
+.jd-row .st.wait{color:var(--jd-body)}
+.jd-progress{height:8px;border-radius:999px;background:var(--jd-canvas);margin-top:14px;overflow:hidden}
+.jd-progress i{display:block;height:100%;width:72%;border-radius:999px;background:var(--jd-blue)}
+
+/* Overview + challenges */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:28px 26px}
+.panel h3{font-size:1.25rem;margin-bottom:10px}
+.panel p{color:var(--ink2)}
+.panel p+p{margin-top:10px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{font-size:.82rem;font-weight:800;padding:7px 13px;border-radius:999px;background:var(--bg2);color:var(--ink2)}
+.ch-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.ch-card{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:26px 24px}
+.ch-card .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--coral-soft);color:var(--coral-deep);font-family:"Sora",sans-serif;font-weight:800;margin-bottom:14px}
+@media (prefers-color-scheme:dark){.ch-card .n{color:var(--coral)}}
+.ch-card h3{font-size:1.15rem;margin-bottom:8px}
+.ch-card p{color:var(--ink2);font-size:.97rem}
+
+/* Pattern strip */
+.pattern{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pat{border-radius:22px;padding:26px 24px;background:var(--jd-navy);color:#eef4ff;font-family:"Outfit",sans-serif}
+.pat.light{background:#fff;color:var(--jd-navy);border:1px solid var(--jd-border)}
+.pat .step-lbl{font-size:.74rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--jd-blue);margin-bottom:10px}
+.pat h3{font-family:"Outfit",sans-serif;font-size:1.3rem;font-weight:800;margin-bottom:8px}
+.pat p{font-size:.95rem;opacity:.82}
+.pat .mini{margin-top:16px;display:grid;gap:8px}
+.pat .mini i{display:block;height:9px;border-radius:999px;background:currentColor;opacity:.18}
+.pat .mini i.short{width:55%}
+.pat .mini i.cta{width:130px;height:34px;border-radius:999px;background:var(--jd-blue);opacity:1}
+
+/* Product explorer */
+.explorer{background:var(--jd-navy);border-radius:var(--radius);padding:var(--band-y) var(--band-x);color:#eef4ff}
+.explorer .eyebrow{background:rgba(39,159,218,.18);color:#8fd2f5}
+.explorer .eyebrow i{background:var(--jd-blue)}
+.explorer h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.explorer .intro{color:#b9c4de;max-width:740px;font-size:1.05rem;margin-bottom:30px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.tab{min-height:46px;padding:11px 20px;border-radius:999px;border:1.5px solid #35355a;background:transparent;color:#cdd7ee;font-weight:800;font-size:.94rem;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.tab:hover{border-color:var(--jd-blue);color:#fff}
+.tab[aria-selected="true"]{background:var(--jd-blue);border-color:var(--jd-blue);color:#fff}
+.tab-panel{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:#22223c;border:1px solid #35355a;border-radius:22px;padding:30px}
+.tab-panel h3{font-family:"Outfit",sans-serif;font-size:1.6rem;font-weight:800;margin-bottom:10px}
+.tab-panel p{color:#b9c4de}
+.tab-panel ul{list-style:none;margin-top:16px;display:grid;gap:9px}
+.tab-panel li{display:flex;gap:10px;align-items:flex-start;color:#dbe5f7;font-size:.97rem}
+.tab-panel li svg{flex:none;margin-top:4px}
+.tp-visual{background:var(--jd-canvas);border-radius:18px;padding:20px;color:var(--jd-navy);font-family:"Outfit",sans-serif;min-height:230px;display:flex;flex-direction:column;justify-content:center}
+.tp-visual .tv-title{font-weight:800;font-size:1rem;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tv-row{display:flex;align-items:center;gap:11px;background:#fff;border:1px solid var(--jd-border);border-radius:13px;padding:11px 14px;font-size:.9rem;font-weight:600;margin-bottom:9px}
+.tv-row:last-child{margin-bottom:0}
+.tv-row .dot{width:10px;height:10px;border-radius:50%;background:var(--jd-blue);flex:none}
+.tv-row .dot.dim{background:var(--jd-border)}
+.tv-row small{margin-left:auto;color:var(--jd-body);font-weight:600;white-space:nowrap}
+.tv-bars{display:flex;align-items:flex-end;gap:12px;height:130px;padding:6px 4px 0}
+.tv-bars i{flex:1;border-radius:9px 9px 3px 3px;background:var(--jd-blue)}
+.tv-bars i:nth-child(odd){background:var(--jd-navy)}
+
+/* Services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:26px 24px}
+.svc .ic{width:48px;height:48px;border-radius:15px;background:#e3f2fb;display:grid;place-items:center;margin-bottom:16px}
+.svc h3{font-size:1.12rem;margin-bottom:8px}
+.svc p{color:var(--ink2);font-size:.96rem}
+
+/* IA map */
+.ia-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:18px}
+.ia-group{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:22px 20px}
+.ia-group h3{font-size:.8rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-family:"Manrope",sans-serif;margin-bottom:14px}
+.ia-pages{display:grid;gap:8px}
+.ia-page{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;min-height:46px;padding:10px 15px;border-radius:13px;border:1.5px solid var(--line2);background:var(--surface2);color:var(--ink);font-weight:800;font-size:.93rem;transition:border-color .15s ease,background .15s ease}
+.ia-page:hover{border-color:var(--jd-blue)}
+.ia-page[aria-pressed="true"]{background:var(--jd-navy);border-color:var(--jd-navy);color:#fff}
+.ia-page .num{font-size:.74rem;font-weight:800;color:var(--muted)}
+.ia-page[aria-pressed="true"] .num{color:#8fd2f5}
+.ia-detail{background:var(--jd-canvas);border:1px solid var(--jd-border);border-radius:22px;padding:26px 28px;color:var(--jd-navy);font-family:"Outfit",sans-serif}
+.ia-detail .crumb{font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--jd-blue-deep);margin-bottom:8px}
+.ia-detail h3{font-family:"Outfit",sans-serif;font-size:1.5rem;font-weight:800;margin-bottom:8px}
+.ia-detail p{color:var(--jd-body);max-width:720px}
+.ia-note{color:var(--ink2);font-size:.97rem;margin-top:16px;max-width:820px}
+
+/* Mobile concept */
+.concept{background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:var(--band-y) var(--band-x);display:grid;grid-template-columns:1fr auto;gap:44px;align-items:center}
+.concept h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.concept p{color:var(--ink2);max-width:600px}
+.concept ul{list-style:none;margin-top:20px;display:grid;gap:11px}
+.concept li{display:flex;gap:11px;align-items:flex-start;color:var(--ink2);font-weight:600}
+.concept li svg{flex:none;margin-top:4px}
+.concept-badge{display:inline-flex;align-items:center;gap:8px;background:#e3f2fb;color:var(--jd-blue-deep);font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+.phone{position:relative;width:min(320px,82vw);aspect-ratio:9/19.5;background:var(--jd-navy);border-radius:44px;padding:12px;box-shadow:var(--shadow);justify-self:center}
+.phone::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:96px;max-width:34%;height:24px;background:#0d0d1a;border-radius:999px;z-index:2}
+.phone-screen{height:100%;background:var(--jd-canvas);border-radius:34px;overflow:hidden;font-family:"Outfit",sans-serif;color:var(--jd-navy);padding:52px 18px 18px;display:flex;flex-direction:column}
+.ph-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.ph-top b{font-size:1.02rem}
+.ph-sub{color:var(--jd-body);font-size:.82rem;margin-bottom:16px}
+.ph-offline{display:flex;align-items:center;gap:9px;background:#fff7e8;border:1px solid #f3dfae;color:#8a6414;font-size:.8rem;font-weight:700;border-radius:13px;padding:10px 13px;margin-bottom:14px}
+.ph-task{background:#fff;border:1px solid var(--jd-border);border-radius:16px;padding:14px;margin-bottom:10px}
+.ph-task b{font-size:.94rem;display:block}
+.ph-task small{color:var(--jd-body);font-size:.78rem}
+.ph-task .row{display:flex;gap:8px;margin-top:11px}
+.ph-task .row span{font-size:.76rem;font-weight:800;padding:7px 13px;border-radius:999px}
+.ph-task .pass{background:#e3f2fb;color:var(--jd-blue-deep)}
+.ph-task .flag{background:var(--jd-canvas);color:var(--jd-body)}
+.ph-sync{margin-top:auto;background:var(--jd-navy);color:#fff;font-weight:700;text-align:center;border-radius:999px;padding:14px;font-size:.92rem}
+
+/* Design system */
+.swatch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.swatch{background:var(--surface);border:1px solid var(--line2);border-radius:22px;overflow:hidden}
+.swatch .chip{height:110px}
+.swatch .info{padding:18px 20px}
+.swatch h3{font-size:1.05rem}
+.swatch .hex{color:var(--muted);font-weight:800;font-size:.9rem;margin-top:3px}
+.swatch p{color:var(--ink2);font-size:.93rem;margin-top:8px}
+.type-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px}
+.type-specimen{background:var(--jd-navy);color:#eef4ff;border-radius:22px;padding:28px 26px;font-family:"Outfit",sans-serif}
+.type-specimen .aa{font-size:4.6rem;font-weight:800;line-height:1}
+.type-specimen .fname{font-size:1.3rem;font-weight:800;margin:12px 0 8px}
+.type-specimen p{color:#b9c4de;font-size:.96rem}
+.type-rows{display:grid;gap:12px}
+.type-row{background:var(--surface);border:1px solid var(--line2);border-radius:20px;padding:18px 22px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 18px;font-family:"Outfit",sans-serif;color:var(--ink)}
+.type-row .spec{font-family:"Manrope",sans-serif;color:var(--muted);font-weight:700;font-size:.84rem;white-space:nowrap}
+.s-h1{font-size:1.7rem;font-weight:800}
+.s-h2{font-size:1.25rem;font-weight:700}
+.s-card{font-size:1.02rem;font-weight:600}
+.s-body{font-size:.98rem;font-weight:400}
+
+/* Process */
+.process{background:var(--charcoal);border-radius:var(--radius);padding:var(--band-y) var(--band-x);color:#faf3e8}
+.process .eyebrow{background:#3d241b;color:var(--coral)}
+.process h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.process .intro{color:#d8c9b8;max-width:740px;font-size:1.05rem;margin-bottom:34px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--charcoal2);border:1px solid #3d2f27;border-radius:22px;padding:24px 22px}
+.step .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--coral);color:#fff;font-family:"Sora",sans-serif;font-weight:800;margin-bottom:14px}
+.step h3{font-size:1.12rem;margin-bottom:8px}
+.step p{color:#d8c9b8;font-size:.95rem}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:32px;padding-top:28px;border-top:1px solid #3d2f27}
+.tools .lbl{font-weight:800;color:#a08d7c;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+.tool{font-weight:800;background:#3d2f27;color:#faf3e8;padding:9px 18px;border-radius:999px}
+
+/* CTA + footer */
+.cta{background:var(--coral);border-radius:var(--radius);padding:var(--band-y) var(--band-x);text-align:center;color:#fff}
+.cta .avatar{width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 auto 20px;border:3px solid rgba(255,255,255,.65)}
+.cta h2{font-size:clamp(1.8rem,4.5vw,2.7rem);max-width:660px;margin:0 auto 14px}
+.cta p{color:#ffe9e1;max-width:620px;margin:0 auto 30px;font-size:1.05rem;font-weight:600}
+.cta .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn-white{background:#fff;color:var(--coral-deep)}
+.btn-white:hover{background:#fff3ec}
+.btn-outline-w{background:transparent;border-color:rgba(255,255,255,.75);color:#fff}
+.btn-outline-w:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+footer{padding:0 0 40px}
+.foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;color:var(--muted);font-size:.92rem;font-weight:600}
+.foot a{text-decoration:none;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
+.foot a:hover{color:var(--coral-deep)}
+
+@media (max-width:980px){
+  .ia-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .concept{grid-template-columns:1fr;gap:34px}
+}
+@media (max-width:820px){
+  .jd-hero{grid-template-columns:1fr;padding:30px 24px 32px}
+  .tab-panel{grid-template-columns:1fr;padding:24px}
+  .two-col,.ch-grid,.pattern,.type-grid{grid-template-columns:1fr}
+  .meta-row{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .ia-grid,.svc-grid,.steps,.swatch-grid{grid-template-columns:1fr}
+  .jd-nav{padding:14px 18px;gap:10px}
+  .jd-links{order:3;width:100%;margin-left:0}
+  .jd-demo{margin-left:auto}
+  .brand small{display:none}
+  .explorer,.concept,.process,.cta{padding-inline:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="https://umartechservices.github.io/">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 64 64"><path d="M14 12v24a10 10 0 0 0 20 0V12" fill="none" stroke="#FAF3E8" stroke-width="7" stroke-linecap="round"/><path d="M33 19h19M42.5 19v31" fill="none" stroke="#FF6B4A" stroke-width="7" stroke-linecap="round"/><circle cx="42.5" cy="19" r="4.6" fill="#FAF3E8"/></svg></span>
+      <span>Umar Tech<small>UI/UX Design &amp; Front-End Development</small></span>
+    </a>
+    <a class="btn btn-coral btn-sm" href="https://umartechservices.github.io/#contact">Start a Project</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="wrap hero">
+    <span class="eyebrow"><i></i>Case Study · SaaS Website UI/UX</span>
+    <h1>Jadian — compliance inspection software, <span class="accent">made simple.</span></h1>
+    <p class="sub">A website design for a large, feature-heavy B2B product: online forms, data management, a customer portal, task management, offline mobile, and analytics &amp; reporting — organised so a first-time visitor can find anything in one click.</p>
+    <div class="hero-cta">
+      <a class="btn btn-coral" href="https://umartechservices.github.io/#contact">Start a Project</a>
+      <a class="btn btn-ghost" href="https://jadian.com/" target="_blank" rel="noopener">View Live — jadian.com ↗</a>
+    </div>
+    <dl class="meta-row">
+      <div class="meta-card"><dt>Project</dt><dd>Jadian</dd></div>
+      <div class="meta-card"><dt>Type</dt><dd>Compliance inspection SaaS website</dd></div>
+      <div class="meta-card"><dt>Scope</dt><dd>12 desktop pages</dd></div>
+      <div class="meta-card"><dt>Tool</dt><dd>Figma</dd></div>
+    </dl>
+
+    <figure>
+      <div class="mock" role="img" aria-label="Recreation of the Jadian homepage design: grouped navigation with a Request Demo button, the headline Compliance inspection software, made simple, Quick Tour and Request Demo actions, and an inspection checklist card.">
+        <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">jadian.com</span></div>
+        <div class="jd-nav" aria-hidden="true">
+          <span class="jd-logo"><b><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#279FDA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b>Jadian</span>
+          <span class="jd-links"><span class="on">Solutions</span><span>Inspections</span><span>Features</span><span>Services</span><span>Industries</span><span>Blog</span><span>Support</span><span>Contact</span></span>
+          <span class="jd-demo">Request Demo</span>
+        </div>
+        <div class="jd-hero" aria-hidden="true">
+          <div>
+            <h3>Compliance inspection software, <em>made simple.</em></h3>
+            <p>Build inspection forms, collect answers in the field — even offline — and turn them into clear reports your whole team can act on.</p>
+            <div class="jd-btns"><span class="jd-btn solid">Take the Quick Tour</span><span class="jd-btn line">Request Demo</span></div>
+          </div>
+          <div class="jd-check">
+            <div class="jc-head"><b>Food Safety Inspection</b><span class="jd-pill">In progress</span></div>
+            <div class="jd-row"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Temperature checks<small>Online form · completed on site</small></span><span class="st">Done</span></div>
+            <div class="jd-row"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Corrective actions<small>Tasks assigned to the team</small></span><span class="st">Done</span></div>
+            <div class="jd-row"><span class="tick open"></span><span>Manager sign-off<small>Customer portal · awaiting review</small></span><span class="st wait">Pending</span></div>
+            <div class="jd-progress"><i></i></div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Jadian homepage recreated from the Figma design system — grouped navigation, one clear promise, and the product shown as a working checklist.</figcaption>
+    </figure>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Overview</span>
+        <h2>A big product that had to feel small.</h2>
+        <p>Jadian is compliance inspection software. The product covers a lot — forms, data, portals, tasks, offline mobile work, analytics — and the website has to explain all of it to busy B2B visitors who may only give it a minute.</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>The problem</h3>
+          <p>Feature-heavy B2B websites lose people. When every capability competes for attention at once, visitors cannot tell what the product does, which part is for them, or where to click next — so they leave without asking for a demo.</p>
+          <p>The design brief was the opposite of “more”: make a large product feel simple, without hiding the depth that serious buyers need to see.</p>
+        </div>
+        <div class="panel">
+          <h3>The response</h3>
+          <p>One typeface, a dark navy and blue palette, and the same page rhythm everywhere: a clear <strong>title</strong>, the <strong>detail</strong> in plain language, and a <strong>contact / demo</strong> step at the end. Learn the pattern once, and every page reads the same way.</p>
+          <div class="tag-row">
+            <span class="tag">12 desktop pages</span>
+            <span class="tag">6 product areas</span>
+            <span class="tag">6 services</span>
+            <span class="tag">Quick Tour</span>
+            <span class="tag">Request Demo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHALLENGES -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Challenges</span>
+        <h2>Four problems the design had to solve.</h2>
+      </div>
+      <div class="ch-grid">
+        <div class="ch-card"><span class="n">1</span><h3>Find anything in one click</h3><p>Solutions, inspections, features, services, industries, blog, support and contact — grouped in one navigation, with a Quick Tour for visitors who would rather be shown than search.</p></div>
+        <div class="ch-card"><span class="n">2</span><h3>Technical, but human</h3><p>Compliance language is dense. Headings stay plain and direct — what the feature does for the team — while the detail underneath keeps the technical substance buyers check.</p></div>
+        <div class="ch-card"><span class="n">3</span><h3>Six services, one grid</h3><p>Technical support, enterprise help, quality management, system tools, custom programming and integration sit in a single scannable grid instead of six competing pages of claims.</p></div>
+        <div class="ch-card"><span class="n">4</span><h3>Long pages that stay readable</h3><p>Deep product pages repeat the same title–detail–contact rhythm with generous spacing, so a long page scans like a short one — and always ends at the next step.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATTERN -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>The Pattern</span>
+        <h2>Title, detail, contact — on every page.</h2>
+        <p>Consistency is the navigation. Whatever page a visitor lands on, the structure is familiar: what this is, how it works, and how to talk to a human about it.</p>
+      </div>
+      <div class="pattern">
+        <div class="pat"><div class="step-lbl">Step 1 · Title</div><h3>Say it plainly</h3><p>One direct headline per page, in the visitor's words — no jargon to decode before the value is clear.</p><div class="mini" aria-hidden="true"><i></i><i class="short"></i></div></div>
+        <div class="pat light"><div class="step-lbl">Step 2 · Detail</div><h3>Show the working parts</h3><p>Features, services and industries broken into cards and short sections that scan in seconds and read in depth.</p><div class="mini" aria-hidden="true"><i></i><i></i><i class="short"></i></div></div>
+        <div class="pat"><div class="step-lbl">Step 3 · Contact</div><h3>End with the next step</h3><p>Every page closes with contact or Request Demo, so interest never has to go looking for a way forward.</p><div class="mini" aria-hidden="true"><i class="cta"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT EXPLORER -->
+  <section>
+    <div class="wrap">
+      <div class="explorer">
+        <span class="eyebrow"><i></i>The Product</span>
+        <h2>Six product areas, one story.</h2>
+        <p class="intro">The Features and Inspections pages present the product as six connected areas — from building a form to reporting on the answers. Tap each area to see how it is presented.</p>
+        <div class="tabs" role="tablist" aria-label="Jadian product areas">
+          <button class="tab" role="tab" id="tab-forms" aria-controls="panel-product" aria-selected="true" data-product="forms">Online Forms</button>
+          <button class="tab" role="tab" id="tab-data" aria-controls="panel-product" aria-selected="false" data-product="data">Data Management</button>
+          <button class="tab" role="tab" id="tab-portal" aria-controls="panel-product" aria-selected="false" data-product="portal">Customer Portal</button>
+          <button class="tab" role="tab" id="tab-tasks" aria-controls="panel-product" aria-selected="false" data-product="tasks">Task Management</button>
+          <button class="tab" role="tab" id="tab-offline" aria-controls="panel-product" aria-selected="false" data-product="offline">Offline Mobile</button>
+          <button class="tab" role="tab" id="tab-analytics" aria-controls="panel-product" aria-selected="false" data-product="analytics">Analytics &amp; Reporting</button>
+        </div>
+        <div class="tab-panel" id="panel-product" role="tabpanel" aria-labelledby="tab-forms">
+          <div>
+            <h3 id="tp-title">Online Forms</h3>
+            <p id="tp-desc">Inspection checklists become online forms the team fills in on site — the starting point of the whole product story, shown first and in plain language.</p>
+            <ul id="tp-list"></ul>
+          </div>
+          <div class="tp-visual" id="tp-visual" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Services</span>
+        <h2>Support presented as one clear grid.</h2>
+        <p>Software is only half the offer. The Services page puts all six services side by side, each with the same card structure, so visitors can compare without opening six pages.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 13a8 8 0 0 1 16 0" stroke="#1779ab" stroke-width="2.2" stroke-linecap="round"/><rect x="2.5" y="13" width="4.5" height="7" rx="2.2" fill="#279FDA"/><rect x="17" y="13" width="4.5" height="7" rx="2.2" fill="#279FDA"/><path d="M19.5 20c0 1.4-1.6 2-4 2" stroke="#1779ab" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>Technical Support</h3><p>Help from people who know the product, presented as a straightforward promise rather than a ticket queue.</p></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 21V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v15" stroke="#1779ab" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 10h2.5A1.5 1.5 0 0 1 20 11.5V21" stroke="#1779ab" stroke-width="2.2" stroke-linejoin="round"/><path d="M2.5 21h19" stroke="#279FDA" stroke-width="2.2" stroke-linecap="round"/><path d="M8 8h4M8 12h4M8 16h4" stroke="#279FDA" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>Enterprise</h3><p>Rollout and account support for larger organisations, grouped with the services it builds on.</p></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="10" r="6" stroke="#1779ab" stroke-width="2.2"/><path d="M9.5 10l2 2 3.5-3.8" stroke="#279FDA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.6 15.2L7 21l5-2.4L17 21l-1.6-5.8" stroke="#1779ab" stroke-width="2.2" stroke-linejoin="round"/></svg></div><h3>Quality Manager</h3><p>Guidance for the people who own quality and compliance, in the same plain language as the product pages.</p></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2.5" stroke="#1779ab" stroke-width="2.2"/><path d="M3 8.5h18" stroke="#279FDA" stroke-width="2.2"/><circle cx="6.2" cy="6.3" r="1" fill="#279FDA"/><path d="M9 21h6" stroke="#1779ab" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>CommonView</h3><p>A shared view of inspection activity across teams, introduced as part of the services story.</p></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3.2" stroke="#1779ab" stroke-width="2.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1" stroke="#279FDA" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>System Thinker</h3><p>Help thinking through the whole inspection system, not just the software screens.</p></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 6L3.5 12 8 18M16 6l4.5 6L16 18" stroke="#1779ab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 4l-3 16" stroke="#279FDA" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>Custom Programming &amp; Integration</h3><p>Tailored development and connections to existing systems, closing the grid with the most technical offer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IA / 12 PAGES -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Information Architecture</span>
+        <h2>Twelve pages, grouped by intent.</h2>
+        <p>The sitemap is organised the way visitors think: understand the product, check it fits their world, read and get help, then talk to the team. Tap any page to see its job.</p>
+      </div>
+      <div class="ia-grid">
+        <div class="ia-group">
+          <h3>Understand the product</h3>
+          <div class="ia-pages">
+            <button class="ia-page" data-page="home" aria-pressed="true">Home <span class="num">01</span></button>
+            <button class="ia-page" data-page="solutions" aria-pressed="false">Solutions <span class="num">02</span></button>
+            <button class="ia-page" data-page="inspections" aria-pressed="false">Inspections <span class="num">03</span></button>
+            <button class="ia-page" data-page="features" aria-pressed="false">Features <span class="num">04</span></button>
+          </div>
+        </div>
+        <div class="ia-group">
+          <h3>Fit &amp; services</h3>
+          <div class="ia-pages">
+            <button class="ia-page" data-page="services" aria-pressed="false">Services <span class="num">05</span></button>
+            <button class="ia-page" data-page="industries" aria-pressed="false">Industries <span class="num">06</span></button>
+            <button class="ia-page" data-page="foodsafety" aria-pressed="false">Food Safety <span class="num">07</span></button>
+          </div>
+        </div>
+        <div class="ia-group">
+          <h3>Read &amp; get help</h3>
+          <div class="ia-pages">
+            <button class="ia-page" data-page="blog" aria-pressed="false">Blog <span class="num">08</span></button>
+            <button class="ia-page" data-page="blogpost" aria-pressed="false">Blog Post <span class="num">09</span></button>
+            <button class="ia-page" data-page="support" aria-pressed="false">Support <span class="num">10</span></button>
+          </div>
+        </div>
+        <div class="ia-group">
+          <h3>Talk to the team</h3>
+          <div class="ia-pages">
+            <button class="ia-page" data-page="contact" aria-pressed="false">Contact <span class="num">11</span></button>
+            <button class="ia-page" data-page="demo" aria-pressed="false">Request Demo <span class="num">12</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="ia-detail" aria-live="polite">
+        <div class="crumb" id="ia-crumb">Page 01 · Understand the product</div>
+        <h3 id="ia-title">Home</h3>
+        <p id="ia-desc">The one-minute version of Jadian: a plain headline, the Quick Tour for visitors who want to be shown, and grouped paths into solutions, inspections and features.</p>
+      </div>
+      <p class="ia-note">Navigation mirrors these groups — Solutions, Services, Industries, Blog, Support and Contact — with Request Demo held apart as the one action every page leads to. Each page ends with a contact or demo step, so no page is a dead end.</p>
+    </div>
+  </section>
+
+  <!-- MOBILE CONCEPT -->
+  <section>
+    <div class="wrap">
+      <div class="concept">
+        <div>
+          <span class="concept-badge">Proposed concept</span>
+          <h2>Offline inspections, in the inspector's pocket.</h2>
+          <p>The designed scope was the 12-page desktop website. This phone screen is a <strong>proposed concept</strong> showing how the offline mobile part of the product could be presented in the same system — it is not part of the delivered desktop pages.</p>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#279FDA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Today's inspections listed first, with status at a glance</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#279FDA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Clear offline state — work continues without a signal</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#279FDA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Pass / flag answers and one sync action when back online</li>
+          </ul>
+        </div>
+        <figure>
+          <div class="phone" role="img" aria-label="Proposed concept phone screen for offline mobile inspections: today's food safety inspection, an offline notice, pass and flag actions, and a sync button.">
+            <div class="phone-screen" aria-hidden="true">
+              <div class="ph-top"><b>Today's inspections</b><span class="jd-pill">3 due</span></div>
+              <p class="ph-sub">Food Safety · Site checklist</p>
+              <div class="ph-offline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 3.2-2.2M12 20h.01" stroke="#8a6414" stroke-width="2.2" stroke-linecap="round"/></svg>Offline — answers save on this device</div>
+              <div class="ph-task"><b>Temperature checks</b><small>Online form · 8 questions</small><div class="row"><span class="pass">Pass</span><span class="flag">Flag issue</span></div></div>
+              <div class="ph-task"><b>Storage &amp; labelling</b><small>Online form · 6 questions</small><div class="row"><span class="pass">Pass</span><span class="flag">Flag issue</span></div></div>
+              <div class="ph-task"><b>Manager sign-off</b><small>Customer portal · after sync</small></div>
+              <div class="ph-sync">Sync when online</div>
+            </div>
+          </div>
+          <figcaption>Proposed concept — offline mobile, in the Jadian design system.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN SYSTEM -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Design System</span>
+        <h2>Dark navy, one blue, one typeface.</h2>
+        <p>A restrained system for a serious product: deep navy carries authority, a single blue marks action and progress, and a pale canvas keeps long pages light to read. Outfit handles everything from headlines to form labels.</p>
+      </div>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="chip" style="background:#1A1A2C"></div><div class="info"><h3>Dark Navy</h3><div class="hex">#1A1A2C</div><p>Headlines, navigation and dark sections — the serious, trustworthy base of the brand.</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#279FDA"></div><div class="info"><h3>Jadian Blue</h3><div class="hex">#279FDA</div><p>Buttons, links, ticks and progress — the one colour that always means “act here”.</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#F4F8FF;border-bottom:1px solid var(--line2)"></div><div class="info"><h3>Pale Canvas</h3><div class="hex">#F4F8FF</div><p>Page background that keeps dense product content calm and readable.</p></div></div>
+      </div>
+      <div class="type-grid">
+        <div class="type-specimen">
+          <div class="aa">Aa</div>
+          <div class="fname">Outfit</div>
+          <p>One geometric sans across the whole site — friendly enough for first-time visitors, precise enough for technical detail.</p>
+        </div>
+        <div class="type-rows">
+          <div class="type-row"><span class="s-h1">Compliance, made simple</span><span class="spec">Heading · Bold</span></div>
+          <div class="type-row"><span class="s-h2">Inspections without the paperwork</span><span class="spec">Section · SemiBold</span></div>
+          <div class="type-row"><span class="s-card">Online Forms · Task Management</span><span class="spec">Card title · Medium</span></div>
+          <div class="type-row"><span class="s-body">Collect answers in the field, even offline.</span><span class="spec">Body · Regular</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section>
+    <div class="wrap">
+      <div class="process">
+        <span class="eyebrow"><i></i>Design Process</span>
+        <h2>From a long feature list to a clear map.</h2>
+        <p class="intro">The work was mostly subtraction: understanding everything the product does, then deciding what a visitor needs to see first, second, and only when they ask.</p>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><h3>01 · Brief</h3><p>The product, its six areas and six services, and the goal: a website as simple as the software promises to be.</p></div>
+          <div class="step"><span class="n">2</span><h3>02 · Problem</h3><p>Feature-heavy B2B pages lose visitors. The core problem was findability, not a lack of content.</p></div>
+          <div class="step"><span class="n">3</span><h3>03 · Audiences</h3><p>First-time visitors who need the one-minute version, and technical buyers who check the detail before a demo.</p></div>
+          <div class="step"><span class="n">4</span><h3>04 · Goals</h3><p>Anything findable in one click, plain-language headings, and a contact or demo step ending every page.</p></div>
+          <div class="step"><span class="n">5</span><h3>05 · IA &amp; Flows</h3><p>Twelve pages grouped by visitor intent, grouped navigation, and the Quick Tour as the guided path.</p></div>
+          <div class="step"><span class="n">6</span><h3>06 · Design System &amp; Showcase</h3><p>Navy, blue and Outfit applied through the title–detail–contact pattern across all 12 desktop pages.</p></div>
+        </div>
+        <div class="tools">
+          <span class="lbl">Tool used</span>
+          <span class="tool">Figma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <img class="avatar" src="data:image/webp;base64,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" alt="Umar Hayat, UI/UX designer and front-end developer" width="74" height="74" loading="lazy" decoding="async">
+        <h2>Have a complex product to explain?</h2>
+        <p>I'm Umar Hayat, a UI/UX designer and front-end developer in Lahore, Pakistan. I design SaaS websites, dashboards and mobile apps in Figma — and build them in HTML &amp; CSS.</p>
+        <div class="row">
+          <a class="btn btn-white" href="https://umartechservices.github.io/#contact">Start a Project</a>
+          <a class="btn btn-outline-w" href="https://umartechservices.github.io/#work">See More Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© Umar Hayat — Umar Tech, Lahore, Pakistan</span>
+    <a href="https://umartechservices.github.io/">← Back to Umar Tech</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var check = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#279FDA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function rows(items){
+    return items.map(function(r){
+      return '<div class="tv-row"><span class="dot' + (r[2] ? ' dim' : '') + '"></span>' + r[0] + '<small>' + r[1] + '</small></div>';
+    }).join('');
+  }
+  var products = {
+    forms: {
+      title: 'Online Forms',
+      desc: 'Inspection checklists become online forms the team fills in on site — the starting point of the whole product story, shown first and in plain language.',
+      points: ['Checklists presented as simple, fillable forms', 'The first step in the Quick Tour path', 'Plain headings: what the form replaces, not how it is built'],
+      visual: '<div class="tv-title">Food Safety Inspection <span class="jd-pill">Form</span></div>' + rows([['Temperature checks','8 questions'],['Storage & labelling','6 questions'],['Manager sign-off','After sync',1]])
+    },
+    data: {
+      title: 'Data Management',
+      desc: 'Every answer lands in one organised place instead of scattered paperwork — presented as order and control, not as a database.',
+      points: ['One home for inspection records', 'Structured around teams and sites', 'Detail kept technical for buyers who check'],
+      visual: '<div class="tv-title">Inspection records <span class="jd-pill">Organised</span></div>' + rows([['Site checklists','By location'],['Completed forms','By date'],['Open actions','By owner']])
+    },
+    portal: {
+      title: 'Customer Portal',
+      desc: 'Customers and managers see results and sign-offs in their own portal — the page explains who sees what, without a permissions lecture.',
+      points: ['Results visible to the right people', 'Sign-off as a clear, named step', 'Trust built through transparency'],
+      visual: '<div class="tv-title">Customer portal <span class="jd-pill">Shared</span></div>' + rows([['Latest inspection','Reviewed'],['Corrective actions','In progress'],['Sign-off','Awaiting manager',1]])
+    },
+    tasks: {
+      title: 'Task Management',
+      desc: 'A failed check becomes an assigned task, not a forgotten note — the design shows the hand-off from inspection to action.',
+      points: ['Issues turn into owned tasks', 'Status readable at a glance', 'Nothing ends at “someone should fix this”'],
+      visual: '<div class="tv-title">Corrective actions <span class="jd-pill">Tasks</span></div>' + rows([['Recalibrate fridge probe','Assigned'],['Replace storage labels','Done'],['Retrain new starter','Due soon',1]])
+    },
+    offline: {
+      title: 'Offline Mobile',
+      desc: 'Inspections happen where signal does not. The offline story is told honestly: work continues, answers save on the device, and sync happens later.',
+      points: ['No signal, no stoppage', 'Saved-on-device state made explicit', 'One sync step when back online'],
+      visual: '<div class="tv-title">On site, offline <span class="jd-pill">Saved</span></div>' + rows([['Checklist completed','On device'],['Photos attached','On device'],['Sync to portal','When online',1]])
+    },
+    analytics: {
+      title: 'Analytics & Reporting',
+      desc: 'Collected answers become reports a manager can act on — shown as trends and summaries, not raw tables of numbers.',
+      points: ['Patterns across sites and time', 'Reports framed as decisions', 'The closing chapter of the product story'],
+      visual: '<div class="tv-title">Compliance trend <span class="jd-pill">Report</span></div><div class="tv-bars"><i style="height:42%"></i><i style="height:58%"></i><i style="height:50%"></i><i style="height:72%"></i><i style="height:84%"></i><i style="height:96%"></i></div>'
+    }
+  };
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panel = document.getElementById('panel-product');
+  var title = document.getElementById('tp-title');
+  var desc = document.getElementById('tp-desc');
+  var list = document.getElementById('tp-list');
+  var visual = document.getElementById('tp-visual');
+  function selectProduct(key, focus){
+    var p = products[key];
+    if(!p) return;
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-product') === key;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      if(on){
+        panel.setAttribute('aria-labelledby', t.id);
+        if(focus) t.focus();
+      }
+    });
+    title.textContent = p.title;
+    desc.textContent = p.desc;
+    list.innerHTML = p.points.map(function(pt){ return '<li>' + check + '<span>' + pt + '</span></li>'; }).join('');
+    visual.innerHTML = p.visual;
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ selectProduct(t.getAttribute('data-product'), false); });
+    t.addEventListener('keydown', function(e){
+      var next = null;
+      if(e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      if(e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      if(next){ e.preventDefault(); selectProduct(next.getAttribute('data-product'), true); }
+    });
+  });
+  selectProduct('forms', false);
+
+  var pages = {
+    home: ['Page 01 · Understand the product', 'Home', 'The one-minute version of Jadian: a plain headline, the Quick Tour for visitors who want to be shown, and grouped paths into solutions, inspections and features.'],
+    solutions: ['Page 02 · Understand the product', 'Solutions', 'The product framed by the problem it solves — compliance without the paperwork — before any feature detail.'],
+    inspections: ['Page 03 · Understand the product', 'Inspections', 'How an inspection actually runs in Jadian: form, field answers, tasks and sign-off, step by step.'],
+    features: ['Page 04 · Understand the product', 'Features', 'The six product areas — online forms, data management, customer portal, task management, offline mobile, analytics & reporting — in one scannable system.'],
+    services: ['Page 05 · Fit & services', 'Services', 'All six services in a single grid: technical support, enterprise, quality manager, CommonView, System Thinker, and custom programming & integration.'],
+    industries: ['Page 06 · Fit & services', 'Industries', 'Where compliance inspections matter, so visitors can quickly confirm the product fits their world.'],
+    foodsafety: ['Page 07 · Fit & services', 'Food Safety', 'A focused industry page showing the inspection flow for food safety teams, in the same title–detail–contact pattern.'],
+    blog: ['Page 08 · Read & get help', 'Blog', 'Articles listed in the same card system as the rest of the site, so content never feels like a different website.'],
+    blogpost: ['Page 09 · Read & get help', 'Blog Post', 'A readable long-form template: clear title, comfortable measure, and the contact / demo step waiting at the end.'],
+    support: ['Page 10 · Read & get help', 'Support', 'Help presented as a human promise — how to reach the team and what technical support covers.'],
+    contact: ['Page 11 · Talk to the team', 'Contact', 'The direct route to a human, kept short: who to reach and what happens next.'],
+    demo: ['Page 12 · Talk to the team', 'Request Demo', 'The one action every page leads to — a focused demo request, separated from general contact so intent is clear.']
+  };
+  var pageBtns = Array.prototype.slice.call(document.querySelectorAll('.ia-page'));
+  var crumb = document.getElementById('ia-crumb');
+  var iaTitle = document.getElementById('ia-title');
+  var iaDesc = document.getElementById('ia-desc');
+  pageBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var key = b.getAttribute('data-page');
+      var p = pages[key];
+      if(!p) return;
+      pageBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      crumb.textContent = p[0];
+      iaTitle.textContent = p[1];
+      iaDesc.textContent = p[2];
+    });
+  });
+})();
+</script>
+</body>
+</html>

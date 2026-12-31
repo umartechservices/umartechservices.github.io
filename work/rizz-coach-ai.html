@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Rizz Coach AI — AI Dating Chat Coach App UI/UX Case Study | Umar Tech</title>
+<meta name="description" content="Rizz Coach AI UI/UX design case study: an AI dating chat coach app that helps you know what to say — AI replies, openers and screenshot reading in your own vibe across 25 screens, designed in Figma by Umar Hayat, UI/UX designer in Lahore, Pakistan.">
+<meta name="author" content="Umar Hayat">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E1430">
+<link rel="canonical" href="https://umartechservices.github.io/work/rizz-coach-ai.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Umar Tech">
+<meta property="og:title" content="Rizz Coach AI — AI Dating Chat Coach App UI/UX Case Study | Umar Tech">
+<meta property="og:description" content="Know what to say: AI replies, openers and screenshot reading in your own vibe — a 25-screen AI dating chat coach app designed in Figma by Umar Hayat.">
+<meta property="og:url" content="https://umartechservices.github.io/work/rizz-coach-ai.html">
+<meta property="og:image" content="https://umartechservices.github.io/og-image.png">
+<meta property="og:image:alt" content="Umar Hayat — UI/UX Designer and Front-End Developer, Umar Tech, Lahore, Pakistan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rizz Coach AI — AI Dating Chat Coach App UI/UX Case Study | Umar Tech">
+<meta name="twitter:description" content="AI dating chat coach app UI/UX design: reply coach, opener help, screenshot reader and Full Read insight across 25 screens — designed in Figma by Umar Hayat.">
+<meta name="twitter:image" content="https://umartechservices.github.io/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23171210'/%3E%3Cpath d='M14 12v24a10 10 0 0 0 20 0V12' fill='none' stroke='%23FAF3E8' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M33 19h19M42.5 19v31' fill='none' stroke='%23FF6B4A' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='42.5' cy='19' r='4.6' fill='%23FAF3E8' stroke='%23171210' stroke-width='2.2'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://umartechservices.github.io/work/rizz-coach-ai.html#rizz-coach-ai",
+      "name": "Rizz Coach AI",
+      "headline": "Rizz Coach AI — AI Dating Chat Coach App UI/UX Case Study",
+      "description": "AI dating chat coach app helping users know what to say, with AI replies, openers and screenshot reading in their own vibe. 25 screens designed in Figma.",
+      "url": "https://umartechservices.github.io/work/rizz-coach-ai.html",
+      "sameAs": "https://www.behance.net/gallery/260062253/Rizz-AI-AI-Dating-Chat-Coach-App-UIUX-Case-Study",
+      "creator": {
+        "@type": "Person",
+        "name": "Umar Hayat",
+        "jobTitle": "UI/UX Designer & Front-End Developer",
+        "url": "https://umartechservices.github.io/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Umar Tech", "item": "https://umartechservices.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Rizz Coach AI Case Study", "item": "https://umartechservices.github.io/work/rizz-coach-ai.html" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf3e8; --bg2:#f4e9d8; --surface:#fffaf1; --surface2:#fdf6ea;
+  --ink:#1a1512; --ink2:#4d423a; --muted:#7d6f63;
+  --coral:#ff6b4a; --coral-deep:#d14a26; --coral-soft:#ffe4d7;
+  --charcoal:#171210; --charcoal2:#241c18; --line:#e6d5bf; --line2:#ecdfcb;
+  --yellow:#ffc94d; --shadow:0 24px 60px rgba(26,21,18,.16);
+  --shadow-sm:0 10px 30px rgba(26,21,18,.11); --radius:28px;
+  --blue:#579CF6; --pink:#FF6B8A; --navy:#0E1430; --navy2:#18204a; --mist:#E1F1FD;
+  --container:1120px; --gutter:24px;
+  --band-x:clamp(24px,5vw,56px); --band-y:56px;
+  --section-space:72px;
+}
+@media (max-width:640px){
+  :root{--gutter:18px;--band-x:20px;--band-y:38px;--section-space:52px}
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141010; --bg2:#171210; --surface:#221b17; --surface2:#1d1713;
+    --ink:#faf3e8; --ink2:#d8c9b8; --muted:#a08d7c;
+    --coral-soft:#3d241b; --line:#3d2f27; --line2:#332720;
+    --shadow:0 24px 60px rgba(0,0,0,.45); --shadow-sm:0 10px 30px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(var(--container),100%);margin-inline:auto;padding-inline:var(--gutter)}
+h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.12;letter-spacing:-.02em}
+section{padding:0 0 var(--section-space)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--coral-soft);color:var(--coral-deep);font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+@media (prefers-color-scheme:dark){.eyebrow{color:var(--coral)}}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--coral);flex:none}
+.sec-head{max-width:740px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.sec-head p{color:var(--ink2);font-size:1.05rem}
+figcaption{color:var(--muted);font-size:.9rem;font-weight:600;margin-top:14px;text-align:center}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Sora",sans-serif;font-weight:800;font-size:1.05rem;padding:8px 0}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--charcoal);display:grid;place-items:center;flex:none}
+.brand small{display:block;font-family:"Manrope",sans-serif;font-weight:700;font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:.98rem;text-decoration:none;border-radius:999px;padding:14px 26px;min-height:50px;border:2px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-coral:hover{background:var(--coral-deep)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--coral);color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.btn-ghost:hover{color:var(--coral)}}
+.btn-sm{padding:10px 20px;min-height:44px;font-size:.92rem}
+.backlink{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--ink2);padding:10px 0;min-height:44px}
+.backlink:hover{color:var(--coral-deep)}
+.hero{padding-top:56px;padding-bottom:var(--section-space)}
+.hero h1{font-size:clamp(2.5rem,6.6vw,4.4rem);font-weight:800;margin:20px 0 14px;max-width:900px}
+.hero h1 .accent{color:var(--coral)}
+.hero .sub{font-size:clamp(1.08rem,2.4vw,1.3rem);color:var(--ink2);max-width:800px;font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:30px 0 38px}
+.play-note{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.95rem;color:var(--ink2);border:2px dashed var(--line);border-radius:999px;padding:12px 22px;min-height:50px}
+.play-note svg{width:18px;height:18px;fill:var(--coral-deep);flex:none}
+@media (prefers-color-scheme:dark){.play-note svg{fill:var(--coral)}}
+.meta-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.meta-card{background:var(--surface);border:1px solid var(--line2);border-radius:20px;padding:18px 20px}
+.meta-card dt{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.meta-card dd{font-family:"Sora",sans-serif;font-weight:700;font-size:1rem;line-height:1.35}
+.app-band{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 58%,#2a2a63 100%);color:#e8efff;border-radius:calc(var(--radius) + 8px);padding:var(--band-y) var(--band-x);box-shadow:var(--shadow)}
+.app-band .eyebrow{background:rgba(255,107,138,.16);color:#ffa4ba}
+.app-band .eyebrow i{background:var(--pink)}
+.app-band h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px;color:#fff}
+.app-band .intro{color:#bcc8ee;max-width:740px;font-size:1.05rem}
+.demo-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:30px}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ctl .lbl{font-weight:800;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#93a7dd;margin-right:2px}
+.seg{display:inline-flex;flex-wrap:wrap;background:rgba(225,241,253,.08);border:1px solid rgba(225,241,253,.2);border-radius:999px;padding:4px;gap:4px}
+.seg button{appearance:none;border:0;background:transparent;color:#cfe0fb;font-family:"Manrope",sans-serif;font-weight:800;font-size:.92rem;padding:9px 15px;min-height:40px;border-radius:999px;cursor:pointer;transition:background .15s ease,color .15s ease}
+.seg button:hover{color:#fff}
+.seg button[aria-pressed="true"]{background:linear-gradient(120deg,var(--blue),var(--pink));color:#fff}
+.demo-readout{font-weight:700;color:#d7e4ff;font-size:.98rem}
+.demo-readout b{color:#fff}
+.phones{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start;margin:44px calc(12px - var(--band-x)) 8px}
+.phone{position:relative;flex:1 1 300px;max-width:340px;aspect-ratio:9/19.5;container-type:inline-size;background:#05081c;border:1px solid #2a3468;border-radius:48px;padding:11px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone::after{content:"";position:absolute;top:21px;left:50%;transform:translateX(-50%);width:96px;max-width:34%;height:24px;background:#05081c;border-radius:999px;z-index:2}
+.phone-screen{border-radius:38px;overflow:hidden;height:100%;font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.4;font-size:16px;font-size:5.05cqw;display:flex;flex-direction:column}
+.scr-soft{background:linear-gradient(175deg,#ffffff 0%,var(--mist) 58%,#fde7ee 100%);color:var(--navy)}
+.scr-navy{background:linear-gradient(175deg,#1a2456 0%,var(--navy) 50%,#080d26 100%);color:#e8efff}
+.scr-grad{background:linear-gradient(170deg,var(--blue) 0%,#8a7bf0 55%,var(--pink) 115%);color:#fff}
+.ph-status{flex:none;display:flex;align-items:center;justify-content:space-between;font-size:.82em;font-weight:700;padding:1.05em 1.5em .2em}
+.ph-status svg{width:3.6em;height:.95em;fill:currentColor}
+.ph-body{flex:1;min-height:0;overflow:hidden;padding:.75em 1.15em .9em;display:flex;flex-direction:column;gap:.72em}
+.ph-body>*{flex:none}
+.ph-kicker{font-size:.8em;font-weight:800;letter-spacing:.09em;text-transform:uppercase;opacity:.72}
+.ph-title{font-size:1.3em;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+.chat{display:grid;gap:.55em}
+.bubble{max-width:84%;padding:.68em .9em;border-radius:1.15em;font-size:.9em;font-weight:600;line-height:1.45}
+.bubble.them{justify-self:start;background:#fff;color:var(--navy);border-bottom-left-radius:.35em;box-shadow:0 6px 16px rgba(87,156,246,.14)}
+.bubble.me{justify-self:end;background:linear-gradient(120deg,var(--blue),#7d8bf2);color:#fff;border-bottom-right-radius:.35em}
+.scr-navy .bubble.them{background:rgba(225,241,253,.12);color:#e8efff;box-shadow:none}
+.suggest{background:#fff;border:1.5px solid #ffd3de;border-radius:1.15em;padding:.85em .95em;box-shadow:0 10px 24px rgba(255,107,138,.16);color:var(--navy)}
+.suggest .t{display:flex;align-items:center;justify-content:space-between;font-size:.76em;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#e04a6e;margin-bottom:.45em}
+.suggest p{font-size:.94em;font-weight:700;line-height:1.45}
+.suggest .row{display:flex;gap:.5em;margin-top:.7em}
+.suggest .chipbtn{font-family:inherit;font-size:.82em;font-weight:800;border:0;border-radius:999px;padding:.55em 1.05em;min-height:2.4em;cursor:pointer}
+.chipbtn.copy{background:linear-gradient(120deg,var(--blue),var(--pink));color:#fff}
+.chipbtn.more{background:var(--mist);color:#2c5ea8}
+.ph-chips{display:flex;flex-wrap:wrap;gap:.45em}
+.ph-chips span{font-size:.78em;font-weight:800;padding:.5em .85em;border-radius:999px;background:#fff;color:#41619c;border:1px solid #cfdef8;white-space:nowrap}
+.ph-chips span.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.scr-navy .ph-chips span{background:rgba(225,241,253,.1);color:#cfe0fb;border-color:rgba(225,241,253,.2)}
+.scr-navy .ph-chips span.on{background:var(--pink);border-color:var(--pink);color:#fff}
+.shot{border-radius:1.15em;background:rgba(225,241,253,.1);border:1.5px dashed rgba(160,190,245,.55);padding:.95em;display:grid;gap:.55em}
+.shot .bar{height:.62em;border-radius:999px;background:rgba(225,241,253,.28)}
+.shot .bar.short{width:58%}
+.shot .bar.mid{width:78%}
+.shot .scan{display:flex;align-items:center;gap:.5em;font-size:.84em;font-weight:800;color:#a9c6ff}
+.shot .scan svg{width:1.2em;height:1.2em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ph-card{border-radius:1.05em;padding:.9em .95em;background:#fff;border:1px solid #dcebfb;box-shadow:0 8px 20px rgba(87,156,246,.1);color:var(--navy)}
+.scr-grad .ph-card{background:rgba(255,255,255,.17);border-color:rgba(255,255,255,.28);color:#fff;box-shadow:none}
+.ph-card .t{font-size:.76em;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.72}
+.ph-card .v{font-size:1.02em;font-weight:800;line-height:1.35;margin-top:.25em}
+.ph-card .s{font-size:.84em;opacity:.82;font-weight:600;margin-top:.2em;line-height:1.45}
+.meter{display:grid;gap:.5em}
+.meter .mr{display:grid;grid-template-columns:5.6em 1fr;align-items:center;gap:.7em;font-size:.84em;font-weight:800}
+.meter .track{height:.6em;border-radius:999px;background:rgba(255,255,255,.3);overflow:hidden}
+.meter .track i{display:block;height:100%;border-radius:999px;background:#fff}
+.ph-nav{flex:none;display:flex;justify-content:space-around;padding:.75em .4em 1.05em;border-top:1px solid #dcebfb;background:rgba(255,255,255,.72)}
+.scr-navy .ph-nav{border-top-color:rgba(225,241,253,.14);background:transparent}
+.scr-grad .ph-nav{border-top-color:rgba(255,255,255,.3);background:transparent}
+.ph-nav svg{width:1.45em;height:1.45em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+.ph-nav svg.on{opacity:1;color:var(--pink)}
+.scr-grad .ph-nav svg.on{color:#fff}
+.app-band figcaption{color:#93a7dd}
+.app-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.app-feat{background:rgba(225,241,253,.07);border:1px solid rgba(225,241,253,.15);border-radius:20px;padding:20px 22px}
+.app-feat h3{font-size:1rem;margin-bottom:6px;color:#fff}
+.app-feat p{color:#bcc8ee;font-size:.92rem}
+.stat-band{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+.stat-card{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:24px 22px;text-align:left}
+.stat-card .n{font-family:"Sora",sans-serif;font-size:2.3rem;font-weight:800;line-height:1;color:var(--blue)}
+.stat-card:nth-child(2) .n{color:var(--pink)}
+.stat-card:nth-child(3) .n{color:var(--coral-deep)}
+.stat-card:nth-child(4) .n{color:var(--navy)}
+@media (prefers-color-scheme:dark){.stat-card:nth-child(4) .n{color:#a9c6ff}}
+.stat-card p{color:var(--ink2);font-size:.94rem;font-weight:600;margin-top:8px;line-height:1.5}
+.ps-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ps-card{background:var(--surface);border:1px solid var(--line2);border-radius:24px;padding:30px 28px}
+.ps-card.solution{background:var(--navy);border-color:var(--navy);color:#e8efff}
+.ps-card .tagline{font-weight:800;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--coral-deep)}
+.ps-card.solution .tagline{color:#ffa4ba}
+.ps-card h3{font-size:1.35rem;margin:10px 0 12px}
+.ps-card p{color:var(--ink2);font-size:1rem}
+.ps-card.solution p{color:#bcc8ee}
+.ps-card ul{list-style:none;display:grid;gap:10px;margin-top:18px}
+.ps-card li{padding-left:26px;position:relative;font-weight:600;font-size:.97rem;color:var(--ink2)}
+.ps-card.solution li{color:#d7e4ff}
+.ps-card li::before{content:"";position:absolute;left:2px;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--coral)}
+.ps-card.solution li::before{background:var(--pink)}
+.feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.feat{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:26px 24px;transition:transform .18s ease,border-color .18s ease}
+.feat:hover{transform:translateY(-4px);border-color:var(--blue)}
+.feat .ic{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;margin-bottom:16px;background:linear-gradient(145deg,var(--blue),#7d8bf2)}
+.feat:nth-child(2) .ic{background:linear-gradient(145deg,var(--pink),#ff8fa8)}
+.feat:nth-child(3) .ic{background:linear-gradient(145deg,var(--navy2),var(--blue))}
+.feat:nth-child(4) .ic{background:linear-gradient(145deg,#8a7bf0,var(--pink))}
+.feat .ic svg{width:25px;height:25px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{font-size:1.08rem;margin-bottom:7px}
+.feat p{color:var(--ink2);font-size:.94rem;line-height:1.6}
+.feat .mods{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.feat .mods li{font-size:.76rem;font-weight:700;color:#2c5ea8;background:var(--mist);padding:4px 10px;border-radius:999px}
+@media (prefers-color-scheme:dark){.feat .mods li{background:#16294f;color:#a9c8ff}}
+.flow-card{background:var(--surface);border:1px solid var(--line2);border-radius:24px;padding:30px 28px}
+.flow-steps{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:22px 26px;margin-top:6px}
+.flow-steps li{display:flex;gap:14px;align-items:flex-start}
+.flow-steps .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--mist);color:#2c5ea8;font-family:"Sora",sans-serif;font-weight:800;font-size:.9rem;display:grid;place-items:center}
+@media (prefers-color-scheme:dark){.flow-steps .n{background:#16294f;color:#a9c8ff}}
+.flow-steps h3{font-size:1rem;margin-bottom:4px}
+.flow-steps p{color:var(--ink2);font-size:.92rem;line-height:1.55}
+.note-card{margin-top:14px;background:var(--surface2);border:1px dashed var(--line);border-radius:20px;padding:20px 24px;color:var(--ink2);font-weight:600;font-size:.97rem}
+.note-card b{color:var(--ink)}
+.vibe-cloud{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.vibe-cloud span{font-weight:800;font-size:.95rem;padding:10px 18px;border-radius:999px;background:var(--surface);border:1px solid var(--line2)}
+.vibe-cloud span.hot{background:linear-gradient(120deg,var(--blue),var(--pink));color:#fff;border-color:transparent}
+.swatch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.swatch{border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:var(--surface)}
+.swatch .chip{height:88px;border-bottom:1px solid var(--line2)}
+.swatch .info{padding:14px 18px 16px}
+.swatch h3{font-size:.98rem}
+.swatch .hex{font-family:"Sora",sans-serif;font-weight:700;color:var(--coral-deep);font-size:.9rem;margin-top:2px}
+@media (prefers-color-scheme:dark){.swatch .hex{color:var(--coral)}}
+.swatch .use{color:var(--muted);font-size:.86rem;font-weight:600;margin-top:3px}
+.type-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;align-items:stretch;margin-top:14px}
+.type-specimen{background:var(--navy);color:#fff;border-radius:22px;padding:32px 30px}
+.type-specimen .aa{font-family:"Plus Jakarta Sans",sans-serif;font-size:5rem;font-weight:800;line-height:1}
+.type-specimen .aa .dot{color:var(--pink)}
+.type-specimen .fname{font-family:"Sora",sans-serif;font-size:1.5rem;font-weight:700;margin-top:14px}
+.type-specimen p{color:#bcc8ee;margin-top:8px;font-size:1rem}
+.type-rows{display:grid;gap:14px}
+.type-row{background:var(--surface);border:1px solid var(--line2);border-radius:20px;padding:18px 22px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 18px}
+.type-row .spec{font-weight:800;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.type-row .s-h{font-family:"Plus Jakarta Sans",sans-serif;font-size:1.3rem;font-weight:800}
+.type-row .s-ui{font-family:"Plus Jakarta Sans",sans-serif;font-size:1.02rem;font-weight:700}
+.type-row .s-body{font-size:.98rem;color:var(--ink2);font-weight:600}
+.process{background:var(--charcoal);color:#faf3e8;border-radius:calc(var(--radius) + 8px);padding:var(--band-y) var(--band-x)}
+.process .eyebrow{background:#3d241b;color:var(--coral)}
+.process h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.process .intro{color:#d8c9b8;max-width:740px;font-size:1.05rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.step{background:var(--charcoal2);border:1px solid #3d2f27;border-radius:20px;padding:22px 20px}
+.step .n{font-family:"Sora",sans-serif;font-weight:800;font-size:.85rem;color:var(--charcoal);background:var(--yellow);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:1.02rem;margin-bottom:8px}
+.step ul{list-style:none;display:grid;gap:6px}
+.step li{color:#e8dcc9;font-size:.92rem;font-weight:600;padding-left:18px;position:relative}
+.step li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--yellow)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px;padding-top:32px;border-top:1px solid #3d2f27}
+.tools span.lbl{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem;color:#a08d7c;margin-right:4px}
+.tool{font-family:"Sora",sans-serif;font-weight:700;background:#faf3e8;color:var(--charcoal);padding:10px 20px;border-radius:999px;font-size:.95rem}
+.cta{background:linear-gradient(135deg,var(--coral) 0%,var(--coral-deep) 100%);color:#fff;border-radius:calc(var(--radius) + 8px);padding:var(--band-y) var(--band-x);text-align:center;box-shadow:var(--shadow)}
+.cta .avatar{width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 auto 20px;border:3px solid rgba(255,255,255,.55)}
+.cta h2{font-size:clamp(1.8rem,4.5vw,2.7rem);max-width:660px;margin:0 auto 14px}
+.cta p{color:#ffe9e1;max-width:620px;margin:0 auto 30px;font-size:1.05rem;font-weight:600}
+.cta .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn-white{background:#fff;color:var(--coral-deep)}
+.btn-white:hover{background:#faf3e8}
+.btn-outline-w{background:transparent;border-color:rgba(255,255,255,.65);color:#fff}
+.btn-outline-w:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+footer{border-top:1px solid var(--line2);padding:34px 0 calc(34px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;color:var(--muted);font-size:.92rem;font-weight:600}
+.foot a{font-weight:800;text-decoration:none;color:var(--ink2);padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
+.foot a:hover{color:var(--coral-deep)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn:hover,.feat:hover{transform:none}
+}
+@media (max-width:900px){
+  .meta-row{grid-template-columns:1fr 1fr}
+  .steps,.app-feats{grid-template-columns:1fr}
+  .ps-grid,.type-grid{grid-template-columns:1fr}
+  .swatch-grid{grid-template-columns:1fr 1fr}
+  .stat-band{grid-template-columns:1fr 1fr}
+}
+@media (max-width:540px){
+  .btn{white-space:nowrap}
+  .brand small{display:none}
+  .feat-grid,.flow-steps{grid-template-columns:1fr}
+  .hero{padding-top:38px}
+  .hero-cta .btn,.hero-cta .play-note{flex:1 1 100%;justify-content:center}
+  .cta .row .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="https://umartechservices.github.io/">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 64 64"><path d="M14 12v24a10 10 0 0 0 20 0V12" fill="none" stroke="#FAF3E8" stroke-width="7" stroke-linecap="round"/><path d="M33 19h19M42.5 19v31" fill="none" stroke="#FF6B4A" stroke-width="7" stroke-linecap="round"/><circle cx="42.5" cy="19" r="4.6" fill="#FAF3E8" stroke="#171210" stroke-width="2.2"/></svg></span>
+      <span>Umar Tech<small>UI/UX Design &amp; Development</small></span>
+    </a>
+    <a class="btn btn-coral btn-sm" href="https://umartechservices.github.io/#contact">Start a Project</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <a class="backlink" href="https://umartechservices.github.io/#work">&larr; All work</a>
+  </div>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow"><i></i>Mobile App UI/UX Case Study</span>
+      <h1>Rizz Coach AI — <span class="accent">know what to say.</span></h1>
+      <p class="sub">An AI dating chat coach that turns a stuck conversation into your next message: AI replies, openers and screenshot reading, written in your own vibe — never a copy-paste personality.</p>
+      <div class="hero-cta">
+        <a class="btn btn-coral" href="https://umartechservices.github.io/#contact">Start a Project</a>
+        <a class="btn btn-ghost" href="https://www.behance.net/gallery/260062253/Rizz-AI-AI-Dating-Chat-Coach-App-UIUX-Case-Study" target="_blank" rel="noopener">Behance Case Study</a>
+        <span class="play-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17c0 .8.9 1.3 1.6.9l14-8.5c.6-.4.6-1.4 0-1.8l-14-8.5C4.9 2.2 4 2.7 4 3.5z"/></svg>Live on Google Play</span>
+      </div>
+      <dl class="meta-row">
+        <div class="meta-card"><dt>Role</dt><dd>UI/UX Designer</dd></div>
+        <div class="meta-card"><dt>Platform</dt><dd>Android app</dd></div>
+        <div class="meta-card"><dt>Scope</dt><dd>25 screens in Figma</dd></div>
+        <div class="meta-card"><dt>Designed by</dt><dd>Umar Hayat, Lahore</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section aria-label="Rizz Coach AI app screens">
+    <div class="wrap">
+      <div class="app-band">
+        <span class="eyebrow"><i></i>The App</span>
+        <h2>Three ways in, nine vibes out</h2>
+        <p class="intro">Type the message, paste the chat, or drop in a screenshot — then pick a vibe and get replies that still sound like you. Try the vibe switcher: the suggested reply on the first phone changes with your tone.</p>
+
+        <div class="demo-controls">
+          <div class="ctl">
+            <span class="lbl" id="vibe-lbl">Vibe</span>
+            <div class="seg" role="group" aria-labelledby="vibe-lbl" id="vibe-seg">
+              <button type="button" data-vibe="playful" aria-pressed="true">Playful</button>
+              <button type="button" data-vibe="confident" aria-pressed="false">Confident</button>
+              <button type="button" data-vibe="sweet" aria-pressed="false">Sweet</button>
+              <button type="button" data-vibe="funny" aria-pressed="false">Funny</button>
+              <button type="button" data-vibe="chill" aria-pressed="false">Chill</button>
+            </div>
+          </div>
+          <p class="demo-readout" id="vibe-readout">Showing a <b>playful</b> reply — one of 9 vibes in the app.</p>
+        </div>
+
+        <div class="phones">
+          <figure>
+            <div class="phone" role="img" aria-label="Rizz Coach AI reply coach screen with a suggested reply in the selected vibe">
+              <div class="phone-screen scr-soft">
+                <div class="ph-status"><span>9:41</span><svg viewBox="0 0 60 16" aria-hidden="true"><rect x="0" y="9" width="4" height="6" rx="1"/><rect x="7" y="6" width="4" height="9" rx="1"/><rect x="14" y="3" width="4" height="12" rx="1"/><rect x="26" y="3" width="26" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="28.5" y="5.5" width="17" height="5" rx="1.5"/></svg></div>
+                <div class="ph-body">
+                  <div>
+                    <p class="ph-kicker">Reply Coach</p>
+                    <p class="ph-title">What should I say?</p>
+                  </div>
+                  <div class="chat">
+                    <p class="bubble them">haha okay that trip photo is actually amazing. where was that?</p>
+                    <p class="bubble me">guess 👀</p>
+                    <p class="bubble them">nooo don&rsquo;t make me work for it 😭</p>
+                  </div>
+                  <div class="suggest">
+                    <p class="t"><span id="suggest-vibe">Playful reply</span><span aria-hidden="true">✦</span></p>
+                    <p id="suggest-text">Okay, one hint: the coffee there ruined all other coffee for me. Still guessing?</p>
+                    <div class="row">
+                      <button type="button" class="chipbtn copy" id="copy-btn">Copy reply</button>
+                      <button type="button" class="chipbtn more" id="more-btn">More like this</button>
+                    </div>
+                  </div>
+                  <div class="ph-chips" aria-hidden="true">
+                    <span class="on" id="chip-active">Playful</span><span>Sweet</span><span>Funny</span><span>+6 vibes</span>
+                  </div>
+                </div>
+                <div class="ph-nav" aria-hidden="true">
+                  <svg class="on" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>
+                  <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m5 17 5-4 3 3 3-2 3 3"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+                </div>
+              </div>
+            </div>
+            <figcaption>Reply coach — suggestions in your vibe</figcaption>
+          </figure>
+
+          <figure>
+            <div class="phone" role="img" aria-label="Rizz Coach AI screenshot reader screen reading a pasted chat screenshot">
+              <div class="phone-screen scr-navy">
+                <div class="ph-status"><span>9:41</span><svg viewBox="0 0 60 16" aria-hidden="true"><rect x="0" y="9" width="4" height="6" rx="1"/><rect x="7" y="6" width="4" height="9" rx="1"/><rect x="14" y="3" width="4" height="12" rx="1"/><rect x="26" y="3" width="26" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="28.5" y="5.5" width="17" height="5" rx="1.5"/></svg></div>
+                <div class="ph-body">
+                  <div>
+                    <p class="ph-kicker">Screenshot Reader</p>
+                    <p class="ph-title">Drop the chat in.<br>We&rsquo;ll read the room.</p>
+                  </div>
+                  <div class="shot" aria-hidden="true">
+                    <div class="bar mid"></div>
+                    <div class="bar short"></div>
+                    <div class="bar"></div>
+                    <p class="scan"><svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M3 12h18"/></svg>Reading the conversation…</p>
+                  </div>
+                  <div class="chat">
+                    <p class="bubble them">She&rsquo;s teasing you back — the energy is warm. Keep it light, don&rsquo;t over-explain.</p>
+                  </div>
+                  <div class="ph-chips" aria-hidden="true">
+                    <span class="on">Type it</span><span>Paste it</span><span>Screenshot</span>
+                  </div>
+                </div>
+                <div class="ph-nav" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>
+                  <svg class="on" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m5 17 5-4 3 3 3-2 3 3"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+                </div>
+              </div>
+            </div>
+            <figcaption>Screenshot reader — context before copy</figcaption>
+          </figure>
+
+          <figure>
+            <div class="phone" role="img" aria-label="Rizz Coach AI Full Read insight screen summarising a conversation">
+              <div class="phone-screen scr-grad">
+                <div class="ph-status"><span>9:41</span><svg viewBox="0 0 60 16" aria-hidden="true"><rect x="0" y="9" width="4" height="6" rx="1"/><rect x="7" y="6" width="4" height="9" rx="1"/><rect x="14" y="3" width="4" height="12" rx="1"/><rect x="26" y="3" width="26" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="28.5" y="5.5" width="17" height="5" rx="1.5"/></svg></div>
+                <div class="ph-body">
+                  <div>
+                    <p class="ph-kicker">Full Read</p>
+                    <p class="ph-title">The whole conversation, decoded</p>
+                  </div>
+                  <div class="ph-card">
+                    <p class="t">The read</p>
+                    <p class="v">Interested, playful, testing your humour.</p>
+                    <p class="s">She asks questions back and keeps the bit going — a good sign. Match her energy, then move it forward.</p>
+                  </div>
+                  <div class="meter" aria-hidden="true">
+                    <div class="mr"><span>Interest</span><span class="track"><i style="width:82%"></i></span></div>
+                    <div class="mr"><span>Playfulness</span><span class="track"><i style="width:74%"></i></span></div>
+                    <div class="mr"><span>Momentum</span><span class="track"><i style="width:63%"></i></span></div>
+                  </div>
+                  <div class="ph-card">
+                    <p class="t">Suggested next move</p>
+                    <p class="v">Answer the tease, then ask her pick: coffee or a walk?</p>
+                  </div>
+                </div>
+                <div class="ph-nav" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>
+                  <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m5 17 5-4 3 3 3-2 3 3"/></svg>
+                  <svg class="on" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+                </div>
+              </div>
+            </div>
+            <figcaption>Full Read — insight before you reply</figcaption>
+          </figure>
+        </div>
+
+        <div class="app-feats">
+          <div class="app-feat"><h3>Your vibe, kept</h3><p>Nine tones from playful to confident, so a suggestion still sounds like the person sending it.</p></div>
+          <div class="app-feat"><h3>Context first</h3><p>Screenshots and pasted chats are read as a whole conversation, not one isolated line.</p></div>
+          <div class="app-feat"><h3>You decide</h3><p>Every suggestion is a draft to edit, copy or ignore — the send button stays yours.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Project at a glance">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Overview</span>
+        <h2>A coach for the blank reply box</h2>
+        <p>Most dating-app conversations don&rsquo;t die from lack of interest — they die in the pause before the next message. Rizz Coach AI is designed around that pause: get the conversation in, choose a tone, and leave with words you&rsquo;d actually say.</p>
+      </div>
+      <div class="stat-band">
+        <div class="stat-card"><p class="n">25</p><p>Screens designed end to end, from onboarding to premium</p></div>
+        <div class="stat-card"><p class="n">3</p><p>Ways in — type it, paste it, or share a screenshot</p></div>
+        <div class="stat-card"><p class="n">9</p><p>Vibes to write in, matched to your goal and style</p></div>
+        <div class="stat-card"><p class="n">1</p><p>Floating bubble that keeps the coach one tap away</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Problem and solution">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Problem &amp; Solution</span>
+        <h2>Stuck, dull, or unanswered</h2>
+        <p>The design starts from the three moments people actually open an app like this.</p>
+      </div>
+      <div class="ps-grid">
+        <article class="ps-card">
+          <p class="tagline">The problem</p>
+          <h3>The message you can&rsquo;t write</h3>
+          <p>Openers feel forced, replies come out flat, and a good conversation goes quiet while you stare at the keyboard. Generic pickup lines make it worse — they sound like someone else.</p>
+          <ul>
+            <li>Stuck on the first message, again</li>
+            <li>Replies that read dull next to her energy</li>
+            <li>Chats left unanswered until the moment passes</li>
+          </ul>
+        </article>
+        <article class="ps-card solution">
+          <p class="tagline">The solution</p>
+          <h3>Share the chat, pick a tone</h3>
+          <p>Type the message, paste the conversation, or drop in a screenshot. Choose the vibe you want, and the coach drafts replies in that voice — ready to copy, tweak, or send as your own.</p>
+          <ul>
+            <li>Type, paste, or screenshot — three ways in</li>
+            <li>Tone chips keep every draft in your voice</li>
+            <li>Copy in one tap, edit before you send</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="How the AI coach works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>How It Works</span>
+        <h2>Share, read, write, choose</h2>
+        <p>The flow is deliberately short — four steps from a stuck chat to a message you&rsquo;re happy to send.</p>
+      </div>
+      <div class="flow-card">
+        <ol class="flow-steps">
+          <li><span class="n">1</span><div><h3>You share</h3><p>Type her message, paste the thread, or upload a screenshot of the conversation.</p></div></li>
+          <li><span class="n">2</span><div><h3>It reads</h3><p>The coach reads the context and tone of the whole chat, not just the last line.</p></div></li>
+          <li><span class="n">3</span><div><h3>It writes</h3><p>Draft replies arrive in the vibe you picked, shaped by your goal and style.</p></div></li>
+          <li><span class="n">4</span><div><h3>You choose</h3><p>Copy one, ask for more like it, or rewrite it your way. Nothing sends itself.</p></div></li>
+        </ol>
+      </div>
+      <p class="note-card"><b>Honest by design:</b> the app says plainly that AI can be wrong. Suggestions are drafts, the Full Read is an interpretation — the user always decides what actually gets sent.</p>
+    </div>
+  </section>
+
+  <section aria-label="Core features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Core Features</span>
+        <h2>Four tools, one conversation</h2>
+        <p>Each feature answers a different stuck moment, and they share the same tone system so the voice never changes between them.</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h7M8.5 14.5h4"/></svg></div>
+          <h3>Reply Coach</h3>
+          <p>The everyday tool: share where the conversation stands and get reply drafts in your chosen vibe, with chat prompts to steer the direction and tone chips to change the feel.</p>
+          <ul class="mods"><li>Tone chips</li><li>Chat prompts</li><li>Copy &amp; edit</li></ul>
+        </article>
+        <article class="feat">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
+          <h3>Opener Help</h3>
+          <p>First messages built from her profile and your vibe instead of recycled lines — openers that give her something easy and interesting to answer.</p>
+          <ul class="mods"><li>Profile-based</li><li>Your vibe</li><li>Easy to answer</li></ul>
+        </article>
+        <article class="feat">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m5 17 5-4 3 3 3-2 3 3"/></svg></div>
+          <h3>Screenshot Reader</h3>
+          <p>No retyping a whole thread. Drop in a screenshot and the coach reads the exchange, then drafts the next message with the full context in mind.</p>
+          <ul class="mods"><li>Screenshot flow</li><li>Full context</li><li>No retyping</li></ul>
+        </article>
+        <article class="feat">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19V6a1 1 0 0 1 1-1h13v13H5a1 1 0 0 0-1 1zm0 0a1 1 0 0 0 1 1h13"/><path d="M8 9h6M8 13h4"/></svg></div>
+          <h3>Full Read Insight</h3>
+          <p>A read on the whole conversation — her interest, the energy, where the momentum is — with a suggested next move, so the reply fits the story so far.</p>
+          <ul class="mods"><li>Conversation insight</li><li>Next move</li><li>Honest framing</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Onboarding and personalisation">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Onboarding &amp; Personalisation</span>
+        <h2>Set up in your voice, kept close</h2>
+        <p>Onboarding makes three promises — know what to say, sound like yourself, stay in control — then personalisation tunes the coach to your goal and your vibe before the first chat.</p>
+      </div>
+      <div class="flow-card">
+        <ol class="flow-steps">
+          <li><span class="n">1</span><div><h3>Three promises</h3><p>A short onboarding sets expectations: help with words, in your voice, with you deciding.</p></div></li>
+          <li><span class="n">2</span><div><h3>Goal &amp; vibe</h3><p>Personalisation asks what you&rsquo;re looking for and how you naturally talk, so drafts start close to home.</p></div></li>
+          <li><span class="n">3</span><div><h3>Saved history</h3><p>Past chats and favourite replies stay saved, so a good line is never lost.</p></div></li>
+          <li><span class="n">4</span><div><h3>Floating bubble</h3><p>A floating bubble keeps the coach one tap away while you&rsquo;re inside the dating app itself.</p></div></li>
+          <li><span class="n">5</span><div><h3>Settings</h3><p>Tone, goal and preferences stay editable — your vibe can change as you do.</p></div></li>
+          <li><span class="n">6</span><div><h3>Premium vibes</h3><p>Premium unlocks the full set of vibes for people who want every tone on tap.</p></div></li>
+        </ol>
+      </div>
+      <div class="vibe-cloud" aria-label="The nine vibes">
+        <span class="hot">Playful</span><span>Confident</span><span>Sweet</span><span>Funny</span><span>Flirty</span><span>Chill</span><span>Bold</span><span>Romantic</span><span>Witty</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Design system">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Design System</span>
+        <h2>Soft, light, friendly</h2>
+        <p>Dating advice can feel sleazy; the visual language works against that. A soft blue-to-pink pairing on light, airy surfaces keeps the app feeling like a friendly coach, not a pickup trick.</p>
+      </div>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="chip" style="background:#579CF6"></div><div class="info"><h3>Coach Blue</h3><p class="hex">#579CF6</p><p class="use">Primary actions &amp; your messages</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#FF6B8A"></div><div class="info"><h3>Signal Pink</h3><p class="hex">#FF6B8A</p><p class="use">Suggestions &amp; highlights</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#0E1430"></div><div class="info"><h3>Midnight</h3><p class="hex">#0E1430</p><p class="use">Text &amp; deep surfaces</p></div></div>
+        <div class="swatch"><div class="chip" style="background:#E1F1FD"></div><div class="info"><h3>Mist</h3><p class="hex">#E1F1FD</p><p class="use">Soft screen backgrounds</p></div></div>
+      </div>
+      <div class="type-grid">
+        <div class="type-specimen">
+          <p class="aa">Aa<span class="dot">.</span></p>
+          <p class="fname">Pliant</p>
+          <p>A rounded, friendly typeface that keeps coaching copy warm and readable at chat size.</p>
+        </div>
+        <div class="type-rows">
+          <div class="type-row"><span class="s-h">Know what to say</span><span class="spec">Headings</span></div>
+          <div class="type-row"><span class="s-ui">Playful · Confident · Sweet</span><span class="spec">Tone chips</span></div>
+          <div class="type-row"><span class="s-body">Drafts you&rsquo;d actually send, in your own words.</span><span class="spec">Body</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Design process">
+    <div class="wrap">
+      <div class="process">
+        <span class="eyebrow"><i></i>Process</span>
+        <h2>From stuck moment to shipped screens</h2>
+        <p class="intro">Twenty-five screens, designed as one system: the same tone chips, suggestion cards and copy actions repeat everywhere, so learning one tool teaches the rest.</p>
+        <div class="steps">
+          <div class="step"><p class="n">1</p><h3>Find the moment</h3><ul><li>Stuck openers</li><li>Dull replies</li><li>Unanswered chats</li></ul></div>
+          <div class="step"><p class="n">2</p><h3>Design the flow</h3><ul><li>Three ways in</li><li>Nine vibes</li><li>Copy, edit, decide</li></ul></div>
+          <div class="step"><p class="n">3</p><h3>Keep it honest</h3><ul><li>AI can be wrong</li><li>User sends, always</li><li>Soft, friendly system</li></ul></div>
+        </div>
+        <div class="tools"><span class="lbl">Tools</span><span class="tool">Figma</span><span class="tool">Mobile UI/UX</span><span class="tool">Design System</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Start a project">
+    <div class="wrap">
+      <div class="cta">
+        <img class="avatar" src="data:image/webp;base64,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" alt="Umar Hayat, UI/UX designer and front-end developer" width="74" height="74" loading="lazy" decoding="async">
+        <h2>Building an AI product people actually enjoy?</h2>
+        <p>I design mobile apps and web products end to end — from the first stuck moment to a screen system your developers can build. Tell me about yours.</p>
+        <div class="row">
+          <a class="btn btn-white" href="https://umartechservices.github.io/#contact">Start a Project</a>
+          <a class="btn btn-outline-w" href="https://www.behance.net/gallery/260062253/Rizz-AI-AI-Dating-Chat-Coach-App-UIUX-Case-Study" target="_blank" rel="noopener">View on Behance</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© Umar Tech — Umar Hayat, UI/UX Designer &amp; Front-End Developer, Lahore, Pakistan</span>
+    <span>
+      <a href="https://umartechservices.github.io/#work">All work</a> ·
+      <a href="https://umartechservices.github.io/#contact">Start a Project</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var replies = {
+    playful: [
+      "Okay, one hint: the coffee there ruined all other coffee for me. Still guessing?",
+      "Fine, I'll trade you: one guess, and if you're wrong you owe me your best travel story.",
+      "You're closer than you think. The food alone was worth the flight, honestly."
+    ],
+    confident: [
+      "That was Lisbon. Best trip I've taken — you should hear the full story sometime.",
+      "Lisbon, last spring. I don't do boring trips. Where's the best place you've been?",
+      "It's Lisbon. I have about forty more photos like that, fair warning."
+    ],
+    sweet: [
+      "That was Lisbon — the light there makes everyone look like they're in a film. Have you been?",
+      "Lisbon! I still think about that morning. What's a place that stuck with you like that?",
+      "It was Lisbon, and honestly the photo doesn't do it justice. Neither do I, probably."
+    ],
+    funny: [
+      "I would tell you, but then I'd lose my one mysterious quality and it's load-bearing.",
+      "Classified. My travel agent made me sign something. Okay fine — Lisbon.",
+      "Guess wrong and I get to pick our first date spot. Those are the rules, I don't make them."
+    ],
+    chill: [
+      "Lisbon, a while back. Good coffee, slow mornings. You travel much?",
+      "That was Lisbon. Low-key my favourite reset trip. Where do you go to switch off?",
+      "Lisbon. No big story, just a really good few days. What's your version of that?"
+    ]
+  };
+  var labels = { playful: "Playful", confident: "Confident", sweet: "Sweet", funny: "Funny", chill: "Chill" };
+  var current = "playful";
+  var index = 0;
+  var seg = document.getElementById("vibe-seg");
+  var text = document.getElementById("suggest-text");
+  var vibeTag = document.getElementById("suggest-vibe");
+  var chip = document.getElementById("chip-active");
+  var readout = document.getElementById("vibe-readout");
+  var copyBtn = document.getElementById("copy-btn");
+  var moreBtn = document.getElementById("more-btn");
+
+  function render() {
+    text.textContent = replies[current][index % replies[current].length];
+    vibeTag.textContent = labels[current] + " reply";
+    chip.textContent = labels[current];
+    readout.innerHTML = "Showing a <b>" + labels[current].toLowerCase() + "</b> reply — one of 9 vibes in the app.";
+    copyBtn.textContent = "Copy reply";
+  }
+
+  seg.addEventListener("click", function (e) {
+    var btn = e.target.closest("button[data-vibe]");
+    if (!btn) return;
+    current = btn.getAttribute("data-vibe");
+    index = 0;
+    var buttons = seg.querySelectorAll("button[data-vibe]");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i] === btn ? "true" : "false");
+    }
+    render();
+  });
+
+  moreBtn.addEventListener("click", function () {
+    index += 1;
+    render();
+  });
+
+  copyBtn.addEventListener("click", function () {
+    var done = function () { copyBtn.textContent = "Copied ✓"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text.textContent).then(done, done);
+    } else {
+      done();
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

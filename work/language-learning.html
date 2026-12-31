@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>LinguaPath — Language Learning App UI/UX Design Case Study | Umar Tech</title>
+<meta name="description" content="LinguaPath is a language learning app UI/UX design case study: a visual level-based learning path, AI conversation tutor with roleplays, personalised onboarding and progress you can feel — designed in Figma by Umar Hayat, UI/UX designer in Lahore, Pakistan.">
+<meta name="author" content="Umar Hayat">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#171210">
+<link rel="canonical" href="https://umartechservices.github.io/work/language-learning.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Umar Tech">
+<meta property="og:title" content="LinguaPath — Language Learning App UI/UX Design Case Study | Umar Tech">
+<meta property="og:description" content="A confidence-led language learning app: interactive lessons, real conversations and daily practice — a visual learning path with an AI conversation tutor, designed in Figma by Umar Hayat.">
+<meta property="og:url" content="https://umartechservices.github.io/work/language-learning.html">
+<meta property="og:image" content="https://umartechservices.github.io/og-image.png">
+<meta property="og:image:alt" content="Umar Hayat — UI/UX Designer and Front-End Developer, Umar Tech, Lahore, Pakistan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LinguaPath — Language Learning App UI/UX Design Case Study | Umar Tech">
+<meta name="twitter:description" content="Language learning app UI/UX design: visual learning path, AI conversation roleplays, personalised onboarding and progress tracking — designed in Figma by Umar Hayat.">
+<meta name="twitter:image" content="https://umartechservices.github.io/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23171210'/%3E%3Cpath d='M14 12v24a10 10 0 0 0 20 0V12' fill='none' stroke='%23FAF3E8' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M33 19h19M42.5 19v31' fill='none' stroke='%23FF6B4A' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='42.5' cy='19' r='4.6' fill='%23FAF3E8' stroke='%23171210' stroke-width='2.2'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://umartechservices.github.io/work/language-learning.html#linguapath",
+      "name": "LinguaPath — Language Learning App",
+      "headline": "LinguaPath — Language Learning App UI/UX Design Case Study",
+      "description": "Confidence-led language learning app with interactive lessons, real conversations and daily practice: a visual level-based learning path, an AI conversation tutor with roleplays, personalised onboarding and progress tracking, designed in Figma.",
+      "url": "https://umartechservices.github.io/work/language-learning.html",
+      "creator": {
+        "@type": "Person",
+        "name": "Umar Hayat",
+        "jobTitle": "UI/UX Designer & Front-End Developer",
+        "url": "https://umartechservices.github.io/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Umar Tech", "item": "https://umartechservices.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "LinguaPath Case Study", "item": "https://umartechservices.github.io/work/language-learning.html" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf3e8; --bg2:#f4e9d8; --surface:#fffaf1; --surface2:#fdf6ea;
+  --ink:#1a1512; --ink2:#4d423a; --muted:#7d6f63;
+  --coral:#ff6b4a; --coral-deep:#d14a26; --coral-soft:#ffe4d7;
+  --charcoal:#171210; --line:#e6d5bf; --line2:#ecdfcb;
+  --shadow:0 24px 60px rgba(26,21,18,.16); --shadow-sm:0 10px 30px rgba(26,21,18,.11);
+  --radius:28px;
+  /* LinguaPath palette, from the Figma file */
+  --lp-violet:#8373ed; --lp-deep:#513fcc; --lp-pink:#ff466a;
+  --lp-sky:#50beeb; --lp-green:#5ded79; --lp-yellow:#ffd521;
+  --lp-ink:#241d4d; --lp-body:#6d6890; --lp-canvas:#f7f6ff; --lp-border:#e7e4fb;
+  /* One container system for every section, hero through CTA */
+  --container:1120px; --gutter:24px;
+  --band-x:clamp(24px,5vw,56px); --band-y:56px; --section-space:72px;
+}
+@media (max-width:640px){ :root{--gutter:18px;--band-x:20px;--band-y:38px;--section-space:52px} }
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141010; --bg2:#171210; --surface:#221b17; --surface2:#1d1713;
+    --ink:#faf3e8; --ink2:#d8c9b8; --muted:#a08d7c;
+    --coral-soft:#3d241b; --line:#3d2f27; --line2:#332720;
+    --shadow:0 24px 60px rgba(0,0,0,.45); --shadow-sm:0 10px 30px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{width:min(var(--container),100%);margin-inline:auto;padding-inline:var(--gutter)}
+h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.12;letter-spacing:-.02em}
+section{padding:0 0 var(--section-space)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--coral-soft);color:var(--coral-deep);font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+@media (prefers-color-scheme:dark){.eyebrow{color:var(--coral)}}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--coral);flex:none}
+.sec-head{max-width:740px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:16px 0 12px}
+.sec-head p{color:var(--ink2);font-size:1.05rem}
+figcaption{color:var(--muted);font-size:.9rem;font-weight:600;margin-top:16px;text-align:center}
+
+/* Top bar */
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Sora",sans-serif;font-weight:800;font-size:1.05rem;padding:8px 0;min-height:44px}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--charcoal);display:grid;place-items:center;flex:none}
+.brand small{display:block;font-family:"Manrope",sans-serif;font-weight:700;font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:.98rem;text-decoration:none;border-radius:999px;padding:14px 26px;min-height:50px;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-coral:hover{background:var(--coral-deep)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--coral);color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.btn-ghost:hover{color:var(--coral)}}
+.btn-sm{padding:10px 20px;min-height:44px;font-size:.92rem}
+.backlink{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--ink2);padding:10px 0;min-height:44px}
+.backlink:hover{color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.backlink:hover{color:var(--coral)}}
+
+/* Hero */
+.hero{padding-top:48px;padding-bottom:var(--section-space)}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;margin:20px 0 14px}
+.hero h1 .accent{color:var(--lp-deep)}
+@media (prefers-color-scheme:dark){.hero h1 .accent{color:var(--lp-violet)}}
+.hero .sub{font-size:clamp(1.08rem,2.4vw,1.3rem);color:var(--ink2);max-width:820px;font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 38px}
+.meta-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:44px}
+.meta-card{background:var(--surface);border:1px solid var(--line2);border-radius:20px;padding:18px 20px}
+.meta-card dt{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.meta-card dd{font-family:"Sora",sans-serif;font-weight:700;font-size:1rem;line-height:1.35}
+@media (max-width:760px){.meta-row{grid-template-columns:1fr 1fr}}
+
+/* Phones — large, equal width & height, true phone ratio.
+   Inner type scales with phone width via container units. */
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:start}
+.phones figure{min-width:0}
+.phone{
+  container-type:inline-size;
+  width:100%;aspect-ratio:390/800;margin-inline:auto;
+  background:#14102e;border-radius:12%/6%;padding:10px;
+  box-shadow:var(--shadow);
+}
+.screen{
+  height:100%;background:var(--lp-canvas);color:var(--lp-ink);
+  border-radius:10.5cqw;overflow:hidden;display:flex;flex-direction:column;
+  font-family:"Nunito",sans-serif;line-height:1.4;position:relative;
+}
+.notch{position:absolute;top:2.6cqw;left:50%;transform:translateX(-50%);width:30cqw;height:6.4cqw;background:#14102e;border-radius:999px;z-index:3}
+.status{display:flex;justify-content:space-between;align-items:center;padding:3.4cqw 7cqw 1cqw;font-size:3.6cqw;font-weight:800;color:var(--lp-ink);flex:none}
+.status .dots{display:flex;gap:1.2cqw;align-items:center}
+.status .dots i{display:block;background:var(--lp-ink);border-radius:2px}
+.body-in{flex:1;min-height:0;padding:4cqw 6cqw;display:flex;flex-direction:column;gap:4cqw;overflow:hidden}
+.p-title{font-size:6.4cqw;font-weight:900;line-height:1.15}
+.p-sub{font-size:3.9cqw;color:var(--lp-body);font-weight:700}
+.p-label{font-size:3.3cqw;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--lp-body)}
+.chip{display:inline-flex;align-items:center;gap:1.6cqw;font-size:3.5cqw;font-weight:900;padding:1.8cqw 3.4cqw;border-radius:999px}
+.p-btn{display:flex;align-items:center;justify-content:center;gap:2cqw;border-radius:999px;padding:4cqw;font-size:4.2cqw;font-weight:900;color:#fff;background:var(--lp-deep);box-shadow:0 2.4cqw 0 #3c2da3;text-align:center}
+.p-btn.pink{background:var(--lp-pink);box-shadow:0 2.4cqw 0 #d12a4e}
+.p-card{background:#fff;border:1px solid var(--lp-border);border-radius:6cqw;padding:4.5cqw}
+.bottomnav{flex:none;display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border-top:1px solid var(--lp-border);padding:2.6cqw 2cqw 4.4cqw}
+.bottomnav span{display:flex;flex-direction:column;align-items:center;gap:1cqw;font-size:2.9cqw;font-weight:900;color:#a49fd0;text-align:center}
+.bottomnav svg{width:6cqw;height:6cqw;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.bottomnav span.on{color:var(--lp-deep)}
+.bottomnav span.on svg{background:#ece9ff;border-radius:3cqw;padding:1cqw;width:9cqw;height:8cqw}
+@media (max-width:900px){.phones{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){
+  .phones{grid-template-columns:1fr;gap:36px}
+  .phone{width:min(430px,100%)}
+}
+
+/* Home path screen */
+.streak-row{display:flex;gap:2.6cqw}
+.streak-row .chip{flex:1;justify-content:center}
+.path{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:1cqw 0}
+.path::before{content:"";position:absolute;left:50%;top:4cqw;bottom:4cqw;width:1.6cqw;transform:translateX(-50%);border-radius:999px;background:repeating-linear-gradient(var(--lp-border) 0 2.6cqw,transparent 2.6cqw 5.2cqw)}
+.node-row{display:flex;align-items:center;gap:3.4cqw;position:relative}
+.node-row.r{flex-direction:row-reverse;text-align:right}
+.node{width:16cqw;height:16cqw;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff;box-shadow:0 1.8cqw 0 rgba(20,16,46,.22);position:relative;z-index:1}
+.node svg{width:7.5cqw;height:7.5cqw;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.node.done{background:var(--lp-green)}
+.node.now{background:var(--lp-deep);outline:2cqw solid #ddd7ff}
+.node.next{background:#d9d5f5;box-shadow:0 1.8cqw 0 #bdb6ea}
+.node.next svg{stroke:#8f88c4}
+.node-txt b{display:block;font-size:4.3cqw;font-weight:900;line-height:1.2}
+.node-txt span{font-size:3.5cqw;color:var(--lp-body);font-weight:800}
+.start-flag{position:absolute;top:-4.5cqw;left:50%;transform:translateX(-50%);background:#fff;color:var(--lp-deep);font-size:3.2cqw;font-weight:900;padding:1.2cqw 3cqw;border-radius:999px;border:1px solid var(--lp-border);white-space:nowrap;z-index:2}
+
+/* Chat screen */
+.chat-head{display:flex;align-items:center;gap:3.4cqw}
+.avatar{width:13cqw;height:13cqw;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-weight:900;font-size:5.4cqw;background:linear-gradient(135deg,var(--lp-violet),var(--lp-pink))}
+.chat-head b{display:block;font-size:4.6cqw;font-weight:900;line-height:1.2}
+.chat-head span{font-size:3.5cqw;color:#1d9e4b;font-weight:900}
+.bubbles{display:flex;flex-direction:column;gap:3cqw;flex:1;justify-content:flex-end}
+.bubble{max-width:84%;padding:3.4cqw 4.2cqw;border-radius:5.5cqw;font-size:4.1cqw;font-weight:700;line-height:1.45}
+.bubble.them{background:#fff;border:1px solid var(--lp-border);border-bottom-left-radius:1.6cqw;align-self:flex-start}
+.bubble.me{background:var(--lp-deep);color:#fff;border-bottom-right-radius:1.6cqw;align-self:flex-end}
+.bubble small{display:block;font-size:3.3cqw;font-weight:900;opacity:.75;margin-top:1.2cqw}
+.feedback{background:#eaffef;border:1px solid #b8f3c6;border-radius:5.5cqw;padding:3.6cqw 4.2cqw;font-size:3.9cqw;font-weight:800;color:#146c36;display:flex;gap:2.6cqw;align-items:flex-start}
+.feedback svg{width:5.6cqw;height:5.6cqw;flex:none;stroke:#1d9e4b;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;margin-top:.4cqw}
+.mic-row{display:flex;align-items:center;gap:3cqw}
+.mic{width:15cqw;height:15cqw;border-radius:50%;background:var(--lp-pink);display:grid;place-items:center;flex:none;box-shadow:0 2cqw 0 #d12a4e}
+.mic svg{width:7cqw;height:7cqw;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.wave{flex:1;display:flex;align-items:center;gap:1.4cqw;height:10cqw}
+.wave i{flex:1;border-radius:999px;background:var(--lp-violet)}
+
+/* Progress screen */
+.ring-wrap{display:flex;align-items:center;gap:4.5cqw}
+.ring{width:30cqw;height:30cqw;flex:none}
+.ring-txt b{display:block;font-size:5cqw;font-weight:900;line-height:1.2}
+.ring-txt span{font-size:3.8cqw;color:var(--lp-body);font-weight:800}
+.bars{display:flex;align-items:flex-end;gap:2.8cqw;height:34cqw;padding-top:2cqw}
+.bars figure{flex:1;display:flex;flex-direction:column;align-items:center;gap:2cqw;height:100%;justify-content:flex-end}
+.bars i{display:block;width:100%;border-radius:2.6cqw 2.6cqw 1.2cqw 1.2cqw;background:var(--lp-violet)}
+.bars figure.today i{background:var(--lp-pink)}
+.bars span{font-size:3.2cqw;font-weight:900;color:var(--lp-body)}
+.mile{display:flex;align-items:center;gap:3.4cqw}
+.mile .ic{width:11.5cqw;height:11.5cqw;border-radius:4cqw;display:grid;place-items:center;flex:none}
+.mile .ic svg{width:6cqw;height:6cqw;stroke:#fff;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.mile b{display:block;font-size:4.2cqw;font-weight:900;line-height:1.2}
+.mile span{font-size:3.6cqw;color:var(--lp-body);font-weight:800}
+
+/* Generic cards / bands — same container, band padding inside */
+.band{background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:var(--band-y) var(--band-x);box-shadow:var(--shadow-sm)}
+.band.dark{background:var(--charcoal);color:#faf3e8;border-color:var(--charcoal)}
+.band.dark .sec-head p{color:#d8c9b8}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:860px){.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:28px}
+.band .card{background:var(--surface2)}
+.card .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:18px}
+.card .ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.18rem;margin-bottom:9px}
+.card p{color:var(--ink2);font-size:.99rem}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:9px}
+.card ul li{display:flex;gap:10px;align-items:flex-start;color:var(--ink2);font-size:.96rem;font-weight:600}
+.card ul li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lp-violet);flex:none;margin-top:9px}
+
+/* Curriculum */
+.level-tabs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.level-tab{font-family:inherit;font-weight:800;font-size:1rem;padding:13px 26px;min-height:50px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink2);cursor:pointer;transition:all .18s ease}
+.level-tab[aria-selected="true"]{background:var(--lp-deep);border-color:var(--lp-deep);color:#fff}
+.curr{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:760px){.curr{grid-template-columns:1fr}}
+.unit{display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:22px 24px}
+.unit .node-static{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff;box-shadow:0 5px 0 rgba(20,16,46,.2)}
+.unit .node-static svg{width:29px;height:29px;stroke:#fff;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.unit b{font-family:"Sora",sans-serif;font-size:1.08rem;display:block;line-height:1.3}
+.unit span{color:var(--ink2);font-size:.94rem;font-weight:600}
+.unit .tag{margin-left:auto;flex:none;font-size:.74rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--coral-soft);color:var(--coral-deep)}
+@media (prefers-color-scheme:dark){.unit .tag{color:var(--coral)}}
+[hidden]{display:none!important}
+
+/* Roleplay demo */
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media (max-width:860px){.demo{grid-template-columns:1fr}}
+.demo .phone{width:min(400px,100%)}
+.scenarios{display:grid;gap:14px;margin-top:26px}
+.scenario{display:flex;align-items:center;gap:16px;text-align:left;width:100%;font-family:inherit;background:var(--surface2);border:2px solid var(--line2);border-radius:20px;padding:18px 20px;min-height:64px;cursor:pointer;color:var(--ink);transition:border-color .18s ease,background .18s ease}
+.scenario:hover{border-color:var(--lp-violet)}
+.scenario[aria-pressed="true"]{border-color:var(--lp-deep);background:#efecff}
+@media (prefers-color-scheme:dark){.scenario[aria-pressed="true"]{background:#2a2140}}
+.scenario .ic{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;flex:none}
+.scenario .ic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.scenario b{font-family:"Sora",sans-serif;font-size:1.02rem;display:block;line-height:1.3}
+.scenario span{color:var(--ink2);font-size:.92rem;font-weight:600}
+
+/* Onboarding / vocab / premium bits */
+.opt{display:flex;align-items:center;gap:3.4cqw;background:#fff;border:2px solid var(--lp-border);border-radius:5.5cqw;padding:4cqw;font-size:4.2cqw;font-weight:900}
+.opt.sel{border-color:var(--lp-deep);background:#efecff}
+.opt .radio{width:6.4cqw;height:6.4cqw;border-radius:50%;border:2px solid #c9c3f2;flex:none;display:grid;place-items:center}
+.opt.sel .radio{border-color:var(--lp-deep);background:var(--lp-deep)}
+.opt.sel .radio::after{content:"";width:2.6cqw;height:2.6cqw;border-radius:50%;background:#fff}
+.progress-track{height:3.4cqw;border-radius:999px;background:#e7e4fb;overflow:hidden}
+.progress-track i{display:block;height:100%;border-radius:999px;background:var(--lp-green)}
+.flash{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3cqw;text-align:center;background:linear-gradient(160deg,var(--lp-deep),var(--lp-violet));color:#fff;border-radius:7cqw;padding:6cqw;cursor:pointer;border:0;font-family:inherit;width:100%;appearance:none;-webkit-appearance:none;overflow:hidden}
+.flash .word{font-size:9cqw;font-weight:900;line-height:1.1}
+.flash .hint{font-size:3.8cqw;font-weight:800;opacity:.85}
+.flash .meaning{font-size:5.4cqw;font-weight:900;color:var(--lp-yellow)}
+.flash .example{font-size:4cqw;font-weight:700;opacity:.92}
+.grade-row{display:grid;grid-template-columns:1fr 1fr;gap:3cqw}
+.grade{border:0;font-family:inherit;border-radius:999px;padding:3.8cqw;font-size:4.1cqw;font-weight:900;cursor:pointer;min-height:44px}
+.grade.again{background:#ffe3ea;color:#c9184a}
+.grade.got{background:#d9fbe2;color:#146c36}
+.plan{background:#fff;border:2px solid var(--lp-border);border-radius:6cqw;padding:4.6cqw;display:flex;align-items:center;gap:3.4cqw}
+.plan.sel{border-color:var(--lp-pink);background:#fff0f4}
+.plan b{display:block;font-size:4.5cqw;font-weight:900;line-height:1.2}
+.plan span{font-size:3.7cqw;color:var(--lp-body);font-weight:800}
+.perk{display:flex;gap:3cqw;align-items:flex-start;font-size:4.1cqw;font-weight:800}
+.perk svg{width:5.8cqw;height:5.8cqw;flex:none;stroke:#1d9e4b;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.set-row{display:flex;align-items:center;gap:3.4cqw;background:#fff;border:1px solid var(--lp-border);border-radius:5.5cqw;padding:4cqw;font-size:4.2cqw;font-weight:900}
+.set-row .ic{width:10.5cqw;height:10.5cqw;border-radius:3.6cqw;display:grid;place-items:center;flex:none}
+.set-row .ic svg{width:5.6cqw;height:5.6cqw;stroke:#fff;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.toggle{margin-left:auto;width:13cqw;height:7.4cqw;border-radius:999px;background:#ddd8f7;position:relative;flex:none}
+.toggle::after{content:"";position:absolute;top:.9cqw;left:.9cqw;width:5.6cqw;height:5.6cqw;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(20,16,46,.25)}
+.toggle.on{background:var(--lp-green)}
+.toggle.on::after{left:auto;right:.9cqw}
+.set-row .chev{margin-left:auto;color:#a49fd0;font-weight:900}
+
+/* Design system */
+.swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:760px){.swatches{grid-template-columns:1fr 1fr}}
+.swatch{border-radius:22px;overflow:hidden;border:1px solid var(--line2);background:var(--surface)}
+.swatch .fill{height:110px}
+.swatch .info{padding:16px 18px}
+.swatch b{font-family:"Sora",sans-serif;display:block;font-size:1rem}
+.swatch span{color:var(--muted);font-weight:700;font-size:.9rem;letter-spacing:.03em}
+.type-spec{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;margin-top:44px}
+@media (max-width:760px){.type-spec{grid-template-columns:1fr}}
+.type-aa{font-family:"Nunito",sans-serif;font-weight:900;font-size:clamp(5rem,14vw,8.5rem);line-height:1;color:var(--lp-deep)}
+@media (prefers-color-scheme:dark){.type-aa{color:var(--lp-violet)}}
+.type-lines{font-family:"Nunito",sans-serif;display:grid;gap:10px}
+.type-lines .t1{font-size:1.9rem;font-weight:900;line-height:1.2}
+.type-lines .t2{font-size:1.25rem;font-weight:800;color:var(--ink2)}
+.type-lines .t3{font-size:1rem;font-weight:700;color:var(--muted)}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:rgba(250,243,232,.06);border:1px solid rgba(250,243,232,.16);border-radius:22px;padding:26px}
+.step .num{font-family:"Sora",sans-serif;font-weight:800;font-size:2rem;color:var(--lp-yellow);line-height:1;margin-bottom:14px}
+.step h3{font-size:1.12rem;margin-bottom:8px;color:#faf3e8}
+.step p{color:#d8c9b8;font-size:.96rem}
+
+/* CTA + footer */
+.cta{text-align:center}
+.cta h2{font-size:clamp(1.9rem,4.6vw,2.9rem);max-width:680px;margin:0 auto 14px}
+.cta p{color:#d8c9b8;max-width:600px;margin:0 auto 30px;font-size:1.05rem}
+.cta .hero-cta{justify-content:center;margin:0}
+.cta .btn-ghost{border-color:rgba(250,243,232,.35);color:#faf3e8}
+.cta .btn-ghost:hover{border-color:var(--coral);color:var(--coral)}
+footer{padding:0 0 44px}
+.foot-in{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;border-top:1px solid var(--line2);padding-top:26px;color:var(--muted);font-weight:600;font-size:.94rem}
+.foot-in a{font-weight:800;text-decoration:none;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
+.foot-in a:hover{color:var(--coral-deep)}
+@media (max-width:560px){
+  .brand small{display:none}
+  .topbar .btn{white-space:nowrap;padding:10px 16px;font-size:.88rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="https://umartechservices.github.io/">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 64 64"><path d="M14 12v24a10 10 0 0 0 20 0V12" fill="none" stroke="#FAF3E8" stroke-width="7" stroke-linecap="round"/><path d="M33 19h19M42.5 19v31" fill="none" stroke="#FF6B4A" stroke-width="7" stroke-linecap="round"/></svg></span>
+      <span>Umar Tech<small>UI/UX Design &amp; Front-End</small></span>
+    </a>
+    <a class="btn btn-coral btn-sm" href="https://umartechservices.github.io/#contact">Start a Project</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <div class="wrap hero">
+    <a class="backlink" href="https://umartechservices.github.io/">&larr; Back to all work</a>
+    <div><span class="eyebrow"><i></i>Education &middot; AI &middot; Mobile App UI/UX</span></div>
+    <h1>LinguaPath — learn a language by <span class="accent">actually speaking it</span></h1>
+    <p class="sub">A confidence-led language learning app built around interactive lessons, real conversations and daily practice. A visual, level-based path shows learners exactly where they are — and an AI conversation tutor gets them talking from the very first lesson.</p>
+    <div class="hero-cta">
+      <a class="btn btn-coral" href="https://umartechservices.github.io/#contact">Start a Project</a>
+      <a class="btn btn-ghost" href="#path">Explore the design</a>
+    </div>
+    <dl class="meta-row">
+      <div class="meta-card"><dt>Platform</dt><dd>iOS &amp; Android</dd></div>
+      <div class="meta-card"><dt>Category</dt><dd>Education</dd></div>
+      <div class="meta-card"><dt>Focus</dt><dd>AI conversation practice</dd></div>
+      <div class="meta-card"><dt>Design</dt><dd>Figma UI/UX case study</dd></div>
+    </dl>
+
+    <div class="phones">
+      <figure>
+        <div class="phone" role="img" aria-label="LinguaPath home screen showing a colour-coded zigzag learning path with completed, current and upcoming lessons">
+          <div class="screen">
+            <div class="notch"></div>
+            <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+            <div class="body-in">
+              <div>
+                <p class="p-label">Level A1 &middot; Unit 2</p>
+                <p class="p-title">Your learning path</p>
+              </div>
+              <div class="streak-row">
+                <span class="chip" style="background:#fff3c4;color:#8a6d00">Daily streak</span>
+                <span class="chip" style="background:#e3f6ff;color:#0b6e99">Keep going</span>
+              </div>
+              <div class="path">
+                <div class="node-row">
+                  <span class="node done"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+                  <span class="node-txt"><b>First Impressions</b><span>Completed</span></span>
+                </div>
+                <div class="node-row r">
+                  <span class="node done"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+                  <span class="node-txt"><b>Daily Conversations</b><span>Completed</span></span>
+                </div>
+                <div class="node-row">
+                  <span class="node now"><span class="start-flag">Start</span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                  <span class="node-txt"><b>Family</b><span>Up next for you</span></span>
+                </div>
+                <div class="node-row r">
+                  <span class="node next"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+                  <span class="node-txt"><b>At the Caf&eacute;</b><span>Locked</span></span>
+                </div>
+                <div class="node-row">
+                  <span class="node next"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+                  <span class="node-txt"><b>Hobbies</b><span>Locked</span></span>
+                </div>
+              </div>
+            </div>
+            <nav class="bottomnav" aria-hidden="true">
+              <span class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</span>
+              <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>Roleplays</span>
+              <span><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>AI tutor</span>
+              <span><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Progress</span>
+              <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Profile</span>
+            </nav>
+          </div>
+        </div>
+        <figcaption>Home — the colour-coded learning path</figcaption>
+      </figure>
+
+      <figure>
+        <div class="phone" role="img" aria-label="AI conversation tutor chat screen with a cafe roleplay, pronunciation feedback and a voice input button">
+          <div class="screen">
+            <div class="notch"></div>
+            <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+            <div class="body-in">
+              <div class="chat-head">
+                <span class="avatar">L</span>
+                <div><b>Lina &middot; AI Tutor</b><span>Roleplay: At the Caf&eacute;</span></div>
+              </div>
+              <div class="bubbles">
+                <p class="bubble them">Hola! &iquest;Qu&eacute; te gustar&iacute;a pedir?<small>What would you like to order?</small></p>
+                <p class="bubble me">Un caf&eacute; con leche, por favor.</p>
+                <p class="bubble them">&iexcl;Perfecto! &iquest;Algo m&aacute;s?<small>Perfect! Anything else?</small></p>
+              </div>
+              <div class="feedback">
+                <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>
+                <span>Great pronunciation on &ldquo;por favor&rdquo; — clear and confident.</span>
+              </div>
+              <div class="mic-row">
+                <span class="mic"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+                <span class="wave" aria-hidden="true">
+                  <i style="height:35%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:40%"></i><i style="height:65%"></i>
+                </span>
+              </div>
+              <p class="p-sub" style="text-align:center">Tap the mic and answer out loud</p>
+            </div>
+            <nav class="bottomnav" aria-hidden="true">
+              <span><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</span>
+              <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>Roleplays</span>
+              <span class="on"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>AI tutor</span>
+              <span><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Progress</span>
+              <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Profile</span>
+            </nav>
+          </div>
+        </div>
+        <figcaption>AI tutor — conversation roleplay with feedback</figcaption>
+      </figure>
+
+      <figure>
+        <div class="phone" role="img" aria-label="Progress screen with a weekly practice chart, streak and vocabulary milestones">
+          <div class="screen">
+            <div class="notch"></div>
+            <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+            <div class="body-in">
+              <div>
+                <p class="p-label">Progress</p>
+                <p class="p-title">Progress you can feel</p>
+              </div>
+              <div class="p-card ring-wrap">
+                <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+                  <circle cx="50" cy="50" r="42" fill="none" stroke="#e7e4fb" stroke-width="13"/>
+                  <circle cx="50" cy="50" r="42" fill="none" stroke="#5ded79" stroke-width="13" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="79" transform="rotate(-90 50 50)"/>
+                  <text x="50" y="58" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="24" fill="#241d4d">A1</text>
+                </svg>
+                <div class="ring-txt"><b>Level A1 underway</b><span>Every lesson moves the ring — and your confidence with it.</span></div>
+              </div>
+              <div class="p-card">
+                <p class="p-label" style="margin-bottom:2cqw">Practice this week</p>
+                <div class="bars">
+                  <figure><i style="height:45%"></i><span>Mo</span></figure>
+                  <figure><i style="height:65%"></i><span>Tu</span></figure>
+                  <figure><i style="height:40%"></i><span>We</span></figure>
+                  <figure><i style="height:80%"></i><span>Th</span></figure>
+                  <figure><i style="height:58%"></i><span>Fr</span></figure>
+                  <figure><i style="height:92%"></i><span>Sa</span></figure>
+                  <figure class="today"><i style="height:72%"></i><span>Su</span></figure>
+                </div>
+              </div>
+              <div class="p-card" style="display:grid;gap:4cqw">
+                <div class="mile">
+                  <span class="ic" style="background:var(--lp-yellow)"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-2.8L7 19l1-6-4-4 5.5-.5z"/></svg></span>
+                  <div><b>Vocabulary milestones</b><span>New words, kept for good</span></div>
+                </div>
+                <div class="mile">
+                  <span class="ic" style="background:var(--lp-pink)"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.3 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg></span>
+                  <div><b>Daily streak</b><span>Small practice, every day</span></div>
+                </div>
+              </div>
+            </div>
+            <nav class="bottomnav" aria-hidden="true">
+              <span><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</span>
+              <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>Roleplays</span>
+              <span><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>AI tutor</span>
+              <span class="on"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Progress</span>
+              <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Profile</span>
+            </nav>
+          </div>
+        </div>
+        <figcaption>Progress — streaks, charts and milestones</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Problem -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div class="sec-head">
+          <span class="eyebrow"><i></i>The Problem</span>
+          <h2>Most learners quit long before fluency</h2>
+          <p>Language apps are easy to download and easy to abandon. The design research behind LinguaPath pointed at three reasons learners drift away — and each one is a design problem, not a motivation problem.</p>
+        </div>
+        <div class="grid3">
+          <article class="card">
+            <span class="ic" style="background:var(--lp-violet)"><svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><path d="M4 4l16 16"/></svg></span>
+            <h3>Progress is invisible</h3>
+            <p>Lessons completed, points earned — but no clear sense of how far you have come or what comes next. Without a visible journey, every session feels like starting over.</p>
+          </article>
+          <article class="card">
+            <span class="ic" style="background:var(--lp-sky)"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span>
+            <h3>Content feels generic</h3>
+            <p>The same word lists for everyone, whatever their level, interests or reason for learning. When lessons do not connect to a learner&rsquo;s life, practice stops feeling personal.</p>
+          </article>
+          <article class="card">
+            <span class="ic" style="background:var(--lp-pink)"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M4 4l16 16"/></svg></span>
+            <h3>No real speaking practice</h3>
+            <p>Tapping answers builds recognition, not conversation. Learners can read a menu yet freeze when they have to order from it — speaking is where confidence is won or lost.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution pillars -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>The Solution</span>
+        <h2>Four pillars, one confident learner</h2>
+        <p>LinguaPath answers each problem directly: a path you can see, a tutor you can talk to, a start that fits you, and progress you can feel.</p>
+      </div>
+      <div class="grid2">
+        <article class="card">
+          <span class="ic" style="background:var(--lp-deep)"><svg viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="7" cy="5" r="3"/><path d="M8 16.5c3-1 6-1.5 7.5-2M15.5 9.5C13 8 10.5 7 9.5 6.5" stroke-dasharray="2.5 2.5"/></svg></span>
+          <h3>Visual Learning Path</h3>
+          <p>A colour-coded zigzag path turns the whole curriculum into one glanceable journey — completed lessons in green, your current step highlighted, what is ahead still to unlock.</p>
+          <ul>
+            <li>Level-based units from A1 upward</li>
+            <li>Clear &ldquo;you are here&rdquo; at every open</li>
+            <li>Locked steps create a reason to return</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="ic" style="background:var(--lp-pink)"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></span>
+          <h3>AI Conversation Tutor</h3>
+          <p>Real conversations from day one. The AI tutor plays the other side of everyday scenes, listens to spoken answers and gives gentle pronunciation feedback.</p>
+          <ul>
+            <li>Roleplays: ordering food, a job interview, family, the airport</li>
+            <li>Chat or call — type it or say it out loud</li>
+            <li>Pronunciation feedback after every answer</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="ic" style="background:var(--lp-sky)"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span>
+          <h3>Personalised Onboarding</h3>
+          <p>The first screens ask about level, interests and goals — so the path, vocabulary and roleplays a learner sees are theirs, not everyone&rsquo;s.</p>
+          <ul>
+            <li>Level check places learners on the path</li>
+            <li>Interests shape lesson topics</li>
+            <li>Goals set the daily practice rhythm</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="ic" style="background:#1d9e4b"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>
+          <h3>Progress You Can Feel</h3>
+          <p>Streaks, weekly charts and vocabulary milestones make improvement tangible — small daily wins that add up to a learner who keeps showing up.</p>
+          <ul>
+            <li>Daily streak front and centre on Home</li>
+            <li>Weekly practice chart in Progress</li>
+            <li>Milestones celebrate words mastered</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curriculum -->
+  <section id="path">
+    <div class="wrap">
+      <div class="band">
+        <div class="sec-head">
+          <span class="eyebrow"><i></i>The Curriculum</span>
+          <h2>A level-based path, unit by unit</h2>
+          <p>Lessons are organised by CEFR-style levels, so learners always know what they are working towards. Switch levels to see how the path grows.</p>
+        </div>
+        <div class="level-tabs" role="tablist" aria-label="Curriculum level">
+          <button class="level-tab" role="tab" aria-selected="true" data-level="a1" id="tab-a1">A1 · Beginner</button>
+          <button class="level-tab" role="tab" aria-selected="false" data-level="a2" id="tab-a2">A2 · Elementary</button>
+        </div>
+        <div class="curr" id="curr-a1" role="tabpanel" aria-labelledby="tab-a1">
+          <div class="unit"><span class="node-static" style="background:var(--lp-green)"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><div><b>First Impressions</b><span>Greetings, introductions and saying who you are.</span></div><span class="tag">A1</span></div>
+          <div class="unit"><span class="node-static" style="background:var(--lp-green)"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><div><b>Daily Conversations</b><span>The small talk that carries an everyday chat.</span></div><span class="tag">A1</span></div>
+          <div class="unit"><span class="node-static" style="background:var(--lp-deep)"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><div><b>Family</b><span>Talking about the people closest to you.</span></div><span class="tag">A1</span></div>
+          <div class="unit"><span class="node-static" style="background:var(--lp-pink)"><svg viewBox="0 0 24 24"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h2a3 3 0 0 1 0 6h-2M8 5c0-1 .8-1 .8-2M12 5c0-1 .8-1 .8-2"/></svg></span><div><b>At the Caf&eacute;</b><span>Ordering food and drink with confidence.</span></div><span class="tag">A1</span></div>
+          <div class="unit"><span class="node-static" style="background:var(--lp-sky)"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.3 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg></span><div><b>Hobbies</b><span>What you love doing, in your new language.</span></div><span class="tag">A1</span></div>
+        </div>
+        <div class="curr" id="curr-a2" role="tabpanel" aria-labelledby="tab-a2" hidden>
+          <div class="unit"><span class="node-static" style="background:var(--lp-sky)"><svg viewBox="0 0 24 24"><circle cx="17" cy="7" r="3.5"/><path d="M7 20a4.5 4.5 0 1 1 .6-8.95A5.5 5.5 0 0 1 18 13.5 3.8 3.8 0 0 1 17 20z"/></svg></span><div><b>Weather</b><span>Forecasts, seasons and planning around the sky.</span></div><span class="tag">A2</span></div>
+          <div class="unit"><span class="node-static" style="background:var(--lp-violet)"><svg viewBox="0 0 24 24"><path d="M3 11l18-7-6 16-3.5-6.5z"/><path d="M11.5 13.5L21 4"/></svg></span><div><b>Travel</b><span>Airports, hotels and getting around a new city.</span></div><span class="tag">A2</span></div>
+          <div class="unit"><span class="node-static" style="background:var(--lp-pink)"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span><div><b>Directions</b><span>Asking the way — and understanding the answer.</span></div><span class="tag">A2</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roleplay demo -->
+  <section>
+    <div class="wrap">
+      <div class="demo">
+        <div>
+          <span class="eyebrow"><i></i>AI Conversation Tutor</span>
+          <div class="sec-head" style="margin:16px 0 0">
+            <h2>Try a roleplay</h2>
+            <p>Pick a scene and see how the tutor opens the conversation. Every roleplay pairs spoken answers with pronunciation feedback, by chat or by call.</p>
+          </div>
+          <div class="scenarios" id="scenarios">
+            <button class="scenario" aria-pressed="true" data-scene="cafe">
+              <span class="ic" style="background:var(--lp-pink)"><svg viewBox="0 0 24 24"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h2a3 3 0 0 1 0 6h-2"/></svg></span>
+              <span><b>Ordering Food</b><span>At the caf&eacute; — order, ask, pay</span></span>
+            </button>
+            <button class="scenario" aria-pressed="false" data-scene="job">
+              <span class="ic" style="background:var(--lp-deep)"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v2M3 13h18"/></svg></span>
+              <span><b>Job Interview</b><span>Introduce yourself and your experience</span></span>
+            </button>
+            <button class="scenario" aria-pressed="false" data-scene="family">
+              <span class="ic" style="background:var(--lp-sky)"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.8-5.5 6.5-5.5s5.5 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.8"/><path d="M16 14.7c2.6.2 4.6 2 5.5 5.3"/></svg></span>
+              <span><b>Meeting the Family</b><span>Warm introductions and small talk</span></span>
+            </button>
+            <button class="scenario" aria-pressed="false" data-scene="airport">
+              <span class="ic" style="background:#1d9e4b"><svg viewBox="0 0 24 24"><path d="M3 11l18-7-6 16-3.5-6.5z"/><path d="M11.5 13.5L21 4"/></svg></span>
+              <span><b>At the Airport</b><span>Check-in, gates and finding your way</span></span>
+            </button>
+          </div>
+        </div>
+        <figure>
+          <div class="phone" role="img" aria-label="AI tutor roleplay chat that changes with the selected scenario">
+            <div class="screen">
+              <div class="notch"></div>
+              <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+              <div class="body-in">
+                <div class="chat-head">
+                  <span class="avatar">L</span>
+                  <div><b>Lina &middot; AI Tutor</b><span id="scene-name">Roleplay: Ordering Food</span></div>
+                </div>
+                <div class="bubbles" id="scene-chat" aria-live="polite"></div>
+                <div class="feedback">
+                  <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>
+                  <span id="scene-feedback"></span>
+                </div>
+                <div class="mic-row">
+                  <span class="mic"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+                  <span class="wave" aria-hidden="true">
+                    <i style="height:35%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:40%"></i><i style="height:65%"></i>
+                  </span>
+                </div>
+                <p class="p-sub" style="text-align:center">Answer by voice, or switch to a call</p>
+              </div>
+              <nav class="bottomnav" aria-hidden="true">
+                <span><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</span>
+                <span class="on"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>Roleplays</span>
+                <span><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>AI tutor</span>
+                <span><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Progress</span>
+                <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Profile</span>
+              </nav>
+            </div>
+          </div>
+          <figcaption id="scene-caption">Ordering food — a first conversation that feels safe</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screens -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i></i>Key Screens</span>
+        <h2>From first tap to daily habit</h2>
+        <p>Onboarding personalises the journey, practice keeps vocabulary alive, and Premium and Profile round out the experience — all held together by a five-tab bottom navigation: Home, Roleplays, AI tutor, Progress and Profile.</p>
+      </div>
+      <div class="phones">
+        <figure>
+          <div class="phone" role="img" aria-label="Onboarding screen asking the learner about their goal, with selectable options">
+            <div class="screen">
+              <div class="notch"></div>
+              <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+              <div class="body-in">
+                <div class="progress-track"><i style="width:45%"></i></div>
+                <div>
+                  <p class="p-label">Getting started</p>
+                  <p class="p-title">Why are you learning?</p>
+                  <p class="p-sub">Your goals shape your path, topics and daily practice.</p>
+                </div>
+                <div style="display:grid;gap:3cqw">
+                  <p class="opt sel"><span class="radio"></span>Travel with confidence</p>
+                  <p class="opt"><span class="radio"></span>Work and career</p>
+                  <p class="opt"><span class="radio"></span>Family and friends</p>
+                  <p class="opt"><span class="radio"></span>Just for the love of it</p>
+                </div>
+                <div style="flex:1"></div>
+                <p class="p-btn">Continue</p>
+              </div>
+            </div>
+          </div>
+          <figcaption>Onboarding — level, interests and goals</figcaption>
+        </figure>
+
+        <figure>
+          <div class="phone" role="img" aria-label="Vocabulary practice flashcard that flips to reveal the meaning">
+            <div class="screen">
+              <div class="notch"></div>
+              <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+              <div class="body-in">
+                <div>
+                  <p class="p-label">Practice &middot; Vocabulary</p>
+                  <p class="p-title">Words that stick</p>
+                </div>
+                <button class="flash" id="flashcard" aria-label="Flashcard. Activate to reveal the meaning.">
+                  <span class="hint" id="flash-hint">Tap the card to reveal</span>
+                  <span class="word">sobremesa</span>
+                  <span class="meaning" id="flash-meaning" hidden>the time spent talking after a meal</span>
+                  <span class="example" id="flash-example" hidden>&ldquo;La sobremesa dur&oacute; horas.&rdquo;</span>
+                </button>
+                <div class="grade-row">
+                  <button class="grade again" id="grade-again">Still learning</button>
+                  <button class="grade got" id="grade-got">Got it</button>
+                </div>
+                <p class="p-sub" id="flash-note" style="text-align:center">Daily practice keeps new words alive</p>
+              </div>
+              <nav class="bottomnav" aria-hidden="true">
+                <span class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</span>
+                <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>Roleplays</span>
+                <span><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>AI tutor</span>
+                <span><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Progress</span>
+                <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Profile</span>
+              </nav>
+            </div>
+          </div>
+          <figcaption>Practice — vocabulary flashcards</figcaption>
+        </figure>
+
+        <figure>
+          <div class="phone" role="img" aria-label="Premium screen listing benefits and plan options">
+            <div class="screen">
+              <div class="notch"></div>
+              <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+              <div class="body-in">
+                <div>
+                  <p class="p-label" style="color:var(--lp-pink)">LinguaPath Premium</p>
+                  <p class="p-title">Speak without limits</p>
+                </div>
+                <div style="display:grid;gap:3.4cqw">
+                  <p class="perk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Unlimited AI tutor conversations</p>
+                  <p class="perk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Every roleplay, every level</p>
+                  <p class="perk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Detailed pronunciation feedback</p>
+                  <p class="perk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Offline lessons for practice anywhere</p>
+                </div>
+                <div style="display:grid;gap:3cqw">
+                  <div class="plan sel"><div><b>Yearly</b><span>Best for building a daily habit</span></div><span class="chip" style="margin-left:auto;background:var(--lp-pink);color:#fff">Popular</span></div>
+                  <div class="plan"><div><b>Monthly</b><span>Flexible, cancel anytime</span></div></div>
+                </div>
+                <div style="flex:1"></div>
+                <p class="p-btn pink">Continue with Premium</p>
+              </div>
+            </div>
+          </div>
+          <figcaption>Premium — unlimited conversation practice</figcaption>
+        </figure>
+
+        <figure>
+          <div class="phone" role="img" aria-label="Profile screen with learner details and settings rows">
+            <div class="screen">
+              <div class="notch"></div>
+              <div class="status"><span>9:41</span><span class="dots"><i style="width:4cqw;height:2.6cqw"></i><i style="width:2.6cqw;height:2.6cqw;border-radius:50%"></i></span></div>
+              <div class="body-in">
+                <div class="chat-head">
+                  <span class="avatar" style="background:linear-gradient(135deg,var(--lp-sky),var(--lp-green))">A</span>
+                  <div><b>Alex</b><span style="color:var(--lp-body)">Learning Spanish &middot; Level A1</span></div>
+                </div>
+                <div class="streak-row">
+                  <span class="chip" style="background:#fff3c4;color:#8a6d00">Daily streak</span>
+                  <span class="chip" style="background:#ece9ff;color:var(--lp-deep)">Milestones</span>
+                </div>
+                <p class="p-label">Settings</p>
+                <div style="display:grid;gap:3cqw">
+                  <p class="set-row"><span class="ic" style="background:var(--lp-violet)"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6M10 19a2 2 0 0 0 4 0"/></svg></span>Daily reminder<span class="toggle on"></span></p>
+                  <p class="set-row"><span class="ic" style="background:var(--lp-sky)"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 5V5l-5 5zM16 9a4 4 0 0 1 0 6"/></svg></span>Sound effects<span class="toggle on"></span></p>
+                  <p class="set-row"><span class="ic" style="background:var(--lp-pink)"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>Speaking practice<span class="toggle"></span></p>
+                  <p class="set-row"><span class="ic" style="background:#1d9e4b"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span>Language<span class="chev">Spanish &rsaquo;</span></p>
+                  <p class="set-row"><span class="ic" style="background:var(--lp-yellow)"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span>Account<span class="chev">&rsaquo;</span></p>
+                </div>
+                <div style="flex:1"></div>
+              </div>
+              <nav class="bottomnav" aria-hidden="true">
+                <span><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</span>
+                <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>Roleplays</span>
+                <span><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>AI tutor</span>
+                <span><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Progress</span>
+                <span class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Profile</span>
+              </nav>
+            </div>
+          </div>
+          <figcaption>Profile &amp; settings — reminders and preferences</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design system -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div class="sec-head">
+          <span class="eyebrow"><i></i>Design System</span>
+          <h2>Playful colour, friendly type</h2>
+          <p>Learning should feel encouraging, never intimidating. A bright, colour-coded palette carries meaning across the path — and rounded Nunito type keeps every screen warm and readable.</p>
+        </div>
+        <div class="swatches">
+          <div class="swatch"><div class="fill" style="background:#8373ed"></div><div class="info"><b>Violet</b><span>#8373ED</span></div></div>
+          <div class="swatch"><div class="fill" style="background:#513fcc"></div><div class="info"><b>Deep Violet</b><span>#513FCC</span></div></div>
+          <div class="swatch"><div class="fill" style="background:#ff466a"></div><div class="info"><b>Pink</b><span>#FF466A</span></div></div>
+          <div class="swatch"><div class="fill" style="background:#50beeb"></div><div class="info"><b>Sky</b><span>#50BEEB</span></div></div>
+          <div class="swatch"><div class="fill" style="background:#5ded79"></div><div class="info"><b>Green</b><span>#5DED79</span></div></div>
+          <div class="swatch"><div class="fill" style="background:#ffd521"></div><div class="info"><b>Yellow</b><span>#FFD521</span></div></div>
+        </div>
+        <div class="type-spec">
+          <div class="type-aa" aria-hidden="true">Aa</div>
+          <div>
+            <p class="p-label" style="font-family:'Nunito',sans-serif">Typography &middot; Nunito</p>
+            <div class="type-lines">
+              <p class="t1">Your learning path</p>
+              <p class="t2">Real conversations, every day</p>
+              <p class="t3">Rounded letterforms and generous weights keep lessons friendly at small sizes — from lesson titles down to feedback notes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section>
+    <div class="wrap">
+      <div class="band dark">
+        <div class="sec-head">
+          <span class="eyebrow"><i></i>Process</span>
+          <h2>How the design came together</h2>
+          <p>From understanding why learners quit, to a tested interface that helps them stay.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><p class="num">01</p><h3>Research</h3><p>Studied why learners abandon language apps — invisible progress, generic content and no speaking practice — and mapped the confidence gaps the design had to close.</p></article>
+          <article class="step"><p class="num">02</p><h3>Wireframing</h3><p>Sketched the core flows first: onboarding, the zigzag path, roleplay chat and call, practice and progress — structure before colour.</p></article>
+          <article class="step"><p class="num">03</p><h3>UI Design</h3><p>Built the visual system in Figma — the colour-coded palette, Nunito type, chunky tappable nodes and buttons that feel rewarding to press.</p></article>
+          <article class="step"><p class="num">04</p><h3>Testing &amp; Iteration</h3><p>Put the flows in front of learners, watched where confidence dipped, and refined the path, feedback and navigation until the next step was always obvious.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="band dark cta">
+        <span class="eyebrow"><i></i>Your Product Next</span>
+        <h2 style="margin-top:18px">Have an app idea that needs confident users?</h2>
+        <p>I design mobile apps, dashboards and websites in Figma — and build them responsive in HTML and CSS. Tell me about your project and let&rsquo;s design the experience your users will stick with.</p>
+        <div class="hero-cta">
+          <a class="btn btn-coral" href="https://umartechservices.github.io/#contact">Start a Project</a>
+          <a class="btn btn-ghost" href="https://umartechservices.github.io/">See more work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>LinguaPath — language learning app UI/UX case study by Umar Hayat, Umar Tech, Lahore, Pakistan.</span>
+    <a href="https://umartechservices.github.io/">umartechservices.github.io</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Curriculum level tabs
+  var tabs = document.querySelectorAll('.level-tab');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected','false'); });
+      tab.setAttribute('aria-selected','true');
+      document.getElementById('curr-a1').hidden = tab.dataset.level !== 'a1';
+      document.getElementById('curr-a2').hidden = tab.dataset.level !== 'a2';
+    });
+  });
+
+  // Roleplay scenarios
+  var scenes = {
+    cafe: {
+      name: 'Roleplay: Ordering Food',
+      caption: 'Ordering food — a first conversation that feels safe',
+      feedback: 'Great pronunciation on “por favor” — clear and confident.',
+      chat: [
+        ['them','Hola! ¿Qué te gustaría pedir?','What would you like to order?'],
+        ['me','Un café con leche, por favor.',''],
+        ['them','¡Perfecto! ¿Algo más?','Perfect! Anything else?']
+      ]
+    },
+    job: {
+      name: 'Roleplay: Job Interview',
+      caption: 'Job interview — practise the answers that matter',
+      feedback: 'Nice, steady pace. Try stressing “experiencia” a little more.',
+      chat: [
+        ['them','Cuéntame un poco sobre ti.','Tell me a little about yourself.'],
+        ['me','Soy diseñador y tengo experiencia en aplicaciones móviles.',''],
+        ['them','¡Muy bien! ¿Por qué quieres este trabajo?','Very good! Why do you want this job?']
+      ]
+    },
+    family: {
+      name: 'Roleplay: Meeting the Family',
+      caption: 'Meeting the family — warm words, zero pressure',
+      feedback: 'Lovely intonation — that sounded warm and natural.',
+      chat: [
+        ['them','¡Hola! Encantada de conocerte.','Hello! Lovely to meet you.'],
+        ['me','Igualmente. Muchas gracias por la invitación.',''],
+        ['them','¿Quieres un poco de té?','Would you like some tea?']
+      ]
+    },
+    airport: {
+      name: 'Roleplay: At the Airport',
+      caption: 'At the airport — travel phrases before you fly',
+      feedback: 'Clear and confident. “Puerta” was pronounced perfectly.',
+      chat: [
+        ['them','Buenos días. ¿Su pasaporte, por favor?','Good morning. Your passport, please?'],
+        ['me','Aquí tiene. ¿Dónde está la puerta de embarque?',''],
+        ['them','Al fondo, a la derecha. ¡Buen viaje!','At the end, on the right. Have a good trip!']
+      ]
+    }
+  };
+  var chatEl = document.getElementById('scene-chat');
+  var nameEl = document.getElementById('scene-name');
+  var fbEl = document.getElementById('scene-feedback');
+  var capEl = document.getElementById('scene-caption');
+  function renderScene(key){
+    var s = scenes[key];
+    nameEl.textContent = s.name;
+    fbEl.textContent = s.feedback;
+    capEl.textContent = s.caption;
+    chatEl.innerHTML = '';
+    s.chat.forEach(function(line){
+      var p = document.createElement('p');
+      p.className = 'bubble ' + line[0];
+      p.textContent = line[1];
+      if(line[2]){
+        var small = document.createElement('small');
+        small.textContent = line[2];
+        p.appendChild(small);
+      }
+      chatEl.appendChild(p);
+    });
+  }
+  var buttons = document.querySelectorAll('.scenario');
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      buttons.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      renderScene(btn.dataset.scene);
+    });
+  });
+  renderScene('cafe');
+
+  // Vocabulary flashcard
+  var card = document.getElementById('flashcard');
+  var meaning = document.getElementById('flash-meaning');
+  var example = document.getElementById('flash-example');
+  var hint = document.getElementById('flash-hint');
+  var note = document.getElementById('flash-note');
+  var revealed = false;
+  function setCard(show){
+    revealed = show;
+    meaning.hidden = !show;
+    example.hidden = !show;
+    hint.textContent = show ? 'Tap again to hide' : 'Tap the card to reveal';
+  }
+  card.addEventListener('click', function(){ setCard(!revealed); });
+  document.getElementById('grade-got').addEventListener('click', function(){
+    setCard(true);
+    note.textContent = 'Nice — this word moves to your milestones.';
+  });
+  document.getElementById('grade-again').addEventListener('click', function(){
+    setCard(true);
+    note.textContent = 'No problem — it will come back in daily practice.';
+  });
+})();
+</script>
+</body>
+</html>
